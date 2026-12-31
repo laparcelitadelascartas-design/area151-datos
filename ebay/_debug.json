@@ -1,5069 +1,5220 @@
 [
 {
-"q": "select Julio Cesar",
+"q": "match attax Abde Ezzalzouli",
 "m": "EBAY_ES",
-"n": 76,
+"n": 85,
 "titles": [
 [
-"Vidrieras Panini Select Serie A 2024/25 Julio César PSA 9 COMO NUEVAS",
-"99.00",
-"EUR"
-],
-[
-"2024-25 Select Serie A Zebra Prizm  JULIO CESAR #249 Inter Milan PSA 10 GEM",
-"156.54",
-"EUR"
-],
-[
-"Julio Cesar Autograph Card 24-25 Panini Select FIFA Pitchside Signatures Brazil",
-"24.52",
-"EUR"
-],
-[
-"Julio Cesar 2024-25 Panini Select Serie A Purple Prizm 29/49",
-"101.65",
-"EUR"
-],
-[
-"2024-25 Panini Select Julio Cesar Pitchside Signatures Silver Auto Brazil",
-"33.88",
-"EUR"
-],
-[
-"2024-25 Panini Select Julio Cesar #PS-JC Pitchside Signatures púrpura/49 Brasil",
-"33.89",
-"EUR"
-],
-[
-"Julio Cesar Auto Select 24/25 Brazil Pitchside Signatures",
-"28.86",
-"EUR"
-],
-[
-"Julio Cesar 2024-25 Panini Select Serie A blanco brillo nivel de campo ssp Prizm",
-"36.08",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie A Julio César Vitral SSP Inter de Milán Leyenda",
-"135.55",
-"EUR"
-],
-[
-"Julio Cesar 2024-25 Panini Select Serie A #249 Green Ice SSP Inter Milan Brazil",
-"22.58",
-"EUR"
-],
-[
-"2024/25 Panini Select FIFA Julio Cesar Pitchside Signatures Auto Brazil SP 11/49",
-"45.17",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie a - Select Signatures Julio Cesar #SE-JC (AU)",
-"33.89",
-"EUR"
-],
-[
-"Julio Cesar Auto /49 Panini Select 2024/25 Pitchside Signatures - Brasil",
-"36.07",
-"EUR"
-],
-[
-"Julio César Chávez Reproducción firmada foto calidad archivo",
-"18.02",
-"EUR"
-],
-[
-"JULIO CESAR 2024/25 PANINI SELECT SERIE A #249 RARO TIE-DYE PRIZM #03/25 BF8504",
-"31.62",
-"EUR"
-],
-[
-"Julio César Chávez Reproducción firmada foto calidad archivo",
-"18.02",
-"EUR"
-],
-[
-"Select Green Ice Julio Cesar  SSP Field Level #249",
-"16.94",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Pitchside Signatures Tie Dye Auto Julio Cesar #15/25",
-"56.48",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie A Julio Cesar #249 Zebra SSP",
-"15.87",
-"EUR"
-],
-[
-"PANINI SERIE A SELECT 2024-25 JULIO CESAR /30 WINTER CAMO INTER",
-"27.95",
-"EUR"
-],
-[
-"Julio Cesar 2024-25 Panini Select Serie A Purple Prizm/49",
-"11.30",
-"EUR"
-],
-[
-"Julio César Plata AUTO 2024-25 Panini Select FIFA Fútbol Campo Brasil",
-"33.89",
-"EUR"
-],
-[
-"2024 Select FIFA Pitchside Signatures Red Prizm Julio Cesar Júlio César Auto 7y2",
-"33.08",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA - Pitchside Signatures Julio Cesar #PS-JC Blue Pulsar",
-"28.23",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie A Red #249 Julio Cesar",
-"21.46",
-"EUR"
-]
-]
-},
-{
-"q": "select Jun Choi",
-"m": "EBAY_ES",
-"n": 0,
-"titles": []
-},
-{
-"q": "select Jurrien Timber",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"2025-26 Panini Select Road to World Cup Jurrien Timber /5 Netherlands Arsenal",
-"37.33",
-"EUR"
-],
-[
-"Panini Select Jurrien Timber #14 Terrace Camo Prizm 006/135 Ace Grading 8",
-"43.29",
-"EUR"
-],
-[
-"2024/25 Panini Fifa Select Jurrien Timber Teselation /15 Arsenal SSP",
-"50.51",
-"EUR"
-],
-[
-"Jurrien Timber 2025-26 Panini Select Copa Mundial de la FIFA Mezzanine Checkerboard SSP",
-"14.42",
-"EUR"
-],
-[
-"2026 Panini Select Camino a la Copa Mundial de la FIFA Jurrien Timber Checkerboard Prizm SSP",
-"16.59",
-"EUR"
-],
-[
-"2024/25 Panini Select /10 Arsenal Jurrien Timber Gold Cracked Ice",
-"79.06",
-"EUR"
-],
-[
-"2026 Panini Prizm FIFA World Cup #309 Jurrien Timber Choice Giraffe Prizm",
-"22.58",
-"EUR"
-],
-[
-"Panini Select Road To Fifa World Cup 2026 Jurrien Timber Purple Mojo Terrace D27",
-"4.32",
-"EUR"
-],
-[
-"2025-26 Panini Select Road to FIFA World Cup Terrace Red & Green Flash #1-100",
-"10.16",
-"EUR"
-],
-[
-"Panini Select 2025-26 Jurrien Timber NED Terrace #90 Blue Ice /125",
-"5.65",
-"EUR"
-],
-[
-"Jurrien Timber 2024-25 Panini Select Fifa Terrace Orange Fluorescent /125 #14",
-"11.29",
-"EUR"
-],
-[
-"2024-25 Panini Select Premier League Base, Inserts & Parallels (Pick Your Card)",
-"2.50",
-"EUR"
-],
-[
-"2026 Panini Select Fifa World Jurriën Timber Terrace Pink Ice 90 Netherlands",
-"1.99",
-"EUR"
-],
-[
-"2025-26 Panini Select Camino a la Copa Mundial de la FIFA Jurrien Timber #90 Hielo agrietado",
-"2.29",
-"EUR"
-],
-[
-"Panini Select RT Copa Mundial FIFA 25-26 Jurrien Timber Prizm Terrace #90 Pink Ice",
-"11.30",
-"EUR"
-],
-[
-"2025-26 Select Road to FIFA World Cup Jurriën Timber Winter Camo/49 #90 Ned",
-"28.23",
-"EUR"
-],
-[
-"2024/25 Panini Select /10 Arsenal Jurrien Timber Gold Wave",
-"67.77",
-"EUR"
-],
-[
-"2025-26 Panini Select Road to FIFA World Cup Terrace Pink Ice #1-100",
-"9.03",
-"EUR"
-],
-[
-"Jurrien Timber /28 Dragon Scale 2024-25 Panini Select Premier League Arsenal",
-"40.45",
-"EUR"
-],
-[
-"2024/25 Panini Select /10 Arsenal Jurrien Timber Gold Mojo",
-"67.77",
-"EUR"
-],
-[
-"Jurrien Timber 2024 FIFA Select Ice",
-"2.25",
-"EUR"
-],
-[
-"2025-26 Panini Select Road to FIFA World Cup Terrace Purple Mojo #1-100",
-"11.29",
-"EUR"
-],
-[
-"Panini Select FIFA 2024-25 Terrace Jurrien Timber #14 Orange Prizm /125",
-"8.57",
-"EUR"
-],
-[
-"Ecualizadores de madera Jurrien de la Premier League Select 2024-25 Silver Prizm Arsenal",
-"5.76",
-"EUR"
-],
-[
-"Jurrien Timber 2025-26 Panini Select Camino a la Copa Mundial de la FIFA Terraza Blanco 15/20",
-"40.66",
-"EUR"
-]
-]
-},
-{
-"q": "select Kai Havertz",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"Kai Havertz 2024/25 Panini Select EPL Blanco Brillo SSP Nivel de Campo Arsenal",
-"72.16",
-"EUR"
-],
-[
-"KAI HAVERTZ - PINK MOJO PRIZM /325 - No. 110 - 2023-24 PANINI SELECT PREMIER",
-"4.49",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA #226 Kai Havertz White Sparkle Prizm SSP Field Level",
-"22.59",
-"EUR"
-],
-[
-"Ecualizadores Panini Select Premier League 2023-24 Nº 21 Kai Havertz Silver Arsenal",
-"1.00",
-"EUR"
-],
-[
-"2020 PANINI UEFA Euro Select CAMO /49 Die Cut Card Kai Havertz Germany Arsenal",
-"11.99",
-"EUR"
-],
-[
-"Kai Havertz 2024-25 Panini Select Fifa - Mezzanine #179 Gold Wave Prizm 05/10",
-"90.37",
-"EUR"
-],
-[
-"2025-26 Panini Select Kai Havertz Ice Prizm /380 Terrace #2 Germany World Cup",
-"12.99",
-"EUR"
-],
-[
-"Kai Havertz - 2020 Panini Select UEFA Euro Preview Silver Prizm /25 - #UP-12",
-"7.08",
-"EUR"
-],
-[
-"Kai Havertz Select Premier League 24-25 Arsenal Zebra Print SSP Graded MGC 10",
-"37.51",
-"EUR"
-],
-[
-"Kai Havertz 2024-25 Panini Select FIFA Prizm 04/25 Arsenal | WM 2026",
-"40.00",
-"EUR"
-],
-[
-"Kai Havertz 2025 26 Panini Select Road to FIFA World Cup 2026 Soccer Pink",
-"6.90",
-"EUR"
-],
-[
-"KAI HAVERTZ 2024-25 Panini Select Fifa BRONZE CHECKER PRIZM /75",
-"11.29",
-"EUR"
-],
-[
-"Kai Havertz - PSA 10 - Vidrieras - Panini Select Premier League 2024/25",
-"345.88",
-"EUR"
-],
-[
-"2023/24 SELECT PREMIER LEAGUE-\tKAI HAVERTZ CAMO /110  PSA 10",
-"154.03",
-"EUR"
-],
-[
-"Panini Select Kai Havertz 2020 #UP12 PSA 9 potencial ilimitado 08/10 oro Prizm",
-"169.43",
-"EUR"
-],
-[
-"Panini Select 2020 Euro Kai Havertz RC Rookie rojo blanco azul entresuelo",
-"15.00",
-"EUR"
-],
-[
-"Kai Havertz Camo /135 2024/25 Panini Select FIFA | Deutschland DFB",
-"10.00",
-"EUR"
-],
-[
-"Panini Select Fifa 2024 2025 Kai Havertz Stained Glass",
-"109.00",
-"EUR"
-],
-[
-"Kai Havertz Select Zebra nivel de campo a 25",
-"101.02",
-"EUR"
-],
-[
-"Panini Select EPL Chelsea #SW-KAI Kai Havertz Select Swatches Green #/5",
-"171.68",
-"EUR"
-],
-[
-"Kai Havertz 2020-21 Panini Select Euro #176 PSA 10 - SP Deutschland",
-"60.00",
-"EUR"
-],
-[
-"Panini Select Camino al Mundial 2025-26 Kai Havertz Estuche Visionario Golpeado Alemania ",
-"20.11",
-"EUR"
-],
-[
-"Panini FIFA Select 2024-2025 Blue Lazer Field Level Kai Havertz #240",
-"1.90",
-"EUR"
-],
-[
-"2024-25 PANINI - FÚTBOL FIFA SELECTO ~ Kai Havertz ~ hielo agrietado plateado ~ Arsenal ~",
-"2.99",
-"EUR"
-],
-[
-"2022-23 Panini Select - Kai Havertz Field Level White Cracked Ice #’d /25 SP 🔥",
-"21.45",
-"EUR"
-]
-]
-},
-{
-"q": "select Kaua Santos",
-"m": "EBAY_ES",
-"n": 81,
-"titles": [
-[
-"Kaua Santos 🇧🇷 2024-25 Panini Select FIFA Soccer RC 🥉 Checker /75 Terrace",
-"18.84",
-"EUR"
-],
-[
-"Panini Select FIFA Fútbol 2025 RC Kaua Santos Eintracht Frankfurt Nº33/59",
-"29.99",
-"EUR"
-],
-[
-" 2024-25 Panini Select FIFA Kaua Santos #33 Red Wave Rookie RC /59",
-"6.77",
-"EUR"
-],
-[
-"Panini Select FIFA Fútbol 2025 RC Kaua Santos Eintracht Frankfurt Nº33",
-"14.99",
-"EUR"
-],
-[
-"Panini Select FIFA Fútbol 2025 RC Kaua Santos Eintracht Frankfurt Nº33",
-"4.99",
-"EUR"
-],
-[
-"Panini FIFA Select 24-25 Kaua Santos Tie Dye /25 Frankfurt RC Rookie D26",
-"8.65",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Soccer Terrace Prizm RC Kaua Santos 03 /10",
-"50.51",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Terrace White Sparkle Prizm Kaua Santos #33 1j8b",
-"6.13",
-"EUR"
-],
-[
-"Soccer Cards 2024-25 Panini Select FIFA ⚽Pick your Card # 1-250 💎PRIZM ⚡ INSERT",
-"2.29",
-"EUR"
-],
-[
-"2024-25 Select FIFA Soccer BLUE LAZER PRIZM -- COMPLETE YOUR SET -- YOU PICK",
-"4.52",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Terrace Kaua Santos #33 Pandora Prizm SSP",
-"5.65",
-"EUR"
-],
-[
-"2024 Select FIFA BASE DE FÚTBOL -- COMPLETA TU SET -- TÚ ELIGES",
-"2.26",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Kaua Santos Terrace #33 Blue Lazer Prizm",
-"4.52",
-"EUR"
-],
-[
-"Kaua Santos 2024-25 Panini Select FIFA Eintracht Frankfurt Purple Mojo",
-"2.25",
-"EUR"
-],
-[
-"2024-25 Select FIFA - Kaua Santos (RC) #33 Terrace",
-"1.46",
-"EUR"
-],
-[
-"Kaua Santos 2024-25 Panini Select FIFA #33 Eintracht Frankfurt Rookie RC",
-"1.98",
-"EUR"
-],
-[
-"Kaua Santos 2024-25 Panini Select Fifa - Green Cracked Ice Terrace #33",
-"3.39",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA KAUA SANTOS Rookie RC White Sparkle Prizm SSP",
-"33.88",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Terrace Red Wave Prizm /59 Kaua Santos #33 n0c",
-"13.92",
-"EUR"
-],
-[
-"2024-25 Select FIFA Kaua Santos Rookie Terrace Camo Prizm /135",
-"13.55",
-"EUR"
-],
-[
-"KAUA SANTOS 2024-25 Select FIFA #33 CAMO PRIZM ~ Frankfurt #'d /135",
-"3.38",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Terrace Bronze Checker Prizm /75 Kaua Santos #33 n0c",
-"13.92",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA  Kaua Santos White Sparkle RC Eintracht Frankfurt SSP",
-"16.94",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA #33 Kaua Santos Camuflaje #/135 Novato Rc",
-"11.80",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA #33 Kaua Santos Purple Mojo",
-"5.64",
-"EUR"
-]
-]
-},
-{
-"q": "select Kenan Yildiz",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"Kenan Yildiz 2023-24 Panini Select Serie A Tie-Dye /25 RC PSA 9 Juventus Rookie",
-"325.05",
-"EUR"
-],
-[
-"Muestras Kenan Yildiz Panini Jumbo Select 2025/26",
-"16.00",
-"EUR"
-],
-[
-"2023/24 Panini Select Kenan Yildiz Orange /49 PSA 10",
-"331.36",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Kenan Yildiz Pink /299 Juventus b",
-"7.99",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA - Mezzanine Kenan Yildiz #141 Red Prizm (RC)",
-"186.71",
-"EUR"
-],
-[
-"2023-24 Select Serie A - Select Future Kenan Yildiz #5 Gold Prizm /10 (RC) PSA 9",
-"2333.78",
-"EUR"
-],
-[
-"Kenan Yildiz 2023 Panini Select FIFA #141 Orange Prizm RC/49 PSA 9",
-"256.11",
-"EUR"
-],
-[
-"2024 Select FIFA Kenan Yildiz RC Juventus Blue Prizm Rare🔥PSA 9🔥",
-"90.37",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Kenan Yildiz Pink /299 Juventus",
-"7.99",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA - Mezzanine Kenan Yildiz #141 Red Wave Prizm /149 ",
-"90.36",
-"EUR"
-],
-[
-"Kenan Yildiz 16/49 Rookie Mezzanine Orange Select Fifa 2023/24 PSA 9",
-"273.09",
-"EUR"
-],
-[
-"Panini Select Serie A Fútbol 2023-24 Kenan Yildiz novato entrepiso #192",
-"14.90",
-"EUR"
-],
-[
-"PANINI SELECT SERIE A 25/26 - KENAN YILDIZ - FIELD LEVEL BRONCE CHECKER /99",
-"10.64",
-"EUR"
-],
-[
-"2024 Panini FIFA Select Purple Mojo Kenan Yildiz RC Rookie Juventus #141 Turkey",
-"47.98",
-"EUR"
-],
-[
-"Kenan Yildiz Juventus/49 Azul Camuflaje #209 Seleccionar Serie A Fútbol 25/26",
-"14.43",
-"EUR"
-],
-[
-"Pop 1!!! Panini 2024-25 Select Serie A Kenan Yildiz Gold Wave Prizm/10 PSA 10",
-"373.41",
-"EUR"
-],
-[
-"Kenan Yildiz Artistic Impressions Panini Select Serie A 2024/25 PSA 9",
-"103.99",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA Kenan Yildiz Winter Camo #141 20/99 RC PSA 10",
-"303.40",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Kenan Yildiz Jade Dragon Scale Mezzanine/18 Juventus",
-"182.04",
-"EUR"
-],
-[
-"Kenan Yildiz Silver Prizm RC PSA 10 2023-24 Panini Select #132 Juventus Rookie",
-"186.70",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie A KENAN YILDIZ Juventus Zebra Prizm SSP",
-"112.95",
-"EUR"
-],
-[
-"2024-25 Panini Select Kenan Yildiz /28 Dragon Scale PSA 10 POP 3 Juventus",
-"166.98",
-"EUR"
-],
-[
-"Juventus Kenan Yildiz Panini Select Serie A 24-25 Gold /10 Graded GGC 9",
-"180.39",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA Mezzanine KENAN YILDIZ 141 Juventus F.C. RC Rookie",
-"9.99",
-"EUR"
-],
-[
-"Kenan Yildiz 18/49 púrpura Prizm 192 Juventus 2023-24 Select Serie A",
-"186.71",
-"EUR"
-]
-]
-},
-{
-"q": "select Kerem Akturkoglu",
-"m": "EBAY_ES",
-"n": 8,
-"titles": [
-[
-"Camiseta deportiva Panini Select FIFA Kerem Akturkoglu 2024-25 púrpura Mem Prizm SM-KA/49",
-"9.03",
-"EUR"
-],
-[
-"Camiseta deportiva Kerem Akturkoglu 2024-25 Panini Select FIFA Memorabilia plateada #SM-KA",
-"16.94",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA - Select Memorabilia Kerem Akturkoglu #SM-KA",
-"4.94",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Select Memorabilia Kerem Akturkoglu #SM-KA 7ba",
-"13.92",
-"EUR"
-],
-[
-"Copa Mundial de Clubes Panini Prizm 2025 *** Selecciona tus Jugadores Especiales, Insertos***",
-"1.41",
-"EUR"
-],
-[
-"Tarjetas Panini Adrenalyn XL Copa Mundial 2026 #470 a #549",
-"2.60",
-"EUR"
-],
-[
-"Kerem Arturkoglu Panini Select FIFA 2024-25 Patch Benfica ",
-"14.43",
-"EUR"
-],
-[
-"Kerem Aktürkoğlu Panini Select FIFA 2024/25 Prizm Memorabilia Patch Fenerbahçe",
-"18.76",
-"EUR"
-]
-]
-},
-{
-"q": "select Kevin De Bruyne",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"Kevin De Bruyne 2022 Panini Select Premier League #232 White 11/20 PSA 10",
-"146.84",
-"EUR"
-],
-[
-"2025/26 Panini Select Serie A - Kevin De Bruyne Gold 09/10 Napoli",
-"37.79",
-"EUR"
-],
-[
-"2022-23 PANINI Select Premier League Signatures Kevin De Bruyne Manchester City",
-"49.95",
-"EUR"
-],
-[
-"2020 Select Uefa Euro Kevin De Bruyne Gold Prizm /10",
-"157.32",
-"EUR"
-],
-[
-"2022-23 PANINI SELECT FIFA FIELD LEVEL Gold Mojo KEVIN DE BRUYNE 07/10 JERSEY#🔥",
-"94.39",
-"EUR"
-],
-[
-"Kevin De Bruyne 2023-24 Select Stars Tie-Dye Prizm/49 Manchester City PSA 10",
-"84.71",
-"EUR"
-],
-[
-"Kevin De Bruyne Visionary Case Hit PSA 10 Panini Select 2022-23 Bélgica",
-"82.26",
-"EUR"
-],
-[
-"2024-25 Panini Select P/L Kevin De Bruyne /10 Gold Ice Field Level PSA 10 #224",
-"466.77",
-"EUR"
-],
-[
-"Panini Select Kevin De Bruyne Gold 2022-23/10",
-"93.80",
-"EUR"
-],
-[
-"Estuche de vitrales Kevin de Bruyne Hit 2024-25 Panini Select Premier League",
-"110.04",
-"EUR"
-],
-[
-"2022/23 Panini Select Kevin De Bruyne Field Level púrpura 125/135 #232",
-"3.99",
-"EUR"
-],
-[
-"Camiseta deportiva Select Serie A Kevin De Bruyne Jumbo 2025-26 muestra naranja Prizm/49 SSP",
-"24.47",
-"EUR"
-],
-[
-"Kevin De Bruyne, #/25 Zebra Prizm, 2023-24 Panini Select P/L #164, PSA 10 GEMA",
-"154.03",
-"EUR"
-],
-[
-"PSA 9 Kevin De Bruyne // 2016 Panini Select",
-"40.46",
-"EUR"
-],
-[
-"Select UEFA EURO 2020 Kevin De Bruyne Purple Prizm/79 PSA 10",
-"115.45",
-"EUR"
-],
-[
-"2025-26 Panini Select Kevin De Bruyne Field Level Pink Prizm /99 #205 Belgium",
-"35.00",
-"EUR"
-],
-[
-"Kevin De Bruyne Lot 4x Panini Select Road to World Cup 2026 Pink Ice Blue Pulsar",
-"8.00",
-"EUR"
-],
-[
-"Parche automático Panini Select Premier League 2023-24 Kevin De Bruyne Prizm AM-KDB",
-"145.00",
-"EUR"
-],
-[
-"2023-24 Panini Select PL - Kevin De Bruyne - Pink Mojo Prizm /325 ",
-"10.00",
-"EUR"
-],
-[
-"2024-25 Select FIFA Kevin De Bruyne #226 Field Level Tessellation 10/15 PSA 10",
-"279.13",
-"EUR"
-],
-[
-"2023-24 Select EPL Kevin De Bruyne Autografiado Memorabilia Pulsar Azul BGC 9.5",
-"186.71",
-"EUR"
-],
-[
-"2024-25 Panini Select Premier League Kevin De Bruyne Mezzanine Gold Wave 09/10",
-"43.28",
-"EUR"
-],
-[
-"Panini Select 2016-17 Kevin De Bruyne Multicolor Prizm Bélgica PSA 9",
-"24.99",
-"EUR"
-],
-[
-"2017 Panini Select Kaboom! SSP #4 Kevin De Bruyne PSA 9",
-"635.27",
-"EUR"
-],
-[
-"2025-26 Select Kevin De Bruyne Field Level Winter Camo Prizm 10/49 Napoli 65914",
-"28.23",
-"EUR"
-]
-]
-},
-{
-"q": "select Kobbie Mainoo",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"2023/24 Select Terrace Premier League Camo Kobbie Mainoo ROOKIE /175 #70 PSA 10",
-"115.45",
-"EUR"
-],
-[
-"2023-24 Panini Select Premier League KOBBIE MAINOO Blue Color RC Parallel SP 70",
-"9.25",
-"EUR"
-],
-[
-"Kobbie Mainoo 2024-25 Panini Select Premier League #199 White Sparkle SSP -Man U",
-"84.72",
-"EUR"
-],
-[
-"2024-25 Panini Select Premier League - Stained Glass Kobbie Mainoo #7",
-"256.71",
-"EUR"
-],
-[
-"2024-25 Panini Select Premier League Kobbie Mainoo White Sparkle Prizm SSP ! 💦",
-"90.36",
-"EUR"
-],
-[
-"KOBBIE MAINOO 2023 PANINI SELECT TERRACE WHITE ICE PRIZM RC #D 61/85 PSA 9 POP 5",
-"168.03",
-"EUR"
-],
-[
-"Kobbie Mainoo Select Verde Fluorescente/125 MGC 9 Manchester United",
-"72.16",
-"EUR"
-],
-[
-"2024-25 PANINI SELECT KOBBIE MAINOO PRIZM PURPLE MANCHESTER UNITED",
-"7.96",
-"EUR"
-],
-[
-"Panini Select FIFA 2024-25 Mezzanine Kobbie Mainoo England Tessellation /15",
-"43.29",
-"EUR"
-],
-[
-"Kobbie Mainoo 09/10 Panini Select Fútbol 2024/25 Inglaterra Manchester United",
-"66.00",
-"EUR"
-],
-[
-"Kobbie Mainoo RC 2023/24 Panini Select Premier League Prizm #70 mojo púrpura",
-"40.66",
-"EUR"
-],
-[
-"Kobbie Mainoo PSA 10 Gold Mojo 10/10 2024-25 Select FIFA #233 Pop 1 ",
-"256.72",
-"EUR"
-],
-[
-"Kobbie Mainoo Blanco/20 Panini Select Manchester United",
-"57.73",
-"EUR"
-],
-[
-"2023-24 Select EPL Kobbie Mainoo Multi-Color PSA 10",
-"218.21",
-"EUR"
-],
-[
-"2024-25 select Kobbie Mainoo Red Ice PSA 9",
-"144.03",
-"EUR"
-],
-[
-"2023-24 Select Kobbie Mainoo PSA 10 White Ice Prizm Rookie SSP #/85 RC Card #70",
-"555.45",
-"EUR"
-],
-[
-"Kobbie Mainoo Dragon Scale/48 Panini Select Manchester United",
-"36.08",
-"EUR"
-],
-[
-"2024-25 PANINI SELECT KOBBIE MAINOO ORANGE PRIZM 06/75",
-"68.22",
-"EUR"
-],
-[
-"Topps Select Kobbie Mainoo Patch 2023/24",
-"16.94",
-"EUR"
-],
-[
-"Kobbie Mainoo Panini Prizm Select ACE 9",
-"57.73",
-"EUR"
-],
-[
-"Panini Select 2023-24 Kobbie Mainoo #70 Red Ice RC PSA 10",
-"179.42",
-"EUR"
-],
-[
-"Panini Select Premier League 2024-25 - Kobbie Mainoo #7 Stained Glass Prizm",
-"310.10",
-"EUR"
-],
-[
-"2024-25 Panini Select Fifa Kobbie Mainoo Gold Wave /10",
-"72.82",
-"EUR"
-],
-[
-"Kobbie Mainoo 11/15 Tessellation Mezzanine England Select 2024-2025",
-"50.51",
-"EUR"
-],
-[
-"Kobbie Mainoo 2024-25 Panini Select FIFA Soccer Visionary Prizm PSA 9 #17 SP",
-"112.95",
-"EUR"
-]
-]
-},
-{
-"q": "select Koke",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"Koke Atlético Madrid Panini Select LaLiga 2025-26 First Printt 01/59 Mezzanine L",
-"5.95",
-"EUR"
-],
-[
-"Panini Select 2024-25 Koke Purple Mojo Prizm #109 Atletico Madrid ",
-"3.00",
-"EUR"
-],
-[
-"Panini Select La Liga 2025-26 - Pick your Card",
-"2.49",
-"EUR"
-],
-[
-"2016-17 Panini Select Koke #277 Camo Prizm /20 Atletico de Madrid Soccer Card",
-"20.32",
-"EUR"
-],
-[
-"Koke 2017-18 Panini Select #189 Spain Pink Die-Cut /60",
-"12.00",
-"EUR"
-],
-[
-"Panini 2024/25 Select FIFA Atletico Madrid Koke Tessellation Prizm /15 Card #109",
-"33.10",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA /10 Koke Gold Ice Prizm Exclusive Atletico de Madrid ",
-"33.89",
-"EUR"
-],
-[
-"Koke - MEZZANINE - Panini Select La Liga 2025/26  #124 Atletico Atlético",
-"1.50",
-"EUR"
-],
-[
-"Koke Stained Glass Case Hit - Atletico Madrid 25-26 Panini Select La Liga Soccer",
-"67.83",
-"EUR"
-],
-[
-"Panini Select La Liga 2024-25 - Pick your Card",
+"UCC Match Attax Champions League 2026/27 Einzelkarten 154-315 aussuchen choose",
 "1.49",
 "EUR"
 ],
 [
-"2024-25 Panini Select La Liga - Unstoppable Koke #2 Blue Pulsar Prizm",
-"5.64",
-"EUR"
-],
-[
-"Koke 2017-18 Panini Select #189 Spain Light Blue Die-Cut /249",
-"7.00",
-"EUR"
-],
-[
-"Panini Select Soccer 2017-18 Koke en el embrague camuflado/20",
-"9.90",
-"EUR"
-],
-[
-"Panini Select La Liga Koke #124 08/10 2025-26 ",
-"28.85",
-"EUR"
-],
-[
-"⁠2024-25 Panini Select FIFA Koke Mezzanine Red Wave Parallel /59 #109 Atlético⁠",
-"5.25",
-"EUR"
-],
-[
-"Lewis Cook /20 - 22-23 Panini Select - Bournemouth",
-"5.25",
-"EUR"
-],
-[
-"Koke 2026 Panini Select La Liga Gold Mojo /10 Soccer Card Spain Liga",
-"37.28",
-"EUR"
-],
-[
-"2024-25 PANINI SELECT FIFA GOLD #109 KOKE 9/10 PSA 8",
-"37.27",
-"EUR"
-],
-[
-"2025-26 KOKE 20/28 PANINI SELECT LA LIGA MEZZANINE JADE DRAGON SCALE",
-"12.42",
-"EUR"
-],
-[
-"Panini Select La Liga 2024-25 - Koke #97 Terrace Zebra Prizm C3G 8,0",
-"33.88",
-"EUR"
-],
-[
-"2024-25 Panini Select La Liga KOKE #97 Winter Camo Prizm Terrace /30",
-"9.03",
-"EUR"
-],
-[
-"2017-18 Panini Select #189 Koke España",
-"1.50",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA #109 Koke Atlético de Madrid morado Mojo Prizm",
-"3.00",
-"EUR"
-],
-[
-"2024-25 KOKE 23/99 PANINI SELECT LA LIGA TERRAZA MORADO",
-"5.64",
-"EUR"
-],
-[
-"2016-17 PANINI SELECT KOKE BRONZE PRIZM #277 Ser #25/49 ATLETICO MADRID",
-"19.15",
-"EUR"
-]
-]
-},
-{
-"q": "select Korbin Albert",
-"m": "EBAY_ES",
-"n": 64,
-"titles": [
-[
-"KORBIN ALBERT 25/49 PANINI SELECT FIFA FUTURE WAVE ROOKIE RC #23 2024-25",
-"7.90",
-"EUR"
-],
-[
-"Fútbol femenino 2024-25 Select FIFA Korbin Albert Future Rookie Prizm EE. UU.",
-"7.22",
-"EUR"
-],
-[
-"Korbin Albert 2024-25 Panini Select FIFA Select Future #23 Blue Pulsar",
-"2.25",
-"EUR"
-],
-[
-"Korbin Albert Shrader SILVER PRIZM FUTURE ROOKIE 2024-25 Panini Select #23 RC",
-"2.25",
-"EUR"
-],
-[
-"2024-25 Select FIFA Korbin Albert #23 Future Silver Prizm RC USA 🔥🔥",
-"4.52",
-"EUR"
-],
-[
-"2024-25 Select FIFA Future Korbin Albert Red Wave # 17/49 Prizm USA 2025",
-"16.93",
-"EUR"
-],
-[
-"Soccer Cards 2024-25 Panini Select FIFA ⚽Pick your Card # 1-250 💎PRIZM ⚡ INSERT",
-"1.99",
-"EUR"
-],
-[
-"Korbin Albert 2024-25 Panini Select FIFA Future Silver Prizm RC #23",
-"7.90",
-"EUR"
-],
-[
-"2024-25 Select FIFA Future Silver Prizm Korbin Albert Refractor RC #23 USA",
-"3.38",
-"EUR"
-],
-[
-"2024-25 Select FIFA Select Future Silver Prizm Korbin Albert RC #23 USA",
-"6.77",
-"EUR"
-],
-[
-"2024-25 Select FIFA Korbin Albert Future Rookie Prizm USA Women’s Soccer #23",
-"5.77",
-"EUR"
-],
-[
-"Korbin Albert Silver Prizm 2024-25 Panini Select FIFA Soccer RC Future #23",
-"3.39",
-"EUR"
-],
-[
-"2024-25 Select FIFA Select Future Blue Pulsar Korbin Albert RC #23 USA",
-"13.55",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Korbin Albert FUTURE SILVER PRIZM Rookie #23 USWNT",
-"7.85",
-"EUR"
-],
-[
-"Panini Select FIFA 2024-25 - Select Future Korbin Albert #23 Blue Pulsar Prizm",
-"16.94",
-"EUR"
-],
-[
-"2024-25 Select FIFA Korbin Albert #23 SILVER PRIZM Future Rookie USA USWNT",
-"2.54",
-"EUR"
-],
-[
-"2024-25 Select FIFA Select Korbin Albert Future Blue Pulsar RC #23 EE. UU.",
-"6.77",
-"EUR"
-],
-[
-"Panini Select 2024-25 - Korbin Albert #23 Blue Pulsar Prizm RC Rookie EE. UU.",
-"4.51",
-"EUR"
-],
-[
-"2024-25 Select FIFA Korbin Albert Future Silver Prizm #23",
-"3.03",
-"EUR"
-],
-[
-"2024-25 Select FIFA Select Future Silver Prizm Korbin Albert RC #23 USA",
-"3.38",
-"EUR"
-],
-[
-"2024-25 Select FIFA Select Future Blue Pulsar Korbin Albert RC #23 USA",
-"9.04",
-"EUR"
-],
-[
-"2024-25 Select FIFA Korbin Albert Future Rookie Prizm USA Women’s Soccer #23",
-"5.93",
-"EUR"
-],
-[
-"Tarjeta RC #23 KORBIN ALBERT 2024-25 PANINI SELECT FIFA Future Blue Pulsar PRIZM",
-"11.29",
-"EUR"
-],
-[
-"2024-25 Select FIFA Select Future Blue Pulsar Korbin Albert RC #23 USA",
-"16.93",
-"EUR"
-],
-[
-"2024-25 Select FIFA Select Future Blue Pulsar Korbin Albert RC #23 USA",
-"22.58",
-"EUR"
-]
-]
-},
-{
-"q": "select Kristie Mewis",
-"m": "EBAY_ES",
-"n": 86,
-"titles": [
-[
-"Tarjeta autógrafa de fútbol americano Kristie Mewis 2023-24 Panini Select FIFA PSA 9 plateada",
-"25.98",
-"EUR"
-],
-[
-"2023-24 KRISTIE MEWIS AUTO PANINI SELECT FIFA RED AUTOGRAPHS",
-"20.32",
-"EUR"
-],
-[
-"24-25 Panini Select FIFA Select Signatures Kristie Mewis Blue Pulsar Prizm USWNT",
-"12.42",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Select Signature Kristie Mewis #SS-KME Blue Prizm EE. UU.",
-"11.29",
-"EUR"
-],
-[
-"Autógrafo Panini Select FIFA SSP 2024-25 Kristie Mewis Gold Prizm/10",
-"67.77",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA - Signatures Kristie Mewis #S-KM Blue Pulsar Prizm  ",
-"10.16",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA #S-KM Kristie Mewis Autograph Silver Prizm USA",
-"16.25",
-"EUR"
-],
-[
-"Kristie Mewis Auto 2023-24 Panini Select FIFA Signatures  SILVER",
-"14.11",
-"EUR"
-],
-[
-"Autógrafos de plata de Cristie Mewis Auto Panini Select FIFA 2023-24",
-"11.29",
-"EUR"
-],
-[
-"Panini Select Fifa Soccer 2023/24 - USA - Kristie Mewis 26/49 - AUTO",
-"25.00",
-"EUR"
-],
-[
-"2024-25 Panini Select Fifa - Select Signatures Kristie Mewis #SS-KME Blue Pulsar",
-"7.91",
-"EUR"
-],
-[
-"2024-25 Select FIFA Signatures Purple Prizm 30/49 Kristie Mewis PSA 8 Auto 8d2",
-"136.79",
-"EUR"
-],
-[
-"2023-24 KRISTIE MEWIS AUTO PANINI SELECT FIFA RED AUTOGRAPHS",
-"18.06",
-"EUR"
-],
-[
-"Panini 2 cartas USA equipo femenino, Kirstie Mewis y Rose Lavelle",
-"37.34",
-"EUR"
-],
-[
-"2023-24 Panini Select Kristie Mewis 28/49 Auto Purple Prizm United States #S-KM",
-"30.31",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Kristie Mewis Auto Signatures Red Prizm SP #SS-KME",
-"21.65",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA #S-KM Kristie Mewis Signatures Blue Pulsar",
-"22.58",
-"EUR"
-],
-[
-"2023-24 KRISTIE MEWIS AUTO PANINI SELECT FIFA SILVER AUTOGRAPHS",
-"33.88",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Kristie Mewis Blue Pulsar Prizm Auto #SS-KME",
-"14.68",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA #SS-KME Kristie Mewis Select Signatures Blue Pulsar",
-"22.58",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA Prizm Soccer KRISTIE MEWIS AUTOGRAPHED #S-KM",
-"7.91",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA #SS-KM Kristie Mewis Select Signatures",
-"16.93",
-"EUR"
-],
-[
-"2023-24 KRISTIE MEWIS AUTO PANINI SELECT FIFA SILVER AUTOGRAPHS",
-"28.23",
-"EUR"
-],
-[
-"Kristie Mewis auto 1/5 USA Select FIFA Women’s Football Card",
-"173.18",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA #S-KM Kristie Mewis Signatures",
-"11.61",
-"EUR"
-]
-]
-},
-{
-"q": "select Kylian Mbappe",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"Kylian Mbappé 2020 Panini Select UEFA Euro Granate Prizm/165 Psa10",
-"238.05",
-"EUR"
-],
-[
-"2024-25 Panini Select La Liga Kylian Mbappé Blanco Prizm/20 #232 Real Madrid",
-"158.70",
-"EUR"
-],
-[
-"Parche automático Kylian Mbappe Panini Select Road to FIFA World Cup 2026 ",
-"393.58",
-"EUR"
-],
-[
-"2020 Panini Select Uefa Euro #51 Kylian Mbappe PSA 10",
-"145.00",
-"EUR"
-],
-[
-"2025-26 Panini Select Road To Fifa World Cup Kylian Mbappe Terrace Camo /199 #80",
-"120.00",
-"EUR"
-],
-[
-"Kylian Mbappe 2020 Panini Select UEFA Euro #51 Blue Prizm/225 Francia",
-"90.36",
-"EUR"
-],
-[
-"Kylian Mbappe 2024-25 Fifa Select Camo /135 PSA8",
-"60.00",
-"EUR"
-],
-[
-"2023-24 kylian mbappe select fifa jumbo swatch purple /49 psa 10",
-"200.71",
-"EUR"
-],
-[
-"2017 Panini Select Kylian Mbappe Field Level Rookie RC #224 PSG PSA 9",
-"224.05",
-"EUR"
-],
-[
-"2024-25 Select La Liga Kylian Mbappe Field Level Bronze Checker /59 #232",
-"54.99",
-"EUR"
-],
-[
-"2025-26 Kylian Mbappe Panini La Liga Select WHITE /20 - Field Level #225",
-"373.40",
-"EUR"
-],
-[
-"Terraza Kylian Mbappé 9/10 Gold Wave Panini Select FIFA 2025/26",
-"629.99",
-"EUR"
-],
-[
-"Kylian Mbappe France Real Madrid Panini Select La Liga 24-25 Patch",
-"68.40",
-"EUR"
-],
-[
-"KYLIAN MBAPPE 2025-26 Panini Select Ligue 1 Fútbol Blanco Prizm/20 Monaco",
-"373.41",
-"EUR"
-],
-[
-"2025-26 Panini Select La Liga Kylian Mbappe #225 Field Level Orange Mojo BGS 9.5",
-"112.96",
-"EUR"
-],
-[
-"Panini Prizm Kylian Mbappe 4/5 Relic/patch France",
-"405.51",
-"EUR"
-],
-[
-"Kylian Mbappé #80 Terraza Rosa Hielo 2025-26 Select Road to FIFA World Cup 26",
-"5.00",
-"EUR"
-],
-[
-"2025-26 KYLIAN MBAPPE PANINI SELECT LIGUE 1  PITCHSIDE SIGNATURES AUTO ",
-"532.35",
-"EUR"
-],
-[
-"2020 Panini Select #51 Kylian Mbappe Maroon Prizm /165",
-"180.92",
-"EUR"
-],
-[
-"Kylian Mbappe 2017 Panini Select Unlimited Potential Rookie PSA 10 France",
-"630.13",
-"EUR"
-],
-[
-"2025-26 Panini Select La Liga Kylian Mbappe Auto /49 Purple Few Signatures #SFKM",
-"779.46",
-"EUR"
-],
-[
-"Kylian Mbappe 2025-26 Panini Select La Liga Terrace Orange Mojo Base 071/199 #9",
-"64.00",
-"EUR"
-],
-[
-"Kylian Mbappe 2020 Panini Select Euro #51 PSA 10 GEM MINT France National Team",
-"86.59",
-"EUR"
-],
-[
-"PANINI SELECT ROAD TO WORLD CUP 2026 - KYLIAN MBAPPE - ARTISTIC IMPRESSIONS #2",
-"51.75",
-"EUR"
-],
-[
-"2025-26 Panini Select Ligue 1 Kylian Mbappe AS Monaco ",
-"24.99",
-"EUR"
-]
-]
-},
-{
-"q": "select Lamine Yamal",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"PSA 9 Mint!! 2023 Select FIFA Lamine Yamal AUTO Signatures RC Autograph #S-LY",
-"1820.39",
-"EUR"
-],
-[
-"2025-26 Panini Select Lamine Yamal #220 Field Level Purple Dragon Scale /48",
-"186.71",
-"EUR"
-],
-[
-"25-26 Panini Select La Liga Lamine Yamal Field Level Checker ONLY ONE ON Ebay",
-"373.41",
-"EUR"
-],
-[
-"2025-26 Panini Select Fifa #68 Lamine Yamal Spain",
-"8.99",
-"EUR"
-],
-[
-"Panini Select Lamine Yamal Red Wave /59",
-"105.00",
-"EUR"
-],
-[
-"2024 Select FIFA Lamine Yamal Pink /59 PSA 8 Spain",
-"186.70",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA Lamine Yamal #210 RC Rookie Field Level Red Wave /149",
-"373.41",
-"EUR"
-],
-[
-"2025-26 Panini Select La Liga Lamine Yamal #237 Field Level Blue Checker Prizm",
-"55.06",
-"EUR"
-],
-[
-"2023-24 Panini Select La Liga Lamine Yamal Psa 10 5/49 POP 17 #136",
-"1500.00",
-"EUR"
-],
-[
-"2024/25 FIFA Select Lamine Yamal Nico Williams dual patch Spagna Silver",
-"139.00",
-"EUR"
-],
-[
-"23-24 Panini Select Rookie FC Barcelona RC Lamine Yamal Select Future Silver #15",
-"67.77",
-"EUR"
-],
-[
-"2025-26 Panini Select Terrace #1 Lamine Yamal Winter Camo /30 Barcelona",
-"155.05",
-"EUR"
-],
-[
-"2025-26 Panini Select La Liga Lamine Yamal Future #23",
-"16.00",
-"EUR"
-],
-[
-"Lamine Yamal #210 RC Rookie 23 24 2023 2024 Select Fifa Silver Psa 9",
-"300.00",
-"EUR"
-],
-[
-"2025-26 Panini Select Camino a la Copa Mundial de la FIFA 2026 Lamine Yamal PRIZM PÚRPURA M.",
-"33.88",
-"EUR"
-],
-[
-"Lamine Yamal 2025-26 Panini Select La Liga Stained Glass Case Hit SSP #21 Barca",
-"1544.52",
-"EUR"
-],
-[
-"Vidrieras Panini Select La Liga 2024/25 Lamine Yamal PSA 9 COMO NUEVAS",
-"1290.00",
-"EUR"
-],
-[
-"Panini 2024-25 Select La Liga Blanco Lamine Yamal /20 #150",
-"420.08",
-"EUR"
-],
-[
-"2023-24 Panini Select La Liga - Field Level Lamine Yamal #229 Blue Prizm PSA 10",
-"886.86",
-"EUR"
-],
-[
-"2023 Select Lamine Yamal Pink Mojo /199 Rookie Barcelona FIFA Terrace No. 98",
-"233.38",
-"EUR"
-],
-[
-"Lamine Yamal Select 2025/26",
-"8.00",
-"EUR"
-],
-[
-"Vidrieras Panini Select FIFA 2024 2025 Lamine Yamal VER FOTOS",
-"500.00",
-"EUR"
-],
-[
-"LAMINE YAMAL 2024 PANINI SELECT FIFA 190 TESSELLATION PRIZM /15 SP PSA 9 NO 10'S",
-"1418.08",
-"EUR"
-],
-[
-"2026 PANINI Select World Cup Soccer PRIZM Field Level Card Lamine Yamal Spain ",
-"17.99",
-"EUR"
-],
-[
-"2023-24 Select La Liga Lamine Yamal Multicolor Rookie RC #229 ~98 SP",
-"280.05",
-"EUR"
-]
-]
-},
-{
-"q": "select Lautaro Martinez",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"2023-24 Panini Select FIFA Jumbo Swatches Lautaro Martinez Purple /49 Inter",
-"14.99",
-"EUR"
-],
-[
-"2025-26 Panini Select Serie A Lautaro Martínez Pocas firmas automático dorado 4/10",
-"163.73",
-"EUR"
-],
-[
-"Lautaro Martinez SSP 2023-24 Panini Select FIFA Artistic Impressions #5",
-"22.58",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie A Lautaro Martinez Snapshots Green Prizm 1/5 #23",
-"144.30",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie A Lautaro Martinez White Prizm Auto 24/25 #SS-LMA",
-"115.44",
-"EUR"
-],
-[
-"2024-25 Panini Select Fifa - Field Level Lautaro Martinez #231 Checkerboard SSP",
-"129.90",
-"EUR"
-],
-[
-"lautaro martinez Select 2026 World Cup Serial Numbered 03 Out Of 03 Auto",
-"568.83",
-"EUR"
-],
-[
-"Panini Select Serie A Lautaro Martinez Stained Glass Prizm #7",
-"144.30",
-"EUR"
-],
-[
-"Parche Doble Naranja 2025-26 Select Serie A Pio Esposito Lautaro Martínez /49 Inter",
-"100.53",
-"EUR"
-],
-[
-"2022-23 LAUTARO MARTINEZ /20 PANINI SELECT SERIE A ZEBRA STRIPE",
-"78.66",
-"EUR"
-],
-[
-"24-25 Panini Select Lautaro Martínez Auto Inter Milán",
-"50.00",
-"EUR"
-],
-[
-"2025-26 Select Road to FIFA World Cup Lautaro Martínez Field Level Tie-Dye #/25",
-"22.58",
-"EUR"
-],
-[
-"Lautaro Martínez, Pavo Real, MGC 10, Panini Select Serie A 2024/25",
-"57.73",
-"EUR"
-],
-[
-"Panini Select Serie A Lautaro Martínez Field Level Prizm #210 14/20",
-"93.79",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie A Lautaro Martinez Terrace Black Prizm 1/1 #9 Inter",
-"775.23",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie A Lautaro Martinez Winter Camo 15/30 #9 Terrace",
-"43.28",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA - Nivel de campo Lautaro Martínez #216 Zebra Prizm /25",
-"111.83",
-"EUR"
-],
-[
-"2023-24 Select FIFA LAUTARO MARTINEZ Artistic Impressions SSP #5 PSA 10 (768)",
-"147.11",
-"EUR"
-],
-[
-"2026 Panini Select Serie A Lautaro Martinez Field Level /18 Dragon Scale Prizm",
-"40.66",
-"EUR"
-],
-[
-"Lautaro Martinez Zebra PRIZM 2022-23 Panini Select ARGENTINA MEZZANINE #102 /25",
-"36.08",
-"EUR"
-],
-[
-"LAUTARO MARTINEZ (3 of 15) Panini Select Series A Prizm Tie Dye Relic Auto",
-"303.40",
-"EUR"
-],
-[
-"Panini Select Road to FIFA WC 2026 Lautaro Martinez Purple Prizm #201 094/150 NM",
-"10.27",
-"EUR"
-],
-[
-"Panini 2025-26 Select Road to FIFA World Cup Stained Glass  Lautaro Martínez #2",
-"67.47",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Lautaro Martinez Auto #SS-LM Argentina",
-"51.34",
-"EUR"
-],
-[
-"2023-24 Panini Select Lautaro Martinez Artistic Impressions - Case Hit - Inter",
-"30.14",
-"EUR"
-]
-]
-},
-{
-"q": "select Leandro Trossard",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"Leandro Trossard /30 Winter Camouflage Panini Select Arsenal London Belgien",
-"9.99",
-"EUR"
-],
-[
-"Leandro Trossard Tie-Dye /49 PSA10",
-"79.37",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Leandro Trossard Field Camo #/135 Arsenal PSA",
-"22.58",
-"EUR"
-],
-[
-"2026 Panini Select Fifa World Cup Leandro Trossard /749 Orange Ice 161 Belgium",
-"4.99",
-"EUR"
-],
-[
-"Panini Select Road to FIFA World Cup 2026 - Pick your Card",
-"1.99",
-"EUR"
-],
-[
-"2025-26 Panini Select Road to World Cup Mezzanine Purple Mojo #101-200",
-"11.29",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Mezzanine Leandro Trossard #115 Peacock Prizm",
-"141.20",
-"EUR"
-],
-[
-"Panini Select FIFA 2024-25 Leandro Trossard Arsenal Mezzanine Blanco Brillo SSP",
-"20.32",
-"EUR"
-],
-[
-"Leandro Trossard /49 Tie-Dye Mezzanine Prizm Panini Select EPL 2023-24 Arsenal",
-"65.65",
-"EUR"
-],
-[
-"Leandro Trossard 2024-25 Panini Select Imparable Red Wave/49 MGC 9 Arsenal",
-"72.15",
-"EUR"
-],
-[
-"Leandro Trossard 2024-25 Panini Select Fifa #220 Field Level Arsenal ",
-"2.00",
-"EUR"
-],
-[
-"2023/24 Panini Select Prizm Green /5 Arsenal Leandro Trossard Epl",
-"96.00",
-"EUR"
-],
-[
-"2025-26 Panini Select Leandro Trossard 2 Card Lot Ice /380 Pink Mojo /399",
-"10.16",
-"EUR"
-],
-[
-"Panini Select Leandro Trossard 16/75  Mezzanine Arsenal Belgium World Cup",
-"9.29",
-"EUR"
-],
-[
-"Leandro Trossard 2023-24 Panini Prizm EPL Arsenal Tiger Stripe Choice Prizm SSP",
-"67.77",
-"EUR"
-],
-[
-"2024-25 Panini Select  FIFA Arsenal Leandro Trossard Gold Mojo /10",
-"96.01",
-"EUR"
-],
-[
-"2024-25 Priemer League select Leandro Trossard Artistic Impressions Case hit🔥⚽️",
-"33.88",
-"EUR"
-],
-[
-"2024-25 Panini Select Leandro Trossard Mezzanine Bronze Checker 34/75 61202",
-"11.29",
-"EUR"
-],
-[
-"Copa Mundial Panini Select 2025/26 Leandro Trossard Azul Camuflaje/49 Arsenal Bélgica",
-"6.77",
-"EUR"
-],
-[
-"2024 PANINI SELECT FIFA LEANDRO TROSSARD ARSENAL FC #220",
-"2.99",
-"EUR"
-],
-[
-"2024/25 Panini Select Prizm Verde/5 Arsenal Leandro Trossard FIFA PSA 8",
-"124.24",
-"EUR"
-],
-[
-"Leandro Trossard 2025-26 Select Road to World Cup Mezzanine Panini Logo /61 #161",
-"62.12",
-"EUR"
-],
-[
-"PANINI SELECT 23/24 LEANDRO TROSSARD ARSENAL INVIERNO CAMUFLAJE 48/110",
-"14.36",
-"EUR"
-],
-[
-"2024 Select FIFA Field Level Gold Wave Prizm 10/10 Leandro Trossard PSA 9 11s3",
-"267.86",
-"EUR"
-],
-[
-"2025-26 Select Road to World Cup Leandro Trossard Mezzanine Green Prizm 5/5 SSP",
-"56.47",
-"EUR"
-]
-]
-},
-{
-"q": "select Leroy Sane",
-"m": "EBAY_ES",
-"n": 134,
-"titles": [
-[
-"2023-24 Panini Fifa Select Leroy Sane Visonary Case Hit PSA 9 DFB",
-"25.00",
-"EUR"
-],
-[
-"Panini Select FIFA 2022-23 - Leroy Sane #140 - VERDADERO Gold Prizm #/10 - Alemania",
-"22.58",
-"EUR"
-],
-[
-"2022-23 Select FIFA #140 Leroy Sane Gold Wave Mezzanine/10",
-"50.83",
-"EUR"
-],
-[
-"2022-23 Select FIFA Mezzanine Tie-Dye Prizm - Leroy Sane /49 - Alemania",
-"6.60",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA Leroy Sane #10 Visionary Case Hit - Germany",
-"12.43",
-"EUR"
-],
-[
-"Leroy Sane 2023-24 Panini Select FIFA Purple /49 Prizm Game Used Patch NRMT+",
-"22.58",
-"EUR"
-],
-[
-"2023-24 LEROY SANE JERSEY PANINI SELECT FIFA SILVER SELECT SWATCHES",
-"14.68",
-"EUR"
-],
-[
-"Panini Select FIFA 2024-25 No. 3 Leroy Sane Artistic Impressions SP",
-"11.29",
-"EUR"
-],
-[
-"Leroy Sane - Silver Prizm - Snapshots - 2024-25 Panini Select FIFA - Germany",
-"1.47",
-"EUR"
-],
-[
-"Panini Select FIFA 2022-23 - Leroy Sane #140 - VERDADERO Gold Prizm /10 - Alemania",
-"22.58",
-"EUR"
-],
-[
-"Leroy Sane - Alemania - Panini Select Snapshots",
-"3.03",
-"EUR"
-],
-[
-"Panini Select FIFA Fútbol 2022-23 Nº 8 ecualizadores Leroy Sane rosa/25",
-"39.54",
-"EUR"
-],
-[
-"2024-25 Select FIFA Soccer SNAPSHOTS SILVER PRIZM - COMPLETE YOUR SET - YOU PICK",
-"3.39",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA - Snapshots Leroy Sane Silver Prizm #1 Germany",
-"1.68",
-"EUR"
-],
-[
-"Germany 20 Card Lot Fullkrug Kimmich Sane Gnabry Donruss Select Parallels Soccer",
-"24.84",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA Silver Prizm Swatches LEROY SANE Germany #SSF-LS",
-"22.58",
-"EUR"
-],
-[
-"Leroy Sane 2022-23 Panini Select /60",
-"14.68",
-"EUR"
-],
-[
-"2022-23 Panini Select FIFA Leroy Sane Gold Prizm /10 Germany Mezzanine #140",
-"28.24",
-"EUR"
-],
-[
-"Lote de 2 cartas Panini Select World Cup 2026 Leroy Sane rojo/blanco/azul Alemania",
-"4.51",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA Select Swatches Leroy Sane #SSF-LS",
-"5.51",
-"EUR"
-],
-[
-"Leroy Sane 2023-24 Panini Select FIFA Visionary Case Hit Prizm SSP NRMT+ Germany",
-"84.72",
-"EUR"
-],
-[
-"2022-23 PANINI SELECT LEROY SANE #140 RED WAVE PRIZM GERMANY",
-"4.52",
-"EUR"
-],
-[
-"Leroy Sane 2023-24 Panini Select FIFA Purple /49 Prizm Game Used Patch NRMT+",
-"62.13",
-"EUR"
-],
-[
-"2022-23 Panini Select FIFA Mezzanine White Prizm 20/20 Leroy Sane #140 0dz2",
-"12.63",
-"EUR"
-],
-[
-"Leroy Sane 2022-23 Panini Select FIFA Purple Prizm /75 NRMT+ Germany Mezzanine",
-"38.41",
-"EUR"
-]
-]
-},
-{
-"q": "select Levi Colwill",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"2023 Panini Select Premier League Terrace Pink Mojo Prizm /325 Levi Colwill 1h1o",
-"4.25",
-"EUR"
-],
-[
-"Levi Colwill 2022-23 Select RC Gold Mezzanine Prizm /10 Chelsea Brighton Rookie",
-"50.83",
-"EUR"
-],
-[
-"2022/23 Panini Select Levi Colwill Rookie Mezzanine púrpura 112/199 #156",
-"1.99",
-"EUR"
-],
-[
-"2023-24 Panini Select Levi Colwill / Malo Gusto Tie-Dye Prizm Dual Patch 15/25",
-"104.01",
-"EUR"
-],
-[
-"2024-25 Panini Select Premier League Levi Colwill Peacock Prizm SP Chelsea PSA 9",
-"40.63",
-"EUR"
-],
-[
-"2023-24 Panini Select #DS-LM Levi Colwill Malo Gusto Dual Patch Gold Prizm /10",
-"186.71",
-"EUR"
-],
-[
-"2022-23 Panini Select Premier League Levi Colwill RC Camuflaje 4/199 Brighton Albion",
-"6.49",
-"EUR"
-],
-[
-"Muestras Panini Select FIFA 2024-25 Levi Colwill Chelsea",
-"7.99",
-"EUR"
-],
-[
-"2024 PANINI SELECT PREMIER LEAGUE LEVI COLWILL CHELSEA FC #181",
-"1.46",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Doble Reliquia Noni Madueke Levi Colwill Inglaterra",
-"9.99",
-"EUR"
-],
-[
-"2022-23 Panini Select EPL #156 Levi Colwill White Sparkle Prizm RC PSA 9",
-"50.83",
-"EUR"
-],
-[
-"2023-24 Panini Select #DS-LM Levi Colwill Malo Gusto Dual Patch Purple Prizm /49",
-"28.23",
-"EUR"
-],
-[
-"Panini Select Premier League 2022-23 Levi Colwill #156 Gold /10 RC Chelsea",
-"55.54",
-"EUR"
-],
-[
-"Panini Select 2023-24 Premier League Levi Colwill #33 Chelsea Terrace Prizm /49",
-"11.29",
-"EUR"
-],
-[
-"Levi Colwill /48 Chelsea FC Panini Prizm Select 2024-25",
-"7.20",
-"EUR"
-],
-[
-"Panini Premier League Select 2024/25 - # 181 - LEVI COLWILL - Chelsea",
-"2.15",
-"EUR"
-],
-[
-"Levi Colwill 2023-24 Panini Select Premier League Swatches Jersey Silver #SW-LC",
-"5.65",
-"EUR"
-],
-[
-"2024-25 Select Premier League Mezzanine White Prizm Levi Colwill #5/20",
-"22.58",
-"EUR"
-],
-[
-"Parche LEVI COLWILL 2023-24 Panini Select Premier Gold Prizm #'d 1/10 Chelsea",
-"46.30",
-"EUR"
-],
-[
-"Parche Levi Colwill EPL Select /49 Chelsea. 855",
-"23.45",
-"EUR"
-],
-[
-"2023-24 Panini Select EPL #SS-LC Levi Colwill Select Swatches Silver Prizm",
-"5.65",
-"EUR"
-],
-[
-"2024-25 Panini Select Premier League #181 Levi Colwill White Ice #/85",
-"11.30",
-"EUR"
-],
-[
-"Levi Colwill 2023 Panini Select RC camuflaje/199 MGC grado 10",
-"33.74",
-"EUR"
-],
-[
-"Levi Colwill Panini Select White Sparkle SSP Rookie - Brighton, Chelsea",
-"25.98",
-"EUR"
-],
-[
-"Levi Colwill 2022-23 Panini Select /49 RC",
-"22.58",
-"EUR"
-]
-]
-},
-{
-"q": "select Lily Yohannes",
-"m": "EBAY_ES",
-"n": 98,
-"titles": [
-[
-"2024-25 Select FIFA Mezzanine Lily Yohannes USA USWNT Rookie RC GREEN ICE SSP",
-"19.99",
-"EUR"
-],
-[
-"Lily Yohannes 2024-25 Panini Select FIFA Gold Ice RC /10 #194 USA USWNT",
-"186.70",
-"EUR"
-],
-[
-"Lily Yohannes 2024-25 Panini Select FIFA Gold Rookie /10 # PSA 8 #194 USA USWNT",
-"280.06",
-"EUR"
-],
-[
-"Lily Yohannes 2024 2024-25 Panini Select FIFA Visionary Prizm #6 Rookie RC SSP",
-"135.55",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Mezzanine Lily Yohannes #194 Camo Prizm /135",
-"23.79",
-"EUR"
-],
-[
-"Lily Yohannes 2024-25 Panini Select FIFA Tessellation RC/15 #194 EE. UU. PSA 10",
-"746.82",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Mezzanine Winter Camo Prizm 21/30 Lily Yohannes 16n8",
-"37.31",
-"EUR"
-],
-[
-"Lily Yohannes Rookie Red SP Mezzanine Prizm Panini Select FIFA 2025 USA U.S",
-"14.43",
-"EUR"
-],
-[
-"Lily Yohannes 2024-25 Panini Select FIFA RC Mezzanine Red Prizm #194",
-"22.58",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Mezzanine Flash Prizm Lily Yohannes #194 1u5p",
-"24.32",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA - Lily Yohannes #194 RC Camo /135 United States",
-"24.53",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Tie-Dye #/25 Lily Yohannes RC United States",
-"84.02",
-"EUR"
-],
-[
-"Panini FIFA Select Bundle Cavan Sullivan, Lily Yohannes, Haaland 3 x /299 SPC",
-"41.84",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Lily Yohannes Visionary SP Rookie RC #6 USWNT",
-"112.95",
-"EUR"
-],
-[
-"Panini 2024-25 Select FIFA Mezzanine Lily Yohannes #194 mojo púrpura/399",
-"11.30",
-"EUR"
-],
-[
-"[x2] Cavan Sullivan RC / Lily Yohannes RC 2024 Panini Select FIFA USA World Cup",
-"6.29",
-"EUR"
-],
-[
-"2024 Select FIFA Mezzanine Jade Dragon Scale Prizm 12/28 Lily Yohannes #194 1u5p",
-"130.17",
-"EUR"
-],
-[
-"2024 Panini Select FIFA Mezzanine Bronze Checker Prizm 55/75 Lily Yohannes 16wc",
-"129.86",
-"EUR"
-],
-[
-"2024-25 PANINI SELECT FIFA LILY YOHANNES RC #194 RED WAVE MEZZANINE SER# 53/59",
-"55.35",
-"EUR"
-],
-[
-"Lily Yohannes Multicolor Panini Select FIFA - Multicolor 194 Casi Nuevo",
-"3.00",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA - Lily Yohannes #194 RC camuflaje /135 Estados Unidos",
-"22.58",
-"EUR"
-],
-[
-"Lily Yohannes 2024-25 Blue Velocity Prizm Select FIFA #194 USA Rookie RC Card",
-"9.03",
-"EUR"
-],
-[
-"LILY YOHANNES 2024-25 Select FIFA #194 CAMO PRIZM ~ USWNT #'d /135",
-"22.58",
-"EUR"
-],
-[
-"2024-25 Panini Select Fifa - Mezzanine Lily Yohannes #194 (RC)",
-"5.65",
-"EUR"
-],
-[
-"2024-25 Panini Select Fifa - Mezzanine Lily Yohannes #194 Camo Prizm /135",
-"22.58",
-"EUR"
-]
-]
-},
-{
-"q": "select Lionel Messi",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"Panini Select Road To FIFA World Cup 2026 Lionel Messi Visionary CASE HIT SSP",
-"190.83",
-"EUR"
-],
-[
-"Fútbol Panini Select 2015-16 #65 Lionel Messi",
-"10.00",
-"EUR"
-],
-[
-"Lionel Messi /149 #221 Select Fifa 2023-24 Red Wave PSA 9 POP Low",
-"149.00",
-"EUR"
-],
-[
-"Lionel Messi 2025 Select Field Level Red White Blue",
-"22.59",
-"EUR"
-],
-[
-"2023-24 Topps Finest Lamine Yamal & Fermín López - UEFA UCC - Doble Auto - PSA 7",
-"345.41",
-"EUR"
-],
-[
-"2025-26 Panini Select Ligue 1 Lionel Messi Field Level Red /55",
-"50.00",
-"EUR"
-],
-[
-"Panini FIFA Select 2025-2026 Terrace Lionel Messi #56",
-"4.90",
-"EUR"
-],
-[
-"Panini Select 2017/18 Top of the Class Lionel Messi #TC-10 Argentinien",
-"349.99",
-"EUR"
-],
-[
-"Lionel Messi 2017 Panini Select #76 Checkerboard Prizm",
-"210.04",
-"EUR"
-],
-[
-"2016 Panini Select #2 Lionel Messi Silver Prizm Argentina National Team",
-"146.84",
-"EUR"
-],
-[
-"2017 Lionel Messi Panini Select SILVER PSA 9!",
-"233.38",
-"EUR"
-],
-[
-"2015 Panini Select #65 Lionel Messi Striped Jersey Argentina PSA 10",
-"350.00",
-"EUR"
-],
-[
-"LIONEL MESSI 2022-23 PANINI SELECT LA LIGA #SW-LEO MUESTRAS CAMISETA PLATA PREMIO",
-"210.04",
-"EUR"
-],
-[
-"Lionel Messi 2025 Panini Select Field Level Red /55 PSG #224 RARE ",
-"137.66",
-"EUR"
-],
-[
-"2025-26 Panini Select Lionel Messi Equalizers Silver Prizm #17 ",
-"21.00",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA - Lionel Messi #221 - Field Level Silver Prizm",
-"39.54",
-"EUR"
-],
-[
-"2016-17 Panini Select Soccer - Lionel Messi Argentina - #2",
-"29.95",
-"EUR"
-],
-[
-"Terraza Copa Mundial Panini Select Road 2025-26 Lionel Messi #56 White Ice 035/129",
-"326.74",
-"EUR"
-],
-[
-"2017-18 Panini Select - Equalizers Lionel Messi #EQ-26",
-"224.05",
-"EUR"
-],
-[
-"Panini FIFA Select 2025-2026 Field Level Lionel Messi #210",
-"9.90",
-"EUR"
-],
-[
-"Panini Select 2016 Lionel Messi Field Level #286 Barcelona",
-"111.83",
-"EUR"
-],
-[
-"2025-26 Select Road to FIFA World Cup 2026 Lionel Messi Equalizers Blue Pulsar",
-"34.61",
-"EUR"
-],
-[
-"Panini 2015-16 Select Equalizers Lionel Messi #1 Red Prizm /199 Argentina",
-"233.38",
-"EUR"
-],
-[
-"2026 PANINI Select World Cup Soccer Pink ICE Field Level Lionel Messi Argentina",
-"32.99",
-"EUR"
-],
-[
-"2024-25 FIFA Select Lionel Messi #244 Field Level Silver PSA 10",
-"326.74",
-"EUR"
-]
-]
-},
-{
-"q": "select Lisandro Martinez",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"2024-25 Select English Premier League Select Mem #30 Lisandro Martinez Jersey",
-"20.33",
-"EUR"
-],
-[
-"Panini Select FIFA Soccer 2024-25 | Lisandro Martinez | Argentina | #57 | /75",
-"7.50",
-"EUR"
-],
-[
-"Panini 2024/25 Select PL Lisandro Martinez Purple Prizm Patch /49 Card #SM-LM",
-"18.39",
-"EUR"
-],
-[
-"Lisandro Martinez Man Utd Blanco Brillo SSP Panini Select 2023-4",
-"28.86",
-"EUR"
-],
-[
-"2022-23 Panini Select FIFA - Lisandro Martinez Unstoppable Insert",
-"3.15",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA Imparable Argentina Lisandro Martínez",
-"3.99",
-"EUR"
-],
-[
-"2023-24 Panini Select Premier League Lisandro Martinez Orange Ice Prizm /145",
-"3.72",
-"EUR"
-],
-[
-"2024-25 Panini Select Lisandro Martinez Memorabilia Patch Man United SM-LM",
-"44.13",
-"EUR"
-],
-[
-"Lisandro Martinez /20 White Panini Select Premier League Manchester United PSA 7",
-"57.73",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Lisandro Martinez Terrace Camo Prizm #57 /135",
-"12.98",
-"EUR"
-],
-[
-"2024-25 Select FIFA Terrace Level Tie-Dye Prizm Lisandro Martinez #/25 H",
-"22.07",
-"EUR"
-],
-[
-"2022-23 Panini Select Premier League Lisandro Martinez #128 White Ice /25",
-"28.23",
-"EUR"
-],
-[
-"Panini Select FIFA 2024-25 Lisandro Martinez Terrace Tessellation Prizm #57 /15",
-"29.36",
-"EUR"
-],
-[
-"Panini Select Premier League 2024/25 Lisandro Martinez, Gold Prizm /10 Bookend",
-"43.29",
-"EUR"
-],
-[
-"Lisandro Martinez 2022-23 Select Premier League Red Ice ",
-"4.24",
-"EUR"
-],
-[
-"2023-24 Panini Select EPL - Lisandro Martinez - Swatch Prizm Man United #SM-LM",
-"16.94",
-"EUR"
-],
-[
-"Lisandro Martinez Manchester Utd Red Wave SP Panini Select 2022-23",
-"14.43",
-"EUR"
-],
-[
-"2024-25 LISANDRO MARTINEZ 57/59 PANINI SELECT FIFA WAVE TERRAZA ROJA",
-"10.16",
-"EUR"
-],
-[
-"2023-24 Panini Select Premier EPL LISANDRO MARTINEZ Blanco Brillo Prizm SSP",
-"36.14",
-"EUR"
-],
-[
-"Lisandro Martinez Man Utd Green Cracked Ice SSP Panini Select 2023-4",
-"28.86",
-"EUR"
-],
-[
-"Panini 2023-24 Select Mezzanine Lisandro Martinez Man Utd #170 White /20 ",
-"17.32",
-"EUR"
-],
-[
-"2023-24 Panini Select EPL Soccer, Lisandro Martinez, White Cracked Ice /85",
-"15.81",
-"EUR"
-],
-[
-"2023-24 Select Lisandro Martinez Mezzanine Red Ice Prizm Man U #170 SGC 9.5",
-"39.54",
-"EUR"
-],
-[
-"2024-25 Panini Select Fifa - Terrace Lisandro Martinez #57 Gold Prizm /10",
-"178.89",
-"EUR"
-],
-[
-"2023-24 Panini Select FIFA - Unstoppable Lisandro Martinez #3 Blue Pulsar Prizm",
-"2.24",
-"EUR"
-]
-]
-},
-{
-"q": "select Lorenzo Pellegrini",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"Estuche de vidrieras Panini Select Serie A 2024/25 Lorenzo Pellegrini Roma Hit",
-"69.90",
-"EUR"
-],
-[
-"2024-25 Select Serie A Soule Pellegrini Tie Dye Muestra/25",
-"39.54",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie A LORENZO PELLEGRINI Dragon Scale Prizm 16/18",
-"14.68",
-"EUR"
-],
-[
-"2025-26 Panini Select Serie A- Lorenzo Pellegrini Blanco Prizm/20 AS Roma",
-"9.11",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Equalizers Prizm Green Lorenzo Pellegrini /5 Italy",
-"35.66",
-"EUR"
-],
-[
-"Panini Select Serie A 2023-24 - Pick your Card",
-"1.49",
-"EUR"
-],
-[
-"Panini Select Serie A 2025-26 - Elige tu tarjeta",
-"1.99",
-"EUR"
-],
-[
-"Lorenzo Pellegrini /25 Tie-Dye #20 Panini Select Serie A 2023-24 Roma Mezzanine",
-"15.00",
-"EUR"
-],
-[
-"Lorenzo Pellegrini Steined Glass Panini Select 2024/25",
-"157.00",
-"EUR"
-],
-[
-"Lorenzo Pellegrini Steined Glass Panini Select 2024/25",
-"157.00",
-"EUR"
-],
-[
-"Panini Select Serie A 2024-25 Lorenzo Pellegrini Stained Glass Prizm #8 Roma SP",
-"124.24",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie A LORENZO PELLEGRINI Field Dragon Scale Prizm 11/18",
-"14.68",
-"EUR"
-],
-[
-"Panini Select Serie A 2022-23 - Elige tu tarjeta",
+"Topps Match Attax Champions League 26/27 Abde Ezzalzouli ",
 "1.00",
 "EUR"
 ],
 [
-"2022-23 Panini Select FIFA LORENZO PELLEGRINI Purple Prizm Patch #39/49 Italy",
-"13.55",
-"EUR"
-],
-[
-"Lorenzo Pellegrini - Panini Select Serie A - AS Roma - Terraza Púrpura Prizm - #1",
-"1.59",
-"EUR"
-],
-[
-"2022-23 Select FIFA Lorenzo Pellegrini Memorabilia Tie-Dye Prizm 17/25 #SM-LPI",
-"11.29",
-"EUR"
-],
-[
-"Lorenzo Pellegrini 2022-23 Panini Select Serie A Select Stars Gold/10",
-"45.17",
-"EUR"
-],
-[
-"Lorenzo Pellegrini 2025-26 Select Serie A Field Level White Prizm 11/20",
-"23.57",
-"EUR"
-],
-[
-"2022-23 Panini Select Purple Prism Jersey Lorenzo Pellegrini /49 Italy AS Roma",
-"13.55",
-"EUR"
-],
-[
-"2024 Select Serie A Mezzanine Red Wave Prizm /38 Lorenzo Pellegrini #177 ",
-"10.16",
-"EUR"
-],
-[
-"2023-24 Select Serie A Unstoppable Gold Lorenzo Pellegrini #08/10 - Roma",
-"30.00",
-"EUR"
-],
-[
-"Lorenzo Pellegrini 2024-25 Panini Select Serie A Tie-Dye 224 #/25 Roma",
-"22.58",
-"EUR"
-],
-[
-"2023-24 Select Serie A Winter Camo Lorenzo Pellegrini #23/30 - Roma",
-"16.00",
-"EUR"
-],
-[
-"2025-26 Select Serie A Fútbol Lorenzo Pellegrini Select Memorabilia Tie-Dye /25",
-"27.11",
-"EUR"
-],
-[
-"2023-24 Select Serie A Winter White Lorenzo Pellegrini #10/15 - Roma",
-"24.00",
-"EUR"
-]
-]
-},
-{
-"q": "select Lorenzo Torriani",
-"m": "EBAY_ES",
-"n": 103,
-"titles": [
-[
-"Panini Select Serie a 2024-25 - Terraza Lorenzo Torriani Oro/10",
-"84.02",
-"EUR"
-],
-[
-"Panini Select 24-25 Mezzanine Lorenzo Torriani RC Cracked Ice /10 Gold AC Milan",
-"115.45",
-"EUR"
-],
-[
-"Rookie Card Panini Select Serie A 2024-25 - Pick your player!",
-"1.31",
-"EUR"
-],
-[
-"LORENZO TORRIANI 2024-25 Select FIFA #143 WINTER CAMO PRIZM ~ AC Milan RC /30",
-"22.58",
-"EUR"
-],
-[
-"Lorenzo Torriani 2024-25 Panini Select FIFA White Prizm /20 AC Milan #53",
-"22.59",
-"EUR"
-],
-[
-"Lorenzo Torriani 2024-25 Panini Select #143 Green Cracked Ice Mezzanine (RC) SSP",
-"19.19",
-"EUR"
-],
-[
-"Panini Select Soccer Serie A 2024 2025 Lorenzo Torriani Mezzanine Black 1/1",
-"590.00",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie A LORENZO TORRIANI RC Dragon Scale Prizm 7/18",
-"22.58",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA - Mezzanine Lorenzo Torriani #143 Pink Prizm/59 (RC)",
-"5.64",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie A Terrace Lorenzo Torriani #53 (RC) White Camo",
-"7.91",
-"EUR"
-],
-[
-"2024 Select Serie A Terrace Gold Prizm/10 Lorenzo Torriani #53 Rookie RC 18is",
-"52.89",
-"EUR"
-],
-[
-"Lorenzo Torriani 2024-25 Panini Select FIFA White Sparkle Prizm SSP Rookie NRMT+",
-"135.55",
-"EUR"
-],
-[
-"2024 Select FIFA BASE DE FÚTBOL -- COMPLETA TU SET -- TÚ ELIGES",
-"2.26",
-"EUR"
-],
-[
-"2024-25 Panini Select Fifa - Mezzanine Lorenzo Torriani #143 Pandora Prizm (RC)",
-"1.70",
-"EUR"
-],
-[
-"2024-25 Panini Select Lorenzo Torriani Mezzanine Prizm /135 RC – AC Milan Rookie",
-"7.20",
-"EUR"
-],
-[
-"Lorenzo Torriani A.C. Milan Rookie Card (RC) | Blue Lazer | 2024-25 Select FIFA",
-"3.05",
-"EUR"
-],
-[
-"Lorenzo Torriani AC Milan 2024-25 Panini Select Orange Diamond Rookie Card /125",
-"7.94",
-"EUR"
-],
-[
-"Lorenzo Torriani #143 2024-25 Panini Select FIFA Pink #47/59",
-"5.64",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie A - Lorenzo Torriani Terraza Roja Novato AC Milan",
-"3.61",
-"EUR"
-],
-[
-"2024 Panini Select FIFA Mezzanine Gold Prizm 1/10 Lorenzo Torriani Rookie RC 7ez",
-"98.37",
-"EUR"
-],
-[
-"LORENZO TORRIANI 2024-25 Select FIFA #143 BRONZE CHECKERBOARD ~ AC Milan #'d /75",
-"16.93",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA - Lorenzo Torriani Mezzanine #143 Pandora Prizm (RC)",
-"3.38",
-"EUR"
-],
-[
-"2024 Select FIFA Mezzanine White Sparkle Prizm Lorenzo Torriani Rookie RC 13ql",
-"26.91",
-"EUR"
-],
-[
-"Lorenzo Torriani 2024-25 Panini Select Serie A #53 RC Flash Terrace",
-"1.70",
-"EUR"
-],
-[
-"2024-25 Panini Select Fifa - Mezzanine Lorenzo Torriani #143 Blue Lazer Prizm...",
-"4.52",
-"EUR"
-]
-]
-},
-{
-"q": "select Lucas Bergvall",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"Panini Select FIFA Lucas Bergvall RC Gold 2024-25/10",
-"169.43",
-"EUR"
-],
-[
-"2024-25 SELECT LUCAS BERGVALL TESSELLATION /15 RC PSA 10",
-"186.71",
-"EUR"
-],
-[
-"2024-25 PANINI SELECT LUCAS BERGVALL ROOKIE PURPLE PRIZM 105/140",
-"13.42",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA #192 Lucas Bergvall novato camuflaje Prizm RC/135",
-"16.93",
-"EUR"
-],
-[
-"Topps 2024-25 Lucas Bergvall 32-Card Rookie Lot Finest/Select",
-"33.89",
-"EUR"
-],
-[
-"Lucas Bergvall 2024-25 Panini Select FIFA Purple Prizm/49 Parche Rookie RC CASI NUEVO+",
-"84.72",
-"EUR"
-],
-[
-"2024-25 Panini Select Fifa - Mezzanine Lucas Bergvall #192 Gold Wave Prizm 10/10",
-"169.44",
-"EUR"
-],
-[
-"Lucas Bergvall 2024-25 Panini Select FIFA Blue Lazer Prizm Rookie RC PSA 10 Gem",
-"124.25",
-"EUR"
-],
-[
-"2024-25 Select Premier League Field Level Zebra -  Lucas Bergvall  RC - PSA 10",
-"158.14",
-"EUR"
-],
-[
-"2024-25 Panini Select #10 Lucas Bergvall Rookie Invierno Camuflaje Prizm Rc/49",
-"33.88",
-"EUR"
-],
-[
-"2024-25 Panini Select Lucas Bergvall Rookie RC Terrace Tottenham Hotspur",
-"3.93",
-"EUR"
-],
-[
-"Lucas Bergvall Future Zebra SSP Suecia Panini Select Copa del Mundo 2026",
-"26.85",
-"EUR"
-],
-[
-"Panini Select 2024 Lucas Bergvall Futures Rc/5",
-"214.68",
-"EUR"
-],
-[
-"Panini 2024-25 Select Premier League Lucas Bergvall Spurs Jumbo Swatches /49",
-"42.01",
-"EUR"
-],
-[
-"Lote de 5 cartas de novato Lucas Bergvall Topps cromadas Wonderkids Select RC Tottenham",
-"21.65",
-"EUR"
-],
-[
-"Lucas Bergvall SSP Checkerboard Select Premier League 24-25 Tottenham Hotspur",
-"45.18",
-"EUR"
-],
-[
-"2024-25 Panini Select Lucas Bergvall Future Red Wave Rookie Rc /49",
-"28.23",
-"EUR"
-],
-[
-"Tarjeta de novato Panini Select 2024-25 Lucas Bergvall #10 Spurs Pink Prizm/99 (RC)",
-"16.93",
-"EUR"
-],
-[
-"Panini Select Premier League 24/25 Lucas Bergvall RC Terrace Purple Prizm #10",
-"4.95",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Visionary #13 Lucas Bergvall PSA 10 GEM MT Rookie RC",
-"169.44",
-"EUR"
-],
-[
-"Panini Select Road to FIFA World Cup 2026 - Pick your Insert / Parallel Card",
-"3.99",
-"EUR"
-],
-[
-"2024-25 Select EPL - Lucas Bergvall RC - Parche /49 - Tottenham Hotspur",
-"101.65",
-"EUR"
-],
-[
-"Panini 2024-25 Select FIFA Lucas Bergvall Visionary RC #13 PSA 8",
-"73.56",
-"EUR"
-],
-[
-"2024-25 Panini Select Premier League Lucas Bergvall Rookie White Sparkle SSP",
-"115.45",
-"EUR"
-],
-[
-"Lucas Bergvall · Select FIFA Soccer 2024-25 · Future · #11",
-"4.95",
-"EUR"
-]
-]
-},
-{
-"q": "select Lucio",
-"m": "EBAY_ES",
-"n": 91,
-"titles": [
-[
-"2024-25 Panini Select FIFA Lucio FIFA Signatures Silver Prizm Auto #S-L Brasil",
-"24.99",
-"EUR"
-],
-[
-"Lucio 1/10 Autograph Signature Gold Select Serie A 2024/25",
-"83.99",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Lucio FIFA Signatures Auto #S-L",
-"39.54",
-"EUR"
-],
-[
-"Lucio Select Panini Green Auto /5",
-"162.52",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA - Signatures Lucio Auto Blue Pulsar Prizm #S-L Brazil",
-"39.48",
-"EUR"
-],
-[
-"Panini Select Fifa 2024-25 Lucio Brasilien Signatures #S-L Autogramm /49",
-"65.00",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie A Firmas Lucio Autógrafo #SE-LU Inter de Milán",
-"85.15",
-"EUR"
-],
-[
-"2024-25 Panini Select Fifa Soccer - Signatures Lucio Purple /49",
-"50.83",
-"EUR"
-],
-[
-"Tarjetas Panini Mundial 2010 Adrenalyn XL a elegir elegir seleccionar FIFA World Cup 10",
+"Topps Match Attax Champions League Extra 2023/24 Squad Update 14 Abde Ezzalzouli",
 "1.00",
 "EUR"
 ],
 [
-"Lucio Tie Die Auto /25 Brazil FIFA Panini SELECT",
-"72.16",
-"EUR"
-],
-[
-"Panini Select FIFA 2024-25 - Signatures Lucio #S-L (AU)",
-"20.33",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie A Soccer - Silver Prizm Auto Lucio #SE-LU",
-"29.10",
-"EUR"
-],
-[
-"Panini World Cup 2006 Football Cards - Select Your Cards",
-"2.81",
-"EUR"
-],
-[
-"(3-Pack) MUSKY / PIKE STRANDED WIRE LEADERS (CRANE SWIVEL) SELECT SIZE LEADER",
-"12.42",
-"EUR"
-],
-[
-"8 FLYING C SPINNERS CHOOSE YOUR WEIGHTS,COLOURS,BLADES,(SALMON,SEATROUT [225]",
-"19.49",
-"EUR"
-],
-[
-"2024-25 Panini Select Serie A  Signatures Lucio Autograph #SE-LU",
-"45.17",
-"EUR"
-],
-[
-"Autógrafo 24-25 Select Serie A Lucio /25 Leyenda Inter de Milán",
-"141.20",
-"EUR"
-],
-[
-"Select Freek 9” 160 mm 2 piezas cebo de goma Twister lucio lucioperca bagre COLORES",
-"2.97",
-"EUR"
-],
-[
-"Xcalibur XT3 descontinuado suspensión Jerkbait 3/8 oz 3 1/8\" 3'-5' (SELECCIONAR COLOR)",
-"39.53",
-"EUR"
-],
-[
-"Select FatFish 5.8” 145mm 4 piezas cebo de goma lucio lucioperca bagre COLORES",
-"4.08",
-"EUR"
-],
-[
-"Lucio 2024 25 Panini Select FIFA Signatures Auto Red Yellow Prizm Card",
-"46.60",
-"EUR"
-],
-[
-"Panini GOAAAL! World Cup 2006 Football Cards - Select Your Cards",
-"1.80",
-"EUR"
-],
-[
-"Panini Fifa 365 2026  select  blue & red parallel cards Lionel Messi Ronaldo",
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
 "1.00",
 "EUR"
 ],
 [
-"Select Easy Shad 3.5\" 95mm 5 piezas cebo de goma lucio perca lucioperca COLORES",
-"2.85",
-"EUR"
-],
-[
-"Select Easy Shad 5\" 125 mm 5 piezas cebo de goma lucio perca lucioperca NUEVO COLORES",
-"3.84",
-"EUR"
-]
-]
-},
-{
-"q": "select Ludwigson",
-"m": "EBAY_ES",
-"n": 72,
-"titles": [
-[
-"2024-25 Panini Select FIFA Ludwigson Naranja Fluorescente Prizm #/125",
-"4.51",
-"EUR"
-],
-[
-"2024-25 Select FIFA Fútbol Mezzanine Invierno Camuflaje Prizm 18/30 Gustav Ludwigson ",
-"38.40",
-"EUR"
-],
-[
-"2024 PANINI SELECT FIFA LUDWIGSON ULSAN HD FC #153",
-"1.46",
-"EUR"
-],
-[
-"Ludwigson 2024-25 Select FIFA Mezzanine Tie-Dye Prizm/25 Uslan HD FC #153",
-"20.32",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Gustav Ludwigson Mezzanine Pink Mojo /299",
-"2.25",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Neon Orange Mosaic /125 Ludwigson HD Ulsan",
-"4.33",
-"EUR"
-],
-[
-"Ludwigson 2024-25 Panini Select Fifa Red Wave  /59 #153",
-"11.29",
-"EUR"
-],
-[
-"2024 Select FIFA BASE DE FÚTBOL -- COMPLETA TU SET -- TÚ ELIGES",
-"2.26",
-"EUR"
-],
-[
-"2024-25 Select FIFA Soccer BLUE LAZER PRIZM -- COMPLETE YOUR SET -- YOU PICK",
-"4.52",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA #153 Ludwigson White Sparkle SSP Ulsan-HD",
-"6.77",
-"EUR"
-],
-[
-"2024-25 LUDWIGSON 21/28 PANINI SELECT FIFA MEZZANINE JADE DRAGON SCALE",
-"10.16",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Mezzanine Gold #153 Ludwigson /10",
-"20.33",
-"EUR"
-],
-[
-"2024-25 Select FIFA Soccer PANDORA PRIZM -- COMPLETE YOUR SET -- YOU PICK",
-"4.52",
-"EUR"
-],
-[
-"Ludwigson Red Black Refractor - Ulsan HD FC - 2024-25 Panini Select FIFA Soccer",
-"5.25",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Mezzanine - Ludwigson (Ulsan HD FC)",
-"4.33",
-"EUR"
-],
-[
-"Tarjeta base #153 Panini Select FIFA Mezzanine Gustav Ludwigson 2024-25",
-"1.23",
-"EUR"
-],
-[
-"Ludwigson 2024-25 Panini Select Fifa Soccer Mezzanine  Camo  /135 #153",
-"11.29",
-"EUR"
-],
-[
-"LUDWIGSON 2024-25 Select FIFA CAMO PRIZM ~ HD Ulsan #'d/135",
-"3.94",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA #153 Ludwigson Blue Lazer Prizm",
-"2.04",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA #153 Ludwigson camuflaje #/135",
-"5.64",
-"EUR"
-],
-[
-"Panini Select Soccer ☆ FIFA 2024-25 - PARALLEL ☆ Football Cards",
-"2.87",
-"EUR"
-],
-[
-"B7215 2024-25 Select FIFA Soccer Cartas #s 1-250 -Tú Eliges- 21 Millones",
-"2.23",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Bronze Checker Ludwigson #53 Ulsan HD FC/75",
-"3.38",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA - Mezzanine Ludwigson #153 Bronze Checker /75 (RC)",
-"3.84",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Mezzanine Ludwigson #153 púrpura Mojo Prizm",
-"2.15",
-"EUR"
-]
-]
-},
-{
-"q": "select Luis Diaz",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"LUIS DIAZ 2025-26 Panini Select FIFA Road to World Cup 2026 Stained Glass #9",
-"107.31",
-"EUR"
-],
-[
-"2023 PANINI Select Premier League Invierno CAMO Prizm/110 Luis Díaz Liverpool",
-"6.99",
-"EUR"
-],
-[
-"Vitral Panini Select FIFA 2022 #26 Luis Díaz PSA 10",
-"220.65",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Luis Diaz Artistic Impressions SSP #8 Liverpool ",
-"33.88",
-"EUR"
-],
-[
-"Luis Diaz 2025-26 Panini Select Road to WC #11 Terrace Gold /10 Colombia",
-"49.99",
-"EUR"
-],
-[
-"2026 Selecto Copa Mundial de la FIFA Terraza Luis Díaz Nido de Abeja SSP Estuche Hit Colombia #11",
-"67.77",
-"EUR"
-],
-[
-"2024-25 Select Premier League Luis Diaz #144 Green Mezzanine /5",
-"112.96",
-"EUR"
-],
-[
-"2022 Panini Select Luis Diaz Colombia TRUE HOBBY GOLD Prizm PSA 10 #88 9/10 GEM",
-"298.17",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA #120 Luis Diaz Mezzanine ZEBRA SSP",
-"22.58",
-"EUR"
-],
-[
-"2024-25 Panini Select P/L Luis Díaz #144 Orange Ice/155 PSA 10 POP 1",
-"176.44",
-"EUR"
-],
-[
-"1/10 ! 2024-25 Panini Select Premier League Luis Diaz Gold Wave 1/10 Liverpool",
-"79.06",
-"EUR"
-],
-[
-"2025-26 Select Stained Glass Luis Diaz",
-"124.25",
-"EUR"
-],
-[
-"Tarjeta 2023 PANINI Select Premier League CAMO Prizm/175 Luis Díaz Liverpool FC",
-"5.99",
-"EUR"
-],
-[
-"Tarjeta de 10 Beckett Auto firmada por Luis Díaz Colombia 2022-23 Panini Select FIFA #88",
-"169.43",
-"EUR"
-],
-[
-"Luis Diaz Colombia Signed 2022-23 Panini Select FIFA Equalizers #23 BAS 10 Card",
-"169.43",
-"EUR"
-],
-[
-"Luis Diaz Colombia Signed 2022-23 Panini Select Mezzanine #113 CGC 9.5/10 Card",
-"175.03",
-"EUR"
-],
-[
-"Lote numerado Topps Panini Select Luis Díaz FC Liverpool FC Bayern München",
-"18.00",
-"EUR"
-],
-[
-"2025-26 Panini Select Road To FIFA World Cup Gold Jumbo Jersey Luis Diaz  9/10",
-"303.40",
-"EUR"
-],
-[
-"Panini Select 2025-26 Road to FIFA World Cup Terrace Luis Diaz #11 /49",
-"33.73",
-"EUR"
-],
-[
-"2025-26 Select WORLD CUP SOCCER LUIS DIAZ UNSTOPPABLE Green #d /5! Colombia",
-"177.32",
-"EUR"
-],
-[
-"PANINI select fifa 2023-24 Luis Diaz - Liverpool Terrace /10",
-"40.00",
-"EUR"
-],
-[
-"Muestras Panini Select Luis Diaz Liverpool Select púrpura Prizm/49",
-"39.54",
-"EUR"
-],
-[
-"Panini Select FIFA WC 2026 Luis Díaz Field Level Orange Ice Prizm/749",
-"11.29",
-"EUR"
-],
-[
-"Camiseta Jumbo Luis Díaz 2025-26 Panini Select Camino a la Copa Mundial de la FIFA ¡Oro 10/10!",
-"373.41",
-"EUR"
-],
-[
-"23-24 Panini Select Premier League - Field Level Luis Diaz #238 Tie-Dye  /49",
-"50.83",
-"EUR"
-]
-]
-},
-{
-"q": "select Luiz Henrique",
-"m": "EBAY_ES",
-"n": 59,
-"titles": [
-[
-"2023-24 Panini Select Luiz Henrique Signatures Autograph Red Prizm Auto SP",
-"56.42",
-"EUR"
-],
-[
-"Tarjeta autógrafa Panini Select Luiz Henrique Auto Prizm Real Betis 2023-24 S-LH",
-"20.08",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Signatures Luiz Henrique Silver Prizm Auto Brasil",
-"16.89",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Brazil Autograph Lot Luiz Henrique & Renan Lodi AUTO",
-"22.79",
-"EUR"
-],
-[
-"Card Panini Select La Liga 2022-23 - 68 Luiz Henrique Rookie RC Base Real Betis",
-"2.35",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA - Select Signatures Rojo Luiz Henrique #Ss-Lz (AU)",
-"13.33",
-"EUR"
-],
-[
-"2023-24 Panini Select La Liga Luiz Henrique Signatures Peacock Auto Real Betis",
-"29.54",
-"EUR"
-],
-[
-"2022-23 Panini Select La Liga -  Luiz Henrique #68 White /20 + Purple /75 x 3",
-"100.53",
-"EUR"
-],
-[
-"Luiz Henrique Autograph Select La Liga 2023/24",
-"23.19",
-"EUR"
-],
-[
-"2022-23 Panini Select La Liga Future Luiz Henrique RC Green #/5 Brazil WC",
-"66.86",
-"EUR"
-],
-[
-"Panini Select La Liga Signatures 2023 púrpura Prizm 22/49 Luiz Henrique automático 1a07",
-"39.57",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Signatures Luiz Henrique #SS-LZ PSA 8 Auto 8d2",
-"93.81",
-"EUR"
-],
-[
-"Panini Select La Liga Luiz Henrique Real Betis S-LH Signatures Prizm Auto",
-"12.98",
-"EUR"
-],
-[
-"25 Card Brazilian Soccer Lot Marcelo Thiago Silva Alisson Jesus Coutinho",
-"14.68",
-"EUR"
-],
-[
-"2022-23 Panini Select La Liga Luiz Henrique RC Base #68 (4 cards)",
-"5.63",
-"EUR"
-],
-[
-"2023-24 Panini Select La Liga Luiz Henrique #S-LH Signatures Tie Dye SSP /25",
-"43.32",
-"EUR"
-],
-[
-"Panini Select La Liga 2022-23 Cards Team a elegir",
-"6.00",
-"EUR"
-],
-[
-"Panini Select 2022 La Liga Terrace Tie-Dye Prizm/35 Luiz Henrique #68 Rookie RC",
-"89.24",
-"EUR"
-],
-[
-"2022-23 Select La Liga Luiz Henrique RC Red Prizm PSA 9 🔥 Pop 1",
-"28.23",
-"EUR"
-],
-[
-"luiz henrique 2024-25 panini select fifa signatures auto brazil sp",
-"36.08",
-"EUR"
-],
-[
-"2024-25 Select FIFA Select Signatures FIFA Luiz Henrique AUTO BRAZIL",
-"43.29",
-"EUR"
-],
-[
-"Luiz Henrique #17 2022-23 Panini Select La Liga Future Insert Betis Rookie RC",
-"13.89",
-"EUR"
-],
-[
-"2022-23 Panini Select La Liga #68 Luiz Henrique Terrace Silver RC Real Betis",
-"2.81",
-"EUR"
-],
-[
-"2022-23 Panini Select La Liga Terrace Red Prizm Luiz Henrique #68 Rookie RC 0xu0",
-"5.16",
-"EUR"
-],
-[
-"2022-23 Panini Select La Liga #68 Luiz Henrique Purple Mojo",
-"3.38",
-"EUR"
-]
-]
-},
-{
-"q": "select Luka Modric",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"2023-24 Panini Select La Liga Luka Modric Toni Kroos Dual Swatches Prizm",
-"74.99",
-"EUR"
-],
-[
-"2016-17 Panini Select Luka Modric Croatia Auto /99 #S-LMO",
-"130.90",
-"EUR"
-],
-[
-"Luka Modric Panini 2016 Select Croatia Green Die Cut /5",
-"357.80",
-"EUR"
-],
-[
-"Panini Select La Liga 2025-26 Luka Modric Pitchside Sig #PS-LM Gold /5 PSA",
-"700.15",
-"EUR"
-],
-[
-"Luka Modric Panini Select Sparks parche Croacia Mundial 2026",
-"25.00",
-"EUR"
-],
-[
-"Luka Modric Stained Glass – 2025/26 Panini Select FIFA World Cup 2026 Croatia",
-"116.98",
-"EUR"
-],
-[
-"Panini Select Luka Modric #68 2015 running - rojo Prizm/199 PSA 10 colores coincidentes",
-"158.70",
-"EUR"
-],
-[
-"Panini Select Serie A 2025/2026 - Luka Modric - Vidrieras (ESTUCHE GOLPEADO)",
-"160.00",
-"EUR"
-],
-[
-"Luka Modric 2016-17 Panini Select Signatures Prizm /99 Croatia Auto",
-"120.00",
-"EUR"
-],
-[
-"2025-26 Panini Select Serie A Luka Modric & Christian Pulisic Dual Auto AC Milan",
-"171.21",
-"EUR"
-],
-[
-"Panini 2025-26 Select Road FIFA WC 2026 Luka Modric Croatia #223 White Ice Prizm",
-"7.87",
-"EUR"
-],
-[
-"2016-17 Panini Select Luka Modric #15 National Pride SSP Green #4/5 PSA 8",
-"700.14",
-"EUR"
-],
-[
-"2023-24 Panini Select La Liga Luka Modric Stained Glass #16 PSA 9 SSP R Madrid",
-"238.54",
-"EUR"
-],
-[
-"2025-26 Panini Select Luka Modric & Ivan Perisic Dual Auto /25 Orange Croatia",
-"325.04",
-"EUR"
-],
-[
-"2017 Select Soccer Luka Modric Red Black Checkerboard SP Croatia ",
-"212.37",
-"EUR"
-],
-[
-"2025-26 Panini Select Luka Modric FIELD LEVEL GREEN ICE PRIZM #223 SSP ",
-"182.04",
-"EUR"
-],
-[
-"2022-23 Panini Select Luka Modric Federico Valverde muestras dobles tie dye/20",
-"169.43",
-"EUR"
-],
-[
-"2025-26 Panini Select Luka Modric Bronze Checker Prizm /130 Croatia #35",
-"15.00",
-"EUR"
-],
-[
-"Panini Select Luka Modric #68 2015 funcionando - Orange Prizm/149 PSA 10 (pop 7)",
-"163.37",
-"EUR"
-],
-[
-"Panini Select Serie A 2025/26 - Milan - Luka Modric - PATCH 09/25",
-"80.00",
-"EUR"
-],
-[
-"2017-18 Panini Select Luka Modric X Factor Patch Player Worn #XF-LMO Croatia",
-"61.46",
-"EUR"
-],
-[
-"2023-24 Panini Select La Liga Luka Modric Tie Dye Field Level #224 12/30 PSA 9",
-"186.70",
-"EUR"
-],
-[
-"Panini Select UEFA Euro 2020 Luka Modric Select Signatures Auto Croatia",
-"158.75",
-"EUR"
-],
-[
-"2025-26 Panini Select Camino a la Copa Mundial de la FIFA - Vidrieras Luka Modric #13",
-"158.14",
-"EUR"
-],
-[
-"Panini Select Luka Modric Silver Prizm #118 2016-17",
-"11.30",
-"EUR"
-]
-]
-},
-{
-"q": "select Malik Tillman",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"2025-26 Panini Select Road to FIFA World Cup Malik Tillman Pink Ice",
-"2.81",
-"EUR"
-],
-[
-"Panini 2025-26 Select Road to FIFA World Cup Malik Tillman white sparkle ✨",
-"111.83",
-"EUR"
-],
-[
-"2025-26 Panini Select Road to FIFA WC Select Few Signatures Malik Tillman Auto",
-"23.17",
-"EUR"
-],
-[
-"Malik Tillman 2025 Panini Select Copa Mundial de la FIFA Select Signatures /25",
-"67.77",
-"EUR"
-],
-[
-"2025-26 MALIK TILLMAN AUTO PANINI SELECT ROAD TO FIFA WORLD CUP PULSAR PINK",
-"39.53",
-"EUR"
-],
-[
-"2025-26 MALIK TILLMAN AUTO PANINI SELECT CAMINO A LA COPA MUNDIAL DE LA FIFA 2026 PLATA",
-"33.88",
-"EUR"
-],
-[
-"2025-26 Select Malik Tillman Purple Auto /49 49/49 BOOKEND USA SF-MT",
-"51.55",
-"EUR"
-],
-[
-"2025-26 MALIK TILLMAN AUTO PANINI SELECT CAMINO A LA COPA MUNDIAL DE LA FIFA 2026 PLATA",
-"33.88",
-"EUR"
-],
-[
-"Malik Tillman #181 Mezzanine Pink Ice 2025-26 Panini Select Road to World Cup",
-"4.00",
-"EUR"
-],
-[
-"Panini Select Road to FIFA World Cup 2026 Malik Tillman 181 Mezzanine Prizm 5/5",
-"43.29",
-"EUR"
-],
-[
-"2025-26 Malik Tillman Panini Select FIFA World Cup Peacock USMNT Soccer Card SSP",
-"40.66",
-"EUR"
-],
-[
-"Panini Select Road to FIFA World Cup 2026 - Pick your Card",
-"1.99",
-"EUR"
-],
-[
-"2025-26 Panini Select Malik Tillman Mezzanine Pink Mojo /399 & Purple Lot USMNT",
-"24.84",
-"EUR"
-],
-[
-"2025 Panini Prizm FIFA Choice Malik Tillman Green Kaleidoscopic /5 Bayer",
-"79.06",
-"EUR"
-],
-[
-"Panini 2025-26 Select Road to FIFA WC Malik Tillman EE. UU./749 Pink Ice (2)",
-"28.24",
-"EUR"
-],
-[
-" 2025-26 Panini Select Mezzanine Road to FIFA WC # 181 - Malik Tillman -USA 🇺🇸",
-"2.83",
-"EUR"
-],
-[
-"2025-26 Panini Select Road to World Cup Mezzanine Red & Green Flash #101-200",
-"10.16",
-"EUR"
-],
-[
-"Panini Select Road to FIFA World Cup 2026 - Pick your Insert / Parallel Card",
-"2.99",
-"EUR"
-],
-[
-"2025-26 Panini Select FIFA World Cup Malik Tillman AUTO USA Autograph Blue SP",
-"28.86",
-"EUR"
-],
-[
-"2025-26 Panini Select RTFWC 26 - Malik Tillman (USA) - /130 & /150",
-"14.43",
-"EUR"
-],
-[
-"2025-26 MALIK TILLMAN /49 AUTO PANINI SELECT ROAD TO FIFA WORLD CUP PURPLE",
-"40.46",
-"EUR"
-],
-[
-"2025-26 Panini Select Road to FIFA World Cup Malik Tillman #181 Jade Dragon /18",
-"48.28",
-"EUR"
-],
-[
-"Panini Select Camino al Mundial 2026 Malik Tillman Estados Unidos Automático",
-"17.32",
-"EUR"
-],
-[
-"2025-26 Panini Select Road to FIFA World Cup Silver Malik Tillman Auto",
-"28.23",
-"EUR"
-],
-[
-"2025 Panini Select Road to World Cup Malik Tillman #181 Camo 17/199 Jersey # USA",
-"14.68",
-"EUR"
-]
-]
-},
-{
-"q": "select Mallory Swanson",
-"m": "EBAY_ES",
-"n": 172,
-"titles": [
-[
-"MALLORY SWANSON: 2023 Panini Select FIFA⚽️TERRACE Level🇺🇸USWNT #68",
-"7.87",
-"EUR"
-],
-[
-"Mallory Swanson (Pugh) 22-23 Panini Select Pitchside Signatures Gold 1/10 USWNT",
-"280.06",
-"EUR"
-],
-[
-"Panini Select 2022-23 FIFA Mallory Swanson Pitchside Prizm Auto PS-MSN",
-"67.77",
-"EUR"
-],
-[
-"2024 Panini Select FIFA Mallory Swanson Patch #SW-MS USA",
-"9.99",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Mallory Pugh Swanson vitral 💎 CGC 10 GEMA COMO NUEVO",
-"186.70",
-"EUR"
-],
-[
-"2023 Select Mallory Swanson Gold Prizm Auto /10",
-"177.91",
-"EUR"
-],
-[
-"Mallory Swanson 2022-23 Panini Select FIFA #PS-MSN Auto # 06/15 Team USA",
-"159.27",
-"EUR"
-],
-[
-"2025 Select FIFA Zebra Prizm Mezzanine Mallory Swanson🇺🇸🔥SGC 9.5🔥POP 1",
-"90.37",
-"EUR"
-],
-[
-"2022 - 23  Panini Select FIFA - MALLORY SWANSON  Signatures Auto USWNT  1/1",
-"1120.24",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA #95 Mallory Swanson Jade Dragon Scale #/28",
-"41.78",
-"EUR"
-],
-[
-"Panini 2022-23 Select FIFA Mallory Swanson EE. UU. Orange Terrace Prizm/60 #68",
-"28.24",
-"EUR"
-],
-[
-"2022-23 Select FIFA Mallory Swanson ORANGE PRIZM #/60 USWNT USA Terrace PSA 9",
-"42.91",
-"EUR"
-],
-[
-"2022-23 MALLORY SWANSON PANINI SELECT FIFA TABLERO DE AJEDREZ TERRAZA Rojo/Negro",
-"7.90",
-"EUR"
-],
-[
-"2022-23 Panini Select Signatures FIFA Mallory Swanson Auto",
-"39.99",
-"EUR"
-],
-[
-"2022-23 Panini Select FIFA Mallory Swanson No.68 Terrace /75 Purple USA USWNT",
-"11.55",
-"EUR"
-],
-[
-"2024-25 Panini Select Fifa - Terrace Mallory Swanson #95 Pandora Prizm",
-"6.78",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Terrace Wave Red 06/59 Mallory Swanson",
-"11.29",
-"EUR"
-],
-[
-"MALLORY SWANSON 2024 SELECT FIFA SWATCHES PATCH PURPLE /49 Q0902",
-"16.93",
-"EUR"
-],
-[
-"Camuflaje de fútbol Mallory Swanson 2024-25 Panini Select/195 #95 EE. UU.",
-"16.94",
-"EUR"
-],
-[
-"2022-23 Panini Select FIFA #68 Mallory Swanson Tie-Dye /49",
-"30.49",
-"EUR"
-],
-[
-"2024 Select FIFA Mallory Swanson MOJO PÚRPURA PRIZM EE. UU. #95 PSA 9 COMO NUEVO",
-"28.23",
-"EUR"
-],
-[
-"2022-23 Panini Select FIFA United States Mallory Swanson",
-"3.99",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA #95 Mallory Swanson Winter Camo #/30",
-"33.89",
-"EUR"
-],
-[
-"Panini Select FIFA 2022-23 - Elige tu tarjeta",
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 199 Abde Ezzalzouli Real Betis",
 "1.00",
 "EUR"
 ],
 [
-"2022 - 23  Panini Select FIFA - MALLORY SWANSON  #46/75 Pink Terrace Prizm USWNT",
-"23.99",
-"EUR"
-]
-]
-},
-{
-"q": "select Manuel Locatelli",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"Vitral Panini Select Serie A 2022 Manuel Locatelli Juventus PSA 9 ~/16 SP",
-"208.72",
+"Topps Match Attax CL Extra 24/25 Nr. 21 Abde Ezzalzouli Debut Squad Update Betis",
+"1.00",
 "EUR"
 ],
 [
-"Manuel Locatelli Italy 2024-25 Panini Select Numbered 2/5",
-"43.28",
-"EUR"
-],
-[
-"Manuel Locatelli - 2025-26 Panini Select - Imparable - Italia - Fútbol",
+"Match Attax Champions League 2026/27 UCC 199 - Abde Ezzalzouli",
 "1.39",
 "EUR"
 ],
 [
-"Manuel Locatelli 2023-24 Panini Select Auto /25 Juventus Turin Signatur 06/25",
-"35.00",
+"2026-27 Topps UCC Match Attax Real Betis Balompie 199 Abde Ezzalzouli",
+"1.00",
 "EUR"
 ],
 [
-"Panini Select Serie A 2023-24 - Pick your Card",
+"Topps Match Attax - 23/24 - Abde Ezzalzouli - Squad Update",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Rare Super Mega Ultra Hyper Rare Parallels selección",
 "1.99",
 "EUR"
 ],
 [
-"Panini Select Serie A 2025-26 - Elige tu tarjeta",
+"MATCH ATTAX EXTRA 2023-24 - CARTAS SUELTAS DEL NUMERO 1 AL 250 TOPPS",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #10 - #260",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 10-243 Base Inserts Yamal Haaland cartas selección",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #010 - #243",
+"1.81",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Gold Parallel Abde Ezzalzouli 199",
+"5.79",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Aussuchen #10 - #243",
+"1.00",
+"EUR"
+],
+[
+"26-27 Topps Match Attax UCL Abde Ezzalzouli 0",
+"2.39",
+"EUR"
+],
+[
+"TOPPS Match Attax Extra Champions League 24/25 Base Cards",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL Extra 24/25 - Champions League Extra 2024/2025 - #1 - #362",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax EXTRA Champions League 2023/2024 Blue Crystal & Green Emerald",
+"1.79",
+"EUR"
+],
+[
+"Champions League EXTRA 2024/25 Trading Card 21 - Abde Ezzalzouli - Squad Update",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20 Aniversario Conjunto Base #010 - #243",
+"1.81",
+"EUR"
+],
+[
+"Topps Match Attax Champions League Extra 2023/24 alle Einzelkarten zum aussuchen",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Nr. 10-259 aussuchen",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Rare-Hyper Rare Parallels (PICK YOUR OWN)",
+"1.44",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Abdukodir Khusanov",
+"m": "EBAY_ES",
+"n": 85,
+"titles": [
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 1-153 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"Abdukodir Khusanov Attax Debut Topps Match Attax 2025/26 Manchester City",
+"1.50",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 31 - Abdukodir Khusanov",
+"1.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
+"EUR"
+],
+[
+"ABDUKODIR KHUSANOV 2026-27 Partido Attax UEFA Clubes Competiciones #31 Socc ID:185756",
+"1.26",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 31 Abdukodir Khusanov City ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 20th Anniversary Abdukodir Khusanov Hyper-Rare 31 Man City",
+"25.12",
+"EUR"
+],
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 RARE BLUE PARALLEL PART 1",
+"2.30",
+"EUR"
+],
+[
+"Topps Match Attax 26/27 | Gold Ultra Rare #31 Abdukodir Khusanov Man City",
+"29.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 25/26 Abdukodir Khusanov",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2025-26 Abdukodir Khusanov 53 Manchester City",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Abdukodir Khusanov #31 Manchester City",
+"1.50",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #10 - #260",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #010 - #243",
+"1.81",
+"EUR"
+],
+[
+"26-27 Topps Match Attax UCL Abdukodir Khusanov 0",
+"2.39",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20 Aniversario Conjunto Base #010 - #243",
+"2.40",
+"EUR"
+],
+[
+"Topps Match Attax 2025/26 UEFA - Abdukodir Khusanov (Edición Rápida Nº53)",
 "1.99",
 "EUR"
 ],
 [
-"Manuel Locatelli 2023-24 Panini Select Serie A Soccer Green Prizm /5",
-"28.01",
+"Topps Match Attax 2026/27 Rare Super Mega Ultra Hyper Rare Parallels selección",
+"14.90",
 "EUR"
 ],
 [
-"Manuel Locatelli / Panini Select 2025/26 Serie A Relic /49 Juventus Turin",
-"24.90",
-"EUR"
-],
-[
-"Manuel Locatelli Red Wave /59 Panini Select FIFA 2024 25 Italia Mezzanine",
-"1.43",
-"EUR"
-],
-[
-"2025-26 Panini Select Serie A Manuel Locatelli Imparable #4 Prizm",
-"17.32",
-"EUR"
-],
-[
-"Manuel Locatelli Italy Unstoppable Zebra Case Hit Panini Select World Cup 25/26",
-"40.66",
-"EUR"
-],
-[
-"2024 PANINI SELECT FIFA MANUEL LOCATELLI JUVENTUS #40",
-"1.42",
-"EUR"
-],
-[
-"2024-25 Panini Select Fifa - Manuel Locatelli Purple Mojo #40",
-"7.87",
-"EUR"
-],
-[
-"Camiseta deportiva Panini FIFA Select Manuel Locatelli Zebra Mezzanine 2023/24/25 partido",
-"14.43",
-"EUR"
-],
-[
-"Manuel Locatelli 22-23’ Panini Select Serie A  Field Level Zebra 4/20 SGC 10",
-"57.02",
-"EUR"
-],
-[
-"Manuel Locatelli AM-ML Purple prism Panini 2023-24 Select FIFA Soccer ACE 10",
-"144.31",
-"EUR"
-],
-[
-"Muestras Manuel Locatelli 2025-26 Panini Select Serie A Juventus Reliquia Oro/10",
-"93.70",
-"EUR"
-],
-[
-"2025-26 Panini Select Serie a - Field Level Manuel Locatelli Multi-Color Prizm",
-"5.65",
-"EUR"
-],
-[
-"2025-26 Panini Select Serie A Silver Patch Manuel Locatelli Juventus",
-"8.66",
-"EUR"
-],
-[
-"Panini Select Soccer 2017/18 - Field Level Base - #216 Manuel Locatelli",
-"4.00",
-"EUR"
-],
-[
-"Manuel Locatelli Select Serie A 2023/24 Terraza Base Juventus #64",
-"3.00",
-"EUR"
-],
-[
-"MANUEL LOCATELLI /38 RED WAVE PANINI SELECT SERIE A 2024-25 FIELD LEVEL",
-"6.76",
-"EUR"
-],
-[
-"2025-26 Panini Select Serie A | Base Manuel Locatelli | Juventus",
+"Topps Match Attax 2026/27 10-243 Base Inserts Yamal Haaland cartas selección",
 "1.00",
 "EUR"
 ],
 [
-"Manuel Locatelli /5 PSA 10 - Juventus - Panini Select Serie A 2023-24",
-"101.02",
-"EUR"
-],
-[
-"2023 PANINI SELECT SERIE A MANUEL LOCATELLI JUVENTUS #227",
-"2.99",
-"EUR"
-]
-]
-},
-{
-"q": "select Marc Bernal",
-"m": "EBAY_ES",
-"n": 179,
-"titles": [
-[
-"Marc Bernal RC Auto 2024-25 Panini Select La Liga",
-"28.86",
-"EUR"
-],
-[
-"Marc Bernal RC 5/5 PSA 9 Verde Prizm Select Future #6 Panini LaLiga 2024/25",
-"200.00",
-"EUR"
-],
-[
-"2024-25 Select La Liga Mezzanine Tie-Dye Prizm 5/25 Marc Bernal #156 Rookie",
-"150.00",
-"EUR"
-],
-[
-"2024 Select FIFA Marc Bernal Mezzanine Fluorescent Orange RC #108 PSA10 POP1",
-"177.37",
-"EUR"
-],
-[
-"2024-24 Panini Select FIFA Marc Bernal /15 Rookie RC FC Barcelona",
-"100.00",
-"EUR"
-],
-[
-"Panini Select 2024 Marc Bernal Rookie /25",
-"172.94",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Marc Bernal #108 Orange Fluorescent 013/125 PSA 9 RC",
-"45.17",
-"EUR"
-],
-[
-"Marc Bernal auto rookie panini select",
-"70.00",
-"EUR"
-],
-[
-"2024-25 Panini Select Marc Bernal RC Tie Dye /25",
-"186.71",
-"EUR"
-],
-[
-"2024-25 Panini FIFA Select Marc Bernal Blue Lazer Prizm RC Mezzanine #108 Barca",
-"9.04",
-"EUR"
-],
-[
-"Marc Bernal 2024-25 Panini Select La Liga Red Wave Prizm /49 Rookie RC NRMT+",
-"124.24",
-"EUR"
-],
-[
-"Tarjeta de novato Marc Bernal - 2024-25 Panini Select/25 Select Swatch Tie-Dye #SW-MB",
-"73.42",
-"EUR"
-],
-[
-"Marc Bernal Pitchside Signatures 40/49 Auto Panini La Liga Select",
-"57.73",
-"EUR"
-],
-[
-"Marc Bernal 2024-25 Panini Select FIFA Mezzanine Copper Prizm/75 RC #108 (5/75)",
-"61.57",
-"EUR"
-],
-[
-"Panini Select Marc Bernal Rookie Card FC Barcelona",
-"4.64",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA Marc Bernal RC Zebra Prizm #108 FC Barcelona SSP",
-"110.34",
-"EUR"
-],
-[
-"Marc Bernal ROOKIE Oro/10 Automático 2024-25 Panini Select LaLiga",
-"247.38",
-"EUR"
-],
-[
-"2025-26 Select La Liga Marc Bernal Pitchside Signatures Auto /49 PS-MB Barca",
-"107.31",
-"EUR"
-],
-[
-"Marc Bernal Panini Select Peacock Field Level Auto Ssp Barcelona",
-"205.62",
-"EUR"
-],
-[
-"2024-25 Panini Select FIFA #108 Marc Bernal RC Bronze Checker Prizm/75",
-"45.13",
-"EUR"
-],
-[
-"Marc Bernal Rookie Card - 2024-25 Panini Select FIFA Winter Camo - /30 PSA 8",
-"84.72",
-"EUR"
-],
-[
-"Marc Bernal 2024 2024-25 Panini Select FIFA #108 Red Wave Prizm/59 Rookie RC",
-"84.72",
-"EUR"
-],
-[
-"Tarjeta Prizm rosa Marc Bernal Barcelona 2025-26 Panini Select Liga Future #21/25",
-"63.25",
-"EUR"
-],
-[
-"Tarjeta de novato Marc Bernal - 2024-25 Panini Select FIFA Red Wave /59 PSA 9 - ¡POP 1!",
-"112.96",
-"EUR"
-],
-[
-"2025-26 Panini Select Marc Bernal Peacock Auto Rookie Card - MGC 9 Graded",
-"256.43",
-"EUR"
-]
-]
-},
-{
-"q": "select Marc Cucurella",
-"m": "EBAY_ES",
-"n": 115,
-"titles": [
-[
-"Panini Premier League Select 2024-25 Marc Cucurella Imparable",
+"Topps Match Attax Champions League 25/26 Abdukodir Khusanov #53 Manchester City",
 "1.00",
 "EUR"
 ],
 [
-"Parche Marc Cucurella/25 Panini Select Premier League 2024-2025",
-"56.01",
-"EUR"
-],
-[
-"Panini Select 24/25 Marc Cucurella Tie-Dye Patch /25 (14/25)",
-"70.36",
-"EUR"
-],
-[
-"Panini Select FIFA Fútbol 2024-25 Marc Cucurella Chelsea Imparable Azul #5",
-"5.00",
-"EUR"
-],
-[
-"2024-25 Panini Select Premier League Marc Cucurella Memorabilia Purple Patch 35",
-"82.45",
-"EUR"
-],
-[
-"Marc Cucurella Panini Select 2024-25 Premier League Unstoppable Silver Prizm",
-"4.33",
-"EUR"
-],
-[
-"2026 Panini Prizm Fifa World Cup - Marc Cucurella #74 Choice Lotus Flower /18",
-"129.90",
-"EUR"
-],
-[
-"Panini Select Premier League Marc Cucurella /10 Patch Gold Prizm Bookend #SM-MC",
-"130.85",
-"EUR"
-],
-[
-"Marc Cucurella 2024-25 Select EPL Silver Prizm Unstoppable Chelsea FC",
-"2.26",
-"EUR"
-],
-[
-"2024-25 Select FIFA Soccer UNSTOPPABLE SILVER PRIZM, COMPLETE YOUR SET, YOU PICK",
-"4.52",
-"EUR"
-],
-[
-"Panini Select 24/25 Marc Cucurella Tie-Dye Patch /25 (02/25)",
-"79.37",
-"EUR"
-],
-[
-"2024-25 Select Premier League Marc Cucurella #17 Unstoppable Blue Pulsar Chelsea",
-"3.96",
-"EUR"
-],
-[
-"Marc Cucurella Plata 3 #17 2024-25 Panini Select Premier League Imparable",
-"3.38",
-"EUR"
-],
-[
-"Tarjeta de 10 CGC #5 firmada por Marc Cucurella Chelsea FC Panini Select Imparable #24-25",
-"110.12",
-"EUR"
-],
-[
-"Tarjeta de 10 Panini Select FIFA #5 CGC 2024-25 firmada por Marc Cucurella Chelsea FC",
-"110.12",
-"EUR"
-],
-[
-"Tarjeta de 10 tarjetas Marc Cucurella Chelsea FC firmada 2024-25 Panini Select EPL #17 CCG",
-"110.12",
-"EUR"
-],
-[
-"Marc Cucurella Unstoppable Prizm Panini Select Prem 2024/25 Chelsea #17",
-"2.89",
-"EUR"
-],
-[
-"Marc Cucurella Plata 2 #17 Panini 2024-25 Seleccionar Premier League Imparable",
-"3.38",
-"EUR"
-],
-[
-"Marc Cucurella Plata #17 Panini 2024-25 Seleccionar Premier League Imparable",
-"3.38",
-"EUR"
-],
-[
-"Marc Cucurella Chelsea Select PL Imparable Prizm #17 2024-25",
-"3.59",
-"EUR"
-],
-[
-"2026 PANINI PRIZM WORLD CUP MARC CUCURELLA #74 CHOICE ZEBRA SPAIN",
-"84.72",
-"EUR"
-],
-[
-"PANINI SELECT 24/25 MARC CUCURELLA CHELSEA UNSTOPPABLE",
-"5.70",
-"EUR"
-],
-[
-"Marc Cucurella 2024-25 Panini Select FIFA Imparable Silver Prizm #5",
-"5.64",
-"EUR"
-],
-[
-"Marc Cucurella 2024-25 Panini Select Premier League Unstoppable Silver #17",
-"7.90",
-"EUR"
-],
-[
-"MARC CUCURELLA 2026 PRIZM WORLD CUP #74 CHOICE BLUE WAVE /55 SPAIN",
-"19.75",
-"EUR"
-]
-]
-},
-{
-"q": "select Marc Guehi",
-"m": "EBAY_ES",
-"n": 200,
-"titles": [
-[
-"Marc Guehi panini select 2024-25 #JSMG patch Crystal Palace",
-"25.00",
-"EUR"
-],
-[
-"Marc Guehi Panini Select 2025-26 Road to FIFA WC 2026 England Gold Wave #/10",
-"29.99",
-"EUR"
-],
-[
-"2024-25 Panini Select Premier League - Terraza Marc Guehi #78 púrpura Mojo Prizm",
-"1.00",
-"EUR"
-],
-[
-"2025-26 Select Road To FIFA World Cup Marc Guehi #43 Terrace Silver Prizm",
+"A CHOISIR TO CHOOSE CARTES TOPPS MATCH ATTAX UCC  2025-2026 : 001 - 249",
 "1.25",
 "EUR"
 ],
 [
-"Marc Guehi Panini Select 2025-26 Camino a la FIFA WC 2026 Inglaterra Gold Wave #/10",
-"54.54",
-"EUR"
-],
-[
-"Marc Guehi 2025-26 Select Road to FIFA World Cup 2026 #43 Terrace England",
-"1.19",
-"EUR"
-],
-[
-"Panini Select Road to FIFA World Cup 2026 - Pick your Card",
+"Topps Match Attax Champions League 26/27 Nr. 10-259 aussuchen",
 "1.00",
 "EUR"
 ],
 [
-"2022-23 Panini Select Premier League Field Level Pink Ice Prizm Marc Guehi",
-"3.14",
-"EUR"
-],
-[
-"Marc Guehi panini select FIFA 2024-25 #SWMG 10/25 patch England",
-"55.00",
-"EUR"
-],
-[
-"Marc Guehi Panini Select /5",
-"57.73",
-"EUR"
-],
-[
-"2024-25 Select Premier League Eberechi Eze Marc Guehi Dual patch Tie-Dye 05/25",
-"79.06",
-"EUR"
-],
-[
-"Marc Guehi panini select FIFA 2024-25 #SWMG patch England",
-"25.00",
-"EUR"
-],
-[
-"2025-26 Panini Select Road to FIFA World Cup Terrace Pink Ice #1-100",
-"9.03",
-"EUR"
-],
-[
-"Tarjeta seleccionada roja firmada por Marc Guehi con certificado de autenticidad - Crystal Palace / Inglaterra",
-"20.12",
-"EUR"
-],
-[
-"2025-26 Panini Select Road to FIFA World Cup Marc Guehi Terrace White /20",
-"11.29",
-"EUR"
-],
-[
-"2022-23 Panini Select EPL - Marc Guehi Crystal Palace - Select Stars Pink /25",
-"21.65",
-"EUR"
-],
-[
-"2025-26 Panini Select Road to FIFA World Cup Terrace Red & Green Flash #1-100",
-"10.16",
-"EUR"
-],
-[
-"2024-25 Panini Select Marc Guehi Gold Prizm /10 03/10 #78 Crystal Palace",
-"33.89",
-"EUR"
-],
-[
-"Marc Guehi 2022-23 Panini Select EPL Oro/10 Terraza #34 Palacio de Cristal",
-"67.77",
-"EUR"
-],
-[
-"Panini Select Road to FIFA World Cup 2026 - Pick your Card (NO PSA)",
+"2025-26 Topps Match Attax UCL Manchester City 53 Abdukodir Khusanov",
 "1.00",
 "EUR"
 ],
 [
-"Marc Guehi Panini Select Prizm numerado 1/145 Crystal Palace 2023-25 #139",
-"24.52",
+"Topps Match Attax 20th Anniversary | Rare #31 Abdukodir Khusanov Man City",
+"4.36",
 "EUR"
 ],
 [
-"2026 Panini Select Fifa World Marc Guéhi Terrace Pink Ice 43 England",
-"1.99",
-"EUR"
-],
-[
-"2022-23 Panini Select EPL Select Stars #6 Marc Guehi Crystal Palace Prizm Insert",
-"1.99",
-"EUR"
-],
-[
-"Muestras dobles Silver Prizm 2024-25 Select Premier League Eberechi Eze/Marc Guehi",
-"16.94",
-"EUR"
-],
-[
-"2025-26 Panini Select Road to FIFA World Cup 2026 Marc Guehi 1/1 ENGLAND ",
-"465.83",
+"ABDUKODIR KHUSANOV 2025-26 Match Attax UEFA Club Competitions #53 Socc ID:185953",
+"1.26",
 "EUR"
 ]
 ]
 },
 {
-"q": "select Marc Guiu",
+"q": "match attax Achraf Hakimi",
 "m": "EBAY_ES",
-"n": 138,
+"n": 200,
 "titles": [
 [
-"2024 Panini Select Marc Guiu Rookie RC Gold Prizm 01/10 Bookend Barcelona PSA 10",
-"262.95",
+"topps match attax 2025/26 achraf hakimi chrome schield ",
+"10.00",
 "EUR"
 ],
 [
-"2023-24 Panini Select La Liga Mezzanine #141 Marc Guiu RC Gold Mojo #6/10 PSA 10",
-"169.43",
+"Match Attax Champions League 2026/27 UCC 337 - Achraf Hakimi",
+"1.00",
 "EUR"
 ],
 [
-"2023-24 Panini Select La Liga Barcelona RC Marc Guiu Mezzanine Green /5 PSA 10",
-"303.40",
+"UCC Match Attax Champions League 2026/27 Einzelkarten 316-491 aussuchen choose",
+"1.00",
 "EUR"
 ],
 [
-"2024-25 MARC GUIU 27/49 PANINI SELECT FIFA FUTURE WAVE RED",
-"6.77",
+"Achraf Hakimi PSG Topps Match Attax Madness Common #1",
+"1.49",
 "EUR"
 ],
 [
-"2023-24 Panini Select Marc Guiu Rookie RC Oro/10 FC Barcelona",
-"100.00",
+"Match Attax Champions League 2025/26 CA8 - Achraf Hakimi - Chrome Award Winner",
+"7.39",
 "EUR"
 ],
 [
-"2023-24 Panini Select Marc Guiu Silver Prizm Mezzanine Barcelona Rookie RC",
-"8.00",
+"MATCH ATTAX CHAMPIONS LEAGUE 2027 ACHRAF HAKIMI Nº337 ULTRA RARE PARALLEL",
+"20.00",
 "EUR"
 ],
 [
-"2023-24 Panini Select Marc Guiu Red Prizm SP Mezzanine Rookie RC Color Match",
-"11.55",
+"Match Attax Action 19/20 2019 20202 - 428 Achraf Hakimi Basis Karte",
+"1.69",
 "EUR"
 ],
 [
-"Panini Select Marc Guiu Rookie RC púrpura Mojo Prizm SP Barcelona Chelsea PSA 10",
-"68.39",
+"Topps Match Attax Champions League 26/27 Achraf Hakimi ",
+"1.00",
 "EUR"
 ],
 [
-"Marc Guiu Rookie 86/99 Panini La Liga Select 23/24 Winter Camo Barcelona",
-"6.60",
+"Topps Match Attax 206 Achraf Hakimi Paris SG UEFA Champions League 2023/24",
+"1.60",
 "EUR"
 ],
 [
-"2023-24 Panini Select La Liga Barcelona RC Marc Guiu Winter Camo Prizm /99",
-"47.81",
+"Topps Match Attax 101 2020/21 2021 37 Achraf Hakimi Inter Mailand",
+"1.29",
 "EUR"
 ],
 [
-"Chelsea Panini Select MARC GUIU Future 03/10",
-"28.86",
+"MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 RARE BLUE PARALLEL PART 2",
+"2.30",
 "EUR"
 ],
 [
-"Marc Guiu 2023-24 Panini Select Liga White Sparkle Prizm SSP NRMT+ Rookie RC",
-"163.37",
+"Topps Match Attax Extra 18/19 562 - Achraf Hakimi",
+"1.69",
 "EUR"
 ],
 [
-"Panini 2024-25 Select Premier League Marc Guiu #17 Future Prizm /5 Chelsea Green",
-"33.88",
+"TOPPS Match Attax 101 temporada 2019-2020 #MS3 Achraf HAKIMI Borussia Dortmund",
+"1.25",
 "EUR"
 ],
 [
-"2023-24 Panini SELECT La Liga Marc Guiu MOJO MORADO Prizm MEZZANINE RC #141",
-"10.11",
+"Achraf Hakimi Pink Refractor 165/199 2021-22 Topps Match Attax Chrome UCL #156",
+"25.00",
 "EUR"
 ],
 [
-"Marc Guiu 2024-25 Panini Select FIFA FUTURE BLUE PULSAR PRIZM SP #21 CHELSEA",
-"5.64",
+"Topps Match Attax Champions League 26/27 - Seleccionar #244 - #459",
+"1.00",
 "EUR"
 ],
 [
-"2023-24 Panini Select La Liga Mezzanine #141 Marc Guiu RC Pink Mojo #/115",
-"20.28",
+"Match attax 2026/27 Topps - Scegli Card da 251 a 491",
+"1.00",
 "EUR"
 ],
 [
-"Marc Guiu/30 RC Tie-Dye Panini Select La Liga 2023-24 Barcelona",
-"29.82",
+"Achraf Hakimi Topps Match Attax Champions & Europa League Extra -  SS20 NM",
+"1.58",
 "EUR"
 ],
 [
-"Marc Guiu -2024-25 Panini Select FIFA Future Pink Prizm #/25 No.21 -Chelsea",
-"33.88",
+"Topps Match Attax Champions League 2026/27 - Rare - Grün - Aussuchen",
+"2.99",
 "EUR"
 ],
 [
-"Marc Guiu 2023-24 Select La Liga Mezzanine Pink Mojo RC 107/115 #141 Barcelona",
-"22.58",
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 337 Achraf Hakimi Paris PSG ",
+"1.00",
 "EUR"
 ],
 [
-"2023-24 Panini Select La Liga Marc Guiu RC Blue Mezzanine Sp #141 Barcelona",
-"16.93",
+"Match Attax 20 Aniversario - Achraf Hakimi - Ultra Raro",
+"15.88",
 "EUR"
 ],
 [
-"2023-24 Panini Select La Liga Barcelona RC Marc Guiu Winter Camo Prizm /99",
-"10.18",
+"Match Attax CL 24/25 Champions League 2024/2025 160 - Achraf Hakimi",
+"1.00",
 "EUR"
 ],
 [
-"2023 Panini Select La Liga Mezzanine Tie-Dye Prizm 1/30 Marc Guiu Rookie RC 02u4",
-"52.89",
+"Topps Match Attax Champions League 26/27 Achraf Hakimi #337 Paris St. Germain",
+"1.79",
 "EUR"
 ],
 [
-"2023-24 Panini Select La Liga #141 Marc Guiu Plata",
-"10.74",
+"Topps Match Attax Champions League 2025-26 Nr. 232 Achraf Hakimi PSG Paris",
+"1.00",
 "EUR"
 ],
 [
-"2024/25 PANINI SELECT FIFA SOCCER FUTURE MARC GUIU CHELSEA NO.21 PRIZM",
-"3.46",
+"Topps Match Attax UCC 2025/26 Achraf Hakimi Chrome Award Fastest Player PSG CA8",
+"2.99",
 "EUR"
 ],
 [
-"Panini Select La Liga 2023-24 - Elige tu Inserto / Tarjeta Paralela Plateada",
+"Topps Match Attax Champions League Extra 22/23 Away Kit AK 11 Achraf Hakimi PSG",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Ademola Lookman",
+"m": "EBAY_ES",
+"n": 200,
+"titles": [
+[
+"Match Attax Champions League 2026/27 UCC 189 - Ademola Lookman 20th Anniversary",
+"1.99",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026 # 189 Ademola Lookman Limited Edition",
+"1.99",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 20th Anniversary Limited Edition Ademola Lookman #189",
+"2.99",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 182 - Ademola Lookman",
+"1.00",
+"EUR"
+],
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 154-315 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Momentum Ademola Lookman Atalanta",
+"1.12",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 24/25 Nr 350 Ademola Lookman Atalanta Bergamo",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 HYPER RARE ADEMOLA LOOKMAN 182 Card",
+"19.94",
+"EUR"
+],
+[
+"Topps Match Attax CL Extra 24/25 Nº 332 Ademola Lookman Sombrero-Trick Héroe Atalanta",
+"1.00",
+"EUR"
+],
+[
+"Match Attax 2019 2020 19 20 201 - Ademola Lookman",
+"1.00",
+"EUR"
+],
+[
+"2026-27 Match Attax UCC - Base - Ademola Lookman - Atlético Madrid #182",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2024/25 - Hat-Trick Hero - Ademola Lookman",
+"7.88",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Ademola Lookman ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27  Parallel Super Mega Ultra Rare",
+"6.49",
+"EUR"
+],
+[
+"⚽🔥Ademola Lookman ⭐⭐⭐⭐ ~ Match Attax UCC 26/27 ~  Atletico Madrid No.182🔥⚽",
+"15.90",
+"EUR"
+],
+[
+"Match Attax CL 24/25 Champions League 2024/2025 350 - Ademola Lookman",
+"1.00",
+"EUR"
+],
+[
+"Ademola Lookman Star Ballers STB16 - Topps Match Attax UCC 24/25 2024/2025",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - Rare - Grün - Aussuchen",
+"2.99",
+"EUR"
+],
+[
+"Topps Ademola Lookman Match Attax 2024 2025 Star Ballers Atalanta BC",
+"1.90",
+"EUR"
+],
+[
+"Match Attax Champions League 26/27 alle 1-491/Club 100/Black Nitro/Infinity",
+"3.00",
+"EUR"
+],
+[
+"Tarjeta firmada a mano NS Ademola Lookman Leicester City Match Attax Europa League",
+"10.14",
+"EUR"
+],
+[
+"2026-27 Match Attax UCC - Limited Edition - Ademola Lookman - Atlético Madrid",
+"2.49",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 24/25 Ademola Lookman",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Extra 2024/25 - Ademola Lookman Hat Trick Hero Viola Parallelo",
+"4.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Adrien Rabiot",
+"m": "EBAY_ES",
+"n": 200,
+"titles": [
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 316-491 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026-27 CL #430 Adrien Rabiot AC Mailand Golden Ultra-Rare",
+"11.99",
+"EUR"
+],
+[
+"Topps Match Attax Euro 2024 Chrome Shield Adrien Rabiot SC3",
+"4.00",
+"EUR"
+],
+[
+"Adrien Rabiot Match Attax 26/27 20th Anniversary Green *rare",
+"3.00",
+"EUR"
+],
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 RARE BLUE PARALLEL PART 2",
+"2.30",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 430 - Adrien Rabiot",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026-27 oro ultra raro 1:108 paquetes de elección",
+"15.99",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 251 a 491",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 430 Adrien Rabiot AC Mailand ",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Euro 2023/24 Chrome Pro Elite Shield Parallel Adrien Rabiot  #39/50",
+"101.50",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Adrien Rabiot AC ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Euro 2024 Adrien Rabiot",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax UEFA Euro 2024 Elección",
+"1.20",
+"EUR"
+],
+[
+"MATCH ATTAX EURO 2024 BLACK EDGE/CHROME/ENERGY/GOALSCORES/LIMITED EDITION",
+"10.08",
+"EUR"
+],
+[
+"Topps Match Attax UEFA EURO 2024 Alemania - Alle 9 Chrome Pro Elite Shield SC 1-9",
+"8.09",
+"EUR"
+],
+[
+"Match Attax UEFA EURO EM 2024 Alemania SC 3 Adrien Rabiot Chrome Pro Elite Shield",
+"7.39",
+"EUR"
+],
+[
+"Match Attax Champions League 17/18 - 261 - Adrien Rabiot - Paris Saint-Germain",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Rare Super Mega Ultra Hyper Rare Parallels selección",
+"14.90",
+"EUR"
+],
+[
+"Match Attax Champions League 17/18 - 261 - Adrien Rabiot - Paris Saint-Germain",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #261 - #491",
+"1.00",
+"EUR"
+],
+[
+"Topps Euro 2024 Germany Match Attax Karte Nr. FRA 12 Adrien Rabiot Frankreich ",
+"1.00",
+"EUR"
+],
+[
+"Match Attax CL 2016/2017 - Paris Saint-Germain - Karten zum Aussuchen",
+"1.00",
+"EUR"
+],
+[
+"2019-20 Topps Match Attax Adrien Rabiot Juventus #JUV9",
+"1.25",
+"EUR"
+],
+[
+"Topps Match Attax UEFA EURO 2024 Alemania Cristal, Esmeralda, Zafiro ESP-POR",
+"1.09",
+"EUR"
+],
+[
+"Topps UEFA Euro 2024 Match Attax - Chrome Shield & Black Edge - zum aussuchen",
+"7.50",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Aitor Ruibal",
+"m": "EBAY_ES",
+"n": 38,
+"titles": [
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2027 AITOR RUIBAL Nº200 ULTRA RARE PARALLEL",
+"15.00",
+"EUR"
+],
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 154-315 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Aitor Ruibal ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Aitor Ruibal #200 Rare Real Betis",
+"2.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - Aitor Ruibal GOLD PARALLEL",
+"9.99",
+"EUR"
+],
+[
+"Topps Match Attax CL 20 Aniversario 2026-27 Nº 200 Aitor Ruibal Real Betis ",
+"1.00",
+"EUR"
+],
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 RARE BLUE PARALLEL PART 1",
+"2.30",
+"EUR"
+],
+[
+"Topps Match Attax 26/27 - Hyper Rare Black and Super Rare -  AITOR RUIBAL R Beti",
+"22.90",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 200 - Aitor Ruibal",
+"1.00",
+"EUR"
+],
+[
+"Match Attax 26/27",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #10 - #260",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 10-243 Base Inserts Yamal Haaland cartas selección",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #010 - #243",
+"1.81",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Aussuchen #10 - #243",
+"1.00",
+"EUR"
+],
+[
+"Aitor Ruibal - Raro Paralelo - Topps Match Attax 20 Aniversario",
+"1.44",
+"EUR"
+],
+[
+"Topps Match Attax 26/27 20th Anniversary Parallels Rare-Hyper Rare PICK YOUR OWN",
+"10.88",
+"EUR"
+],
+[
+"AITOR RUIBAL 2026-27 Match Attax UEFA Club Competitions #200 Soccer  ID:185820",
+"1.26",
+"EUR"
+],
+[
+"2026-27 Topps Match Attax UEFA Club Competitions - PYC -Pick your Card -Base",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Nr. 10-259 aussuchen",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20 Aniversario Conjunto Base #010 - #243",
+"1.81",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #010 - #243",
+"1.81",
+"EUR"
+],
+[
+"Topps Match Attax UEFA Club Competitions Aitor Ruibal Real Betis Base #200",
+"2.18",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 20th Anniversary Base Cards #1-243 Pick Your Card",
+"2.40",
+"EUR"
+],
+[
+"Tarjetas de fútbol americano TOPPS Match Attax 2026/27 20th Anniversary *A ELEGIR*",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Alan Varela",
+"m": "EBAY_ES",
+"n": 175,
+"titles": [
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 154-315 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No 304 Alan Varela Leader FC Porto",
+"1.00",
+"EUR"
+],
+[
+"TOPPS Match Attax Champions League 26/27 304  Leader Alan Varela",
+"2.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2025/26 Karte 314 - Alan Varela",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 24/25 Nr. 294 Alan Varela FC Porto 2024-2025",
+"1.00",
+"EUR"
+],
+[
+"TOPPS Match Attax Champions League 26/27 314  Fortness Alan Varela",
+"2.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alan Varela ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 20 Aniversario Alan Varela FC Porto Mega Raro Líder # 304",
+"5.79",
+"EUR"
+],
+[
+"Topps Match Attax - 26/27 - Alan Varela - FC Porto - Fortrees",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 25/26 Alan Varela",
+"1.00",
+"EUR"
+],
+[
+"Match Attax CL 24/25 Champions League 2024/2025 294 - Alan Varela",
+"1.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 251 a 491",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 304 - Alan Varela - Leader",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Seleccionar #244 - #459",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #244- #477",
+"1.81",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 - Alan Varela Fortress Raro #314 FC Porto ",
+"3.20",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 24/25 Alan Varela",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2025-26 Karte Nr. 314 Alan Varela FC Porto ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - Rare - Grün - Aussuchen",
+"2.99",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 314 Alan Varela Fortress Porto",
+"1.00",
+"EUR"
+],
+[
+"2026-27 Match Attax UCC - Base - Alan Varela - FC Porto #304",
+"1.00",
+"EUR"
+],
+[
+"2026-27 Match Attax UCC - Fortress - Alan Varela - FC Porto #314",
+"1.99",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alan Varela # FORTALEZA ",
+"1.00",
+"EUR"
+],
+[
+"ALAN VARELA 2026-27 Match Attax UEFA Club Aqua Rare #314 Soccer  ID:185658",
+"2.27",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #261 - #491",
+"1.19",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Alberto Costa",
+"m": "EBAY_ES",
+"n": 38,
+"titles": [
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 154-315 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alberto Costa ",
+"1.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 251 a 491",
+"1.00",
+"EUR"
+],
+[
+"Alberto Costa - Topps Match Attax Champions League 2026-27 No. 303 FC Porto ",
+"1.40",
+"EUR"
+],
+[
+"Topps Match Attax Champions League Alberto Costa Negro Paralelo",
+"14.99",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 303 Alberto Costa FC Porto ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27  Infinity/100 Club/Whoosh/LE ...",
+"23.67",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 303 - Alberto Costa",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - Rare - Grün - Aussuchen",
+"2.99",
+"EUR"
+],
+[
+"303 - Alberto Costa Paralelo HIPER-RARO/NEGRO UCC Match Attax CL 2026/2027",
+"24.99",
+"EUR"
+],
+[
+"Topps Match Attax 26/27 Green Parallel Alberto Costa 303",
+"1.81",
+"EUR"
+],
+[
+"Topps Match Attax 26/27 20th Anniversary Parallels Rare-Hyper Rare PICK YOUR OWN",
+"3.63",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2027 ALBERTO COSTA PORTO BLACK PARALLEL HYPER-RARE",
+"29.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Seleccionar #244 - #459",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #244- #477",
+"1.81",
+"EUR"
+],
+[
+"Match Attax 26/27 - Alberto Costa #303",
+"2.18",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - 251-491 - Freie Auswahl",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Nr. 260-459 aussuchen",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Champions League Diomande Doue Yildiz 244-459 selección",
+"1.39",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20 Aniversario Conjunto Base #244- #491",
+"2.10",
+"EUR"
+],
+[
+"26-27 Topps Match Attax UCL Alberto Costa 0",
+"2.39",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 20º ANIVERSARIO 26/27 - Tarjetas 226 a 458 - 60% de descuento",
+"1.44",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 20th Anniversary Base Cards #244-491 Pick Your Card",
+"2.10",
+"EUR"
+],
+[
+"Topps Match Attax 20th Anniversary 2026/27 cards 208-459",
+"1.44",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #244- #491",
+"2.10",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Alberto Moleiro",
+"m": "EBAY_ES",
+"n": 64,
+"titles": [
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 154-315 aussuchen choose",
+"1.49",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 161 Alberto Moleiro Debutant",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax - 26/27 - Alberto Moleiro - Villarreal - Goaliaths",
+"1.00",
+"EUR"
+],
+[
+"TOPPS Match Attax Champions League 26/27 Goaliaths 169 Alberto Moleiro",
+"1.00",
+"EUR"
+],
+[
+"TOPPS Match Attax Champions League 26/27 161  Debutant Alberto Moleiro",
+"2.00",
+"EUR"
+],
+[
+"TOPPS Match Attax Champions League 26/27 169  Goaliaths Alberto Moleiro",
+"2.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Rare Super Mega Ultra Hyper Rare Parallels selección",
+"14.90",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alberto Moleiro ",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 26/27 alle 1-491/Club 100/Black Nitro/Infinity",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 169 Alberto Moleiro Goaliaths",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - Rare - Grün - Aussuchen",
+"2.99",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/2027 Limited/Infinity/Club 100/Black Nitro etc",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #010 - #243",
+"1.81",
+"EUR"
+],
+[
+"Cards # 10 - 243 Match Attax 2026/2027 Topps 26/27 Champions League",
+"1.44",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Aussuchen #10 - #243",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League, Debutant, Alberto Moleiro 161",
+"2.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #10 - #260",
+"1.19",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alberto Moleiro # GOALIATHS ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 20 Aniversario Debutante Alberto Moleiro Villarreal #161",
+"1.45",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 169 - Alberto Moleiro - Goaliaths",
+"1.00",
+"EUR"
+],
+[
+"ALBERTO MOLEIRO 2026-27 Match Attax UEFA Club Aqua Rare #169 Soccer  ID:185671",
+"2.27",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alberto Moleiro #169 FC Villareal",
+"1.99",
+"EUR"
+],
+[
+"Match Attax 26/27",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 161 - Alberto Moleiro - Attax Debutant",
+"1.39",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Aleix García",
+"m": "EBAY_ES",
+"n": 162,
+"titles": [
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 154-315 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"2025-26 - Match Attax UCC - Base - Aleix García - Bayer Leverkusen #179",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Bundesliga 24/25 Aleix García #209 Bayer 04 Leverkusen",
+"1.00",
+"EUR"
+],
+[
+"2024-25  Match Attax - Aleix García - Bayer 04 Leverkusen #209",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 26/27 Green Parallel Aleix García 286",
+"1.81",
+"EUR"
+],
+[
+"Aleix García,Topps MatchAttax,BL 2025/26,Bayer 04 Leverkusen, FE-28, 1st EDITION",
+"1.29",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Yellow / Gelb Parallel aussuchen",
+"3.99",
+"EUR"
+],
+[
+"Topps Match Attax CL 20 Aniversario 2026 Nº 286 Aleix Garcia Raro Verde",
+"2.99",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Champions League Diomande Doue Yildiz 244-459 selección",
+"1.00",
+"EUR"
+],
+[
+"Aleix García,Topps MatchAttax,BL 2025/26,Bayer 04 Leverkusen, FE-28, 1st EDITION",
+"1.79",
+"EUR"
+],
+[
+"Topps Match Attax 2025/26 UCC Champions League Cartes N° 154  à  315",
+"1.00",
+"EUR"
+],
+[
+"Aleix García,Topps MatchAttax,BL 2025/26,Bayer 04 Leverkusen, FE-28,1st EDITION⚽",
+"2.29",
+"EUR"
+],
+[
+"Aleix García,Topps MatchAttax,BL 2025/26,Bayer 04 Leverkusen, FE-28, 1st EDITION",
+"1.49",
+"EUR"
+],
+[
+"Carte Topps Match Attax 26/27 Aleix Garcia #286 Parallèle Ultra-Rare Near Mint",
+"18.60",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Seleccionar #244 - #459",
+"1.00",
+"EUR"
+],
+[
+"Topps Flagship Bundesliga 2026/27 cartas especiales a elegir 26/27",
+"14.99",
+"EUR"
+],
+[
+"Aleix García,Topps MatchAttax,BL 2025/26,Bayer 04 Leverkusen, FE-28,1st EDITION⚽",
+"1.99",
+"EUR"
+],
+[
+"2025-26 Topps Match Attax - Base Cards #1-243 SINGLE CARDS Complete Your Set",
+"1.00",
+"EUR"
+],
+[
+"Aleix García,Topps MatchAttax,BL 2025/26,Bayer 04 Leverkusen, FE-28,1st EDITION⚽",
+"1.19",
+"EUR"
+],
+[
+"Elige PARALLES FESTIVE EDITION COUNTDOWN CALENDAR Topps Match Attax UEFA 2025-26",
+"1.25",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Nr. 260-459 aussuchen",
+"1.00",
+"EUR"
+],
+[
+"Topps MATCH ATTAX Champions League 2026/27 - Base Karten aussuchen - #244 - 491",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026 No. 286 Aleix Garcia Limited Edition",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax UCC 25/26 Diverse zum Aussuchen",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 25/26 ⚽Champions League 2025/2026 - TARJETAS BASE #1 - 243",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Alejandro Balde",
+"m": "EBAY_ES",
+"n": 200,
+"titles": [
+[
+"Topps Match Attax CL 20 Aniversario 2026 Nº 132 Alejandro Balde Power Play",
+"1.00",
+"EUR"
+],
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 1-153 aussuchen choose",
+"1.49",
+"EUR"
+],
+[
+"Topps Match Attax - 23/24 - Alejandro Balde - FC Barcelona - Next Gen",
+"1.00",
+"EUR"
+],
+[
+"Alejandro Balde Barcelona Topps Match Attax Power Play Signature Style #132 Rare",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026 No. 132 Alejandro Balde Power Play",
+"1.40",
+"EUR"
+],
+[
+"Match Attax Champions League 2025/26 Karte 105 - Alejandro Balde",
+"1.00",
+"EUR"
+],
+[
+"TOPPS Match Attax Champions League 26/27 132  Power Play Alejandro Balde",
+"2.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 132 - Alejandro Balde Signature Style",
+"1.39",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026 No. 132 Alejandro Balde Power Play",
+"1.00",
+"EUR"
+],
+[
+"Alejandro Balde - Rare - Power Play - 132 - Topps Match Attax UCC 26/27",
+"1.00",
+"EUR"
+],
+[
+"Alejandro Balde - Topps Match Attax EURO 2024 - Spanien - Blue Crystal - #ESP 5",
+"1.59",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alejandro Balde # POWER PLAY ",
+"1.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
+"EUR"
+],
+[
+"FC Barcelona 43 Topps Karten Lot Messi Ronaldinho Pedri Mascherano /5 Balde /99",
+"39.99",
+"EUR"
+],
+[
+"26-27 Match Attax - Power Play - Alejandro Balde - Barcelona #132",
+"1.99",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2025-26 Nr. 105 Alejandro Balde FC Barcelona ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2023/2024 Selección Special-Cards choice",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alejandro Balde #132 FC Barcelona",
+"1.99",
+"EUR"
+],
+[
+"Match Attax 2024 2025 24 25 Jersey Relic Patch Card Barcelona Alejandro Balde 1",
+"60.00",
+"EUR"
+],
+[
+"Topps Match Attax Extra 25/26 Alejandro Balde Wingman #180 Barcelona",
+"1.30",
+"EUR"
+],
+[
+"Alejandro Balde Wingman #180 Topps Match Attax 2025/26 FC Barcelona",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Alejandro Balde FC Barcelona Parallel Rare Refractor",
+"3.99",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2024/25 Nr. 142 Alejandro Balde FC Barcelona",
+"1.00",
+"EUR"
+],
+[
+"Match Attax CL 24/25 Champions League 2024/2025 142 - Alejandro Balde",
+"1.00",
+"EUR"
+],
+[
+"Match Attax EXTRA Champions League 180 - Alejandro Balde - Wingman 2025/26",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Aleksa Terzić",
+"m": "EBAY_ES",
+"n": 14,
+"titles": [
+[
+"Topps Match Attax Champions League 2026/27 - Super Rare - Gelb - Aussuchen",
+"3.99",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #261 - #491",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - Rare - Grün - Aussuchen",
+"2.99",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 paralell - Green - Yellow - Red - Gold",
+"2.79",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Seleccionar #244 - #459",
+"1.00",
+"EUR"
+],
+[
+"Topps MATCH ATTAX Champions League 2026/27 - Base Karten aussuchen - #244 - 491",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Nr. 260-459 aussuchen",
+"1.00",
+"EUR"
+],
+[
+"Cards # 244 - 459 Match Attax 2026/2027 Topps 26/27 Champions League",
+"1.44",
+"EUR"
+],
+[
+"Topps MATCH ATTAX Champions League 2026/27 - Base Karten aussuchen - #250 - #459",
+"1.00",
+"EUR"
+],
+[
+"2026-27 Topps Match Attax Football Cards #244-454 BUY 2 GET 8 FREE",
+"1.44",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 20th Anniversary Base Cards #244-491 Pick Your Card",
+"2.40",
+"EUR"
+],
+[
+"Topps Champions League Match Attax 2026/27  aussuchen #244 - #491 /Einzelkarten",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 20º ANIVERSARIO 2026/27 - Tarjetas 262 - 491 COMPRA 3, OBTÉN 10 GRATIS",
+"1.74",
+"EUR"
+],
+[
+"Topps Match Attax 20th Anniversary 2026/27 Yellow Super Rare Parallel Cards",
+"5.44",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Aleksandar Pavlović",
+"m": "EBAY_ES",
+"n": 98,
+"titles": [
+[
+"Aleksandar Pavlović #166 Base Topps Match Attax 2025/26 Bayern Múnich",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2024/25 Aleksandar Pavlović Victory FC Bayern München ",
+"1.00",
+"EUR"
+],
+[
+"Holograma ganador del partido Topps Match Attax Bundesliga Aleksandar Pavlović #MW-32",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax TCG Aleksandar Pavlović #114 72/81",
+"2.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - Rare - Grün - Aussuchen",
+"2.99",
+"EUR"
+],
+[
+"Topps Match Attax Bundesliga 24/25 Aleksandar Pavlović ",
+"1.00",
+"EUR"
+],
+[
+"2024/25 Topps Match Attax Aleksandar Pavlović #261",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2025/26 - Einzelkarte #251 - #LE 33 aussuchen",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League Extra 25/26 Limited/Black/Relic/Platinum/Infinity",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Aleksandar Pavlović FC Bayern München RC 2er Lot #47",
+"4.97",
+"EUR"
+],
+[
+"Aleksandar Pavlović - Topps Match Attax Bundesliga - FC Bayern München - Base -",
+"1.29",
+"EUR"
+],
+[
+"Match Attax 2026/27 Aursnes, Hernandez, Gakpo, Pavlovic, Orban Hyper-Rare Cards",
+"43.43",
+"EUR"
+],
+[
+"Aleksandar Pavlović,Topps Match Attax,BL2025/26,FC Bayern München,#406,VICTORY👍",
+"1.99",
+"EUR"
+],
+[
+"Topps Match Attax 26/27 Green Parallel Aleksandar Pavlović 215",
+"1.81",
+"EUR"
+],
+[
+"Topps Match Attax Bundesliga 2024/2025 - UNENDLICH Karten aussuchen - 24/25",
+"9.99",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #010 - #243",
+"1.81",
+"EUR"
+],
+[
+"Aleksandar Pavlović - Topps Match Attax - FC Bayern München - Base - #218",
+"1.29",
+"EUR"
+],
+[
+"Aleksandar Pavlović - Topps Match Attax - FC Bayern München - Base - #166",
+"1.39",
+"EUR"
+],
+[
+"Topps Match Attax 2025/26 Aleksandar Pavlović FC Bayern Rookie #375",
+"1.52",
+"EUR"
+],
+[
+"Tarjetas de jugador Aleksandar Pavlović 2026-27 Topps Match Attax UCC #215",
+"1.19",
+"EUR"
+],
+[
+"Aleksandar Pavlović,Topps Match Attax,⚽BL 2024/25,FC Bayern München,#261👍⚽",
+"1.99",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 10-243 Base Inserts Yamal Haaland cartas selección",
+"1.00",
+"EUR"
+],
+[
+"TOPPS Bundesliga Match Attax 2025/26 375 Aleksandar Pavlović (FC Bayern München)",
+"2.50",
+"EUR"
+],
+[
+"Topps Match Attax EXTRA 24/25 -TARJETAS ESPECIALES a elegir Champions League 2024/2025",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2025 2026 Extra Champions League Black Edge Greats Infinity",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Alessandro Bastoni",
+"m": "EBAY_ES",
+"n": 200,
+"titles": [
+[
+"Alessandro Bastoni #259 Base Topps Match Attax 2025/26 Inter de Milán",
+"1.50",
+"EUR"
+],
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 316-491 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 25/26 Limited Edition Cards aussuchen to choose",
+"6.09",
+"EUR"
+],
+[
+"Match Attax Champions League 2025/26 Karte 255 - Alessandro Bastoni",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 25/26 Alessandro Bastoni Jersey Relic Player Worn Inter Milan",
+"29.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20 Aniversario 2026-27 Nº 388 Alessandro Bastoni Inter",
+"1.00",
+"EUR"
+],
+[
+"Alessandro Bastoni | Topps Platinum Pull | Match Attax 25/26  FC Internazionale",
+"3.99",
+"EUR"
+],
+[
+"Alessandro Bastoni Inter Milan Topps Match Attax 2023/24 100 Club Card #484",
+"2.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 23/24 Alessandro Bastoni # HERITAGE",
+"1.00",
+"EUR"
+],
+[
+"Carta Topps Match Attax 2025/26 Alessandro Bastoni Inter Platinum Pull PL 9",
+"6.00",
+"EUR"
+],
+[
+"Topps Match Attax 2023/24 FC Inter 100 Club Alessandro Bastoni & Nicolò Barella",
+"4.90",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 388 - Alessandro Bastoni",
+"1.00",
+"EUR"
+],
+[
+"Tarjeta de 100 Club Alessandro Bastoni Inter de Milán Topps Match Attax 2023/24 #484",
+"2.00",
+"EUR"
+],
+[
+"Topps Champions League Match Attax 25/26, Bastoni, Inter, PP LE #93",
+"4.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 22/23 Alessandro Bastoni #336",
+"1.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 251 a 491",
+"1.00",
+"EUR"
+],
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 RARE BLUE PARALLEL PART 2",
+"2.30",
+"EUR"
+],
+[
+"Topps Match Attax 25/26 Platinum Pull Limited Edition Alessandro Bastoni PL9",
+"4.50",
+"EUR"
+],
+[
+"Match Attax Champions League 25/26 PL9 Alessandro Bastoni Platinum Pull Limited",
+"5.49",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 25/26 Alessandro Bastoni",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Jersey Relic Alessandro Bastoni 2025/26",
+"27.50",
+"EUR"
+],
+[
+"Match Attax CL 23/24 2023/2024 Alessandro Bastoni Club 100 Einhundert 484",
+"2.00",
+"EUR"
+],
+[
+"Topps UCC Match Attax 2023-24 Alessandro Bastoni 100 Club Inter Milan",
+"2.20",
+"EUR"
+],
+[
+"ALESSANDRO BASTONI - INTER MILAN - MATCH ATTAX  23/24 BLUE CRYSTAL PARALLEL 336",
+"1.75",
+"EUR"
+],
+[
+"Alessandro Bastoni - Topps Match Attax - Inter Mailand - Topps Heritage - #476",
+"1.59",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Alex Scott",
+"m": "EBAY_ES",
+"n": 71,
+"titles": [
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 1-153 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 105 Alex Scott Bournemouth ",
+"1.00",
+"EUR"
+],
+[
+"TOPPS Match Attax 2026/27 - Blue Parallel - 105 Alex Scott",
+"2.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026-27 - Alex Scott AFC Bournemouth #105 Super-Rare Yellow",
+"4.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alex Scott ",
+"1.00",
+"EUR"
+],
+[
+"2026-27 Match Attax UCC - Aqua Parallel - Alex Scott - AFC Bournemouth #105",
+"2.49",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 105 - Alex Scott",
+"1.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 26/27 Alex Scott #105 Super-Rare Yellow Parallel 1:36",
+"4.51",
+"EUR"
+],
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 RARE BLUE PARALLEL PART 1",
+"2.30",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 20th Anniversary - Super Rare and Parallels",
+"4.34",
+"EUR"
+],
+[
+"MATCH ATTAX 2027 ALEX SCOTT Bournemouth FIRMADO",
+"4.34",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Mega Rare Alex Scott Card #105 ***",
+"11.60",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #010 - #243",
+"1.81",
+"EUR"
+],
+[
+"Tarjetas de fútbol americano 25/26 Topps Match Attax 250-500 elige tu tarjeta casi nueva/como nueva",
+"1.44",
+"EUR"
+],
+[
+"Cards # 10 - 243 Match Attax 2026/2027 Topps 26/27 Champions League",
+"1.44",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 paralell - Green - Yellow - Red - Gold",
+"2.79",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #10 - #260",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 26/27 20th Anniversary Parallels Rare-Hyper Rare PICK YOUR OWN",
+"2.47",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Rare-Hyper Rare Parallels (PICK YOUR OWN)",
+"1.91",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20 Aniversario Conjunto Base #010 - #243",
+"2.40",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #010 - #243",
+"2.40",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Alex Scott #105 Raro Lámina Verde AFC Bournemouth",
+"7.24",
+"EUR"
+],
+[
+"Tarjetas paralelas raras verdes Topps Match Attax 2026/27 - 20 aniversario",
+"2.83",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Nr. 10-259 aussuchen",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Alex Toth",
+"m": "EBAY_ES",
+"n": 35,
+"titles": [
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 1-153 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 106 - Alex Toth",
+"1.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 106 Alex Toth AFC Bournemouth ",
+"1.00",
+"EUR"
+],
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 RARE BLUE PARALLEL PART 1",
+"2.30",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - Ultra Raro - Oro - Seleccionar",
+"19.99",
+"EUR"
+],
+[
+"2026-27 Topps UCC Match Attax AFC Bournemouth 106 Alex Toth",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #10 - #260",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #010 - #243",
+"1.81",
+"EUR"
+],
+[
+"MATCH ATTAX 2027 ALEX TOTH Bournemouth SIGNED",
+"4.34",
+"EUR"
+],
+[
+"Topps Match Attax 26/27 Green Parallel Alex Toth 106",
+"1.81",
+"EUR"
+],
+[
+"Match Attax 26/27",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #010 - #243",
+"2.83",
+"EUR"
+],
+[
+"26-27 Topps Match Attax UCL Alex Toth 0",
+"2.39",
+"EUR"
+],
+[
+"Cards # 10 - 243 Match Attax 2026/2027 Topps 26/27 Champions League",
+"1.44",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Aussuchen #10 - #243",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Rare-Hyper Rare Parallels (PICK YOUR OWN)",
+"1.44",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Nr. 10-259 aussuchen",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20 Aniversario Conjunto Base #010 - #243",
+"2.68",
+"EUR"
+],
+[
+"Alex Toth Topps Match Attax AFC Bournemouth Premier League Base Set #106",
+"2.18",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 20th Anniversary Base Cards #1-243 Pick Your Card",
+"2.40",
+"EUR"
+],
+[
+"Tarjetas de fútbol americano TOPPS Match Attax 2026/27 20th Anniversary *A ELEGIR*",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 20º ANIVERSARIO 26/27 - Tarjetas 10 a 225 - 60% de descuento",
+"1.44",
+"EUR"
+],
+[
+"Topps Match Attax 20th Anniversary 2026/27 cards  10-207",
+"1.44",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alex Tóth #106 AFC Bournemouth",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Alexander Bah",
+"m": "EBAY_ES",
+"n": 81,
+"titles": [
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 316-491 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"TOPPS Match Attax Champions League 26/27 332  Fortness Alexander Bah",
+"2.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alexander Bah # FORTRESS ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026 No. 332 Alexander Bah Fortress",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 332 Alexander Bah Fortress",
+"1.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 251 a 491",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #261 - #491",
+"1.19",
+"EUR"
+],
+[
+"Topps Match Attax UEFA EURO 2024 Alemania Cristal, Esmeralda, Zafiro ALB-ENG",
+"1.09",
+"EUR"
+],
+[
+"2026-27 Match Attax UCC - Fortress - Alexander Bah - Benfica #332",
+"1.99",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/2027 Limited/Infinity/Club 100/Black Nitro etc",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 26/27 alle 1-491/Club 100/Black Nitro/Infinity",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Euro 2024 Alexander Bah",
+"1.00",
+"EUR"
+],
+[
+"ALEXANDER BAH 2026-27 Match Attax UEFA Club Aqua Rare #332 Soccer  ID:185659",
+"2.27",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #244- #477",
+"1.81",
+"EUR"
+],
+[
+"26-27 Topps Match Attax UCL Alexander Bah Fortress 0",
+"2.93",
+"EUR"
+],
+[
+"Cards # 244 - 459 Match Attax 2026/2027 Topps 26/27 Champions League",
+"1.44",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026-27 26/27 - Base Karten 244-459 aussuchen",
+"1.49",
+"EUR"
+],
+[
+"Match Attax UEFA EURO 2024 Alemania paquete de equipos Dinamarca DEN 1-18",
+"1.00",
+"EUR"
+],
+[
+"Alexander Bah,Topps Match Attax,⚽UEFA EURO2024,DENMARK, #DEN 4👍⚽",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 332 - Alexander Bah - Fortress",
+"1.00",
+"EUR"
+],
+[
+"Topps Euro 2024 Germany Match Attax 24 Base Karte Dänemark DEN 4 Alexander Bah",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Champions League Diomande Doue Yildiz 244-459 selección",
+"1.19",
+"EUR"
+],
+[
+"Match Attax 26/27",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alexander Bah #332 Benfica Lissabon",
+"1.50",
+"EUR"
+],
+[
+"Topps CL Champions League Match Attax 2026/27 cartes Rare d'INSERTS - Au choix",
+"1.50",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Alexander Isak",
+"m": "EBAY_ES",
+"n": 200,
+"titles": [
+[
+"Tarjeta Alexander Isak #92 HYPER-RARE 💥⭐⭐⭐⭐⭐💥2026/2027 Topps Match Attax ",
+"45.00",
+"EUR"
+],
+[
+"Match Attax Champions League 25/26 Limited Edition Cards aussuchen to choose",
+"2.19",
+"EUR"
+],
+[
+"Alexander Isak Topps Match Attax 25/26 Star Ballers Energy Card LIVERPOOL",
+"43.43",
+"EUR"
+],
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 1-153 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax - 26/27 - Alexander Isak - FC Liverpool - Power Play",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Alexander Isak #92 Yellow Super Rare ★★ Liverpool FC",
+"2.99",
+"EUR"
+],
+[
+"Topps Match Attax CL 20 Aniversario 2026-27 Nº Alexander Isak Liverpool FC 92",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Extra  Alexander Isak Blitz Ballerz BB1 Liverpool 2025/2026",
+"1.31",
+"EUR"
+],
+[
+"TOPPS Match Attax Extra 2025/26 - Limited Edition - LE 1 - Alexander Isak",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026-27 - Alexander Isak Liverpool #92 Yellow Super-Rare",
+"4.00",
+"EUR"
+],
+[
+"Topps Match Attax Extra 25/26 Limited Edition Stadium Lights Alexander Isak LE 1",
+"1.49",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 96 - Alexander Isak Signature Style",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alexander Isak # POWER PLAY",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #010 - #243",
+"1.81",
+"EUR"
+],
+[
+"ALEXANDER ISAK LIVERPOOL ENERGY STAR BALLERS TOPPS MATCH ATTAX 2026",
+"101.52",
+"EUR"
+],
+[
+"2026/27 Topps Match Attax Alexander Isak #92 ⭐⭐⭐ SUPER RARE YELLOW Liverpool",
+"17.12",
+"EUR"
+],
+[
+"Partido Attax 2026/2027 Paralelo Amarillo Alexander ISAK Liverpool 2026/2027",
+"9.00",
+"EUR"
+],
+[
+"26-27 Match Attax - Power Play - Alexander Isak - Liverpool #96",
+"1.99",
+"EUR"
+],
+[
+"Topps Alexander Isak Liverpool FC UCL Match Attax Power Play #96 Rare UCC",
+"1.00",
+"EUR"
+],
+[
+"Alexander Isak TOPPS Match Attax Champions League 2026/27 No. 96  Power Play LFC",
+"1.40",
+"EUR"
+],
+[
+"Alexander Isak Liverpool Topps Match Attax Power Play Signature Style #96 Rare",
+"1.00",
+"EUR"
+],
+[
+"Match Attax EXTRA Champions League 2 - Alexander Isak - Squad Update 2025/26",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20 Aniversario 2026-27 Nº Alexander Isak Power Play 96",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax - 25/26 - Alexander Isak - Newcastle United - Limited Edition",
+"2.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Alexander Sørloth",
+"m": "EBAY_ES",
+"n": 69,
+"titles": [
+[
+"TOPPS Match Attax Champions League 26/27 187  Goaliaths Alexander Sørloth",
+"2.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #10 - #260",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - Rare - Grün - Aussuchen",
+"2.99",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/2027 Limited/Infinity/Club 100/Black Nitro etc",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 26/27 alle 1-491/Club 100/Black Nitro/Infinity",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 26/27 GOALIATHS #187 Alexander Sørloth Athletico Madrid RARE",
+"4.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 # 187 Alexander Sorloth Goaliaths",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alexander Sørloth # GOALIATHS ",
+"1.75",
+"EUR"
+],
+[
+"Cards # 10 - 243 Match Attax 2026/2027 Topps 26/27 Champions League",
+"1.44",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 10-243 Base Inserts Yamal Haaland cartas selección",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Nr. 10-259 aussuchen",
+"1.39",
+"EUR"
+],
+[
+"Alexander Sørloth Topps Match Attax 2026/2027 Atlético Madrid Base Set #183",
+"2.18",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #010 - #243",
+"1.81",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Aussuchen #10 - #243",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 26/27 Alexander Sorloth Super Rare Atletico Madrid",
+"2.90",
+"EUR"
+],
+[
+"⚽ Alexander Sørloth 2026/27 Topps Match Attax Champions League UCC Goaliaths #18",
+"1.29",
+"EUR"
+],
+[
+"Topps MATCH ATTAX Champions League 2026/27 - Base Karten aussuchen - #10 - #243",
+"1.00",
+"EUR"
+],
+[
+"Alexander Sorloth - Topps Match Attax CL 2026/27 Super-Rare Yellow 183 Atlético",
+"3.99",
+"EUR"
+],
+[
+"2026/27 Topps Match Attax UCC - Alexander Sorloth #183 Yellow Parallel",
+"4.99",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 20th Anniversary Base Cards #1-243 Pick Your Card",
+"2.40",
+"EUR"
+],
+[
+"Topps Match Attax - 26/27 - Alexander Sorloth - Atletico Madrid - Goaliaths",
+"1.00",
+"EUR"
+],
+[
+"2026-27 Topps Match Attax Goaliaths Fortress Wildcard Powerplay BUY 2 GET 8 FREE",
+"1.44",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alexander Sorloth ",
+"1.00",
+"EUR"
+],
+[
+"2026-27 Topps Match Attax UEFA Club Competitions - PYC -Pick your Card -Base",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Alexis Mac Allister",
+"m": "EBAY_ES",
+"n": 200,
+"titles": [
+[
+"Alexis Mac Allister Liverpool 2025-26 Topps Match Attax #20",
+"1.36",
+"EUR"
+],
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 1-153 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"Alexis Mac Allister #13 Common Liverpool Topps Match Attax Madness 25/26",
+"1.29",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 87 - Alexis Mac Allister",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Alexis Mac Allister [Liverpool FC] Platinum Pull LE #P11",
+"2.90",
+"EUR"
+],
+[
+"Topps Match Attax - 23/24 - Alexis Mac Allister - FC Liverpool -Crystal-Away Kit",
+"1.50",
+"EUR"
+],
+[
+"Match Attax Champions League 25/26 Limited Edition Cards aussuchen to choose",
+"7.29",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2023/2024 Alexis Mac Allister # 92 Liverpool ",
+"1.00",
+"EUR"
+],
+[
+"Alexis Mac Allister Match Attax 24/25 Limited Edition Liverpool",
+"1.99",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 Alexis Mac Allister # 87 Liverpool",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2025 2026 PL1 Alexis Mac Allister",
+"6.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2025-26 Nr. 20 Alexis Mac Allister Liverpool ",
+"1.00",
+"EUR"
+],
+[
+"Match Attax EXTRA Champions League 262 - Alexis Mac Allister - Heritage 2025/26",
+"3.09",
+"EUR"
+],
+[
+"Topps Match Attax 2025/2026 Platinum Pull Limited Edition Alexis Mac Allister",
+"4.35",
+"EUR"
+],
+[
+"Topps Match Attax CL 2025-26 Alexis Mac Allister 20 Christmas Special Liverpool ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2024/25 Nr. 54 Alexis Mac Allister Liverpool",
+"1.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax - 23/24 - Alexis Mac Allister - Away Kit",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alexis Mac Allister ",
+"1.00",
+"EUR"
+],
+[
+"ALEXIS MAC ALLISTER 2025-26 Match Attax UEFA Club Competitions #20 Soc ID:185927",
+"1.47",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 25/26 Alexis Mac Allister",
+"1.00",
+"EUR"
+],
+[
+"Alexis Mac Allister 2024-25 Topps Match Attax UCC #54 Liverpool FC",
+"1.19",
+"EUR"
+],
+[
+"Tarjeta dorada súper rara Topps Match Attax 2026/27 Alexis Mac Allister Liverpool #87",
+"18.84",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 24/25 Alexis Mac Allister",
+"1.00",
+"EUR"
+],
+[
+"2024-25 Topps Match Attax UCC Edición Limitada Liverpool FC Alexis Mac Allister",
 "2.99",
 "EUR"
 ]
 ]
 },
 {
-"q": "select Marc-Andre ter Stegen",
+"q": "match attax Alexis Saelemaekers",
+"m": "EBAY_ES",
+"n": 82,
+"titles": [
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 316-491 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 433 - Alexis Saelemaekers",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20 Aniversario 2026-27 Alexis Saelemaekers 438 Power Play",
+"1.00",
+"EUR"
+],
+[
+"TOPPS Match Attax Champions League 26/27 438  Power Play Alexis Saelemaekers",
+"2.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026 438 Alexis Saelemaekers Power Play",
+"1.00",
+"EUR"
+],
+[
+"26-27 Match Attax - Power Play - Alexis Saelemaekers - AC Milan #438",
+"1.99",
+"EUR"
+],
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 RARE BLUE PARALLEL PART 2",
+"2.30",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 438 Alexis Saelemaekers Signature Style",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alexis Saelemaekers # POWER PLAY ",
+"1.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 251 a 491",
+"1.00",
+"EUR"
+],
+[
+"ALEXIS SAELEMAEKERS 2026-27 Match Attax UEFA Club Aqua Rare #438 Socce ID:185703",
+"2.27",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alexis Saelemaekers ",
+"1.00",
+"EUR"
+],
+[
+"2026-27 Match Attax UCC - Power Play - Alexis Saelemaekers - AC Milan #438",
+"1.99",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Seleccionar #244 - #459",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Alexis Saelemaekers AC Milan Power Play #438 Auto",
+"27.40",
+"EUR"
+],
+[
+"Topps Alexis Saelemaekers AC Milan Match Attax 20th Signature Style Rare #438",
+"1.02",
+"EUR"
+],
+[
+"Alexis Saelemaekers - Rare - Power Play - 438 - Topps Match Attax UCC 26/27",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #261 - #491",
+"1.19",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026 No. 433 Alexis Saelemaekers Mailand ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - Rare - Grün - Aussuchen",
+"2.99",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - SONDERKARTEN AUSSUCHEN",
+"2.49",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/2027 Limited/Infinity/Club 100/Black Nitro etc",
+"1.00",
+"EUR"
+],
+[
+"2026-27 Topps UCC Match Attax AC Milan 438 Alexis Saelemaekers Signature Style",
+"1.49",
+"EUR"
+],
+[
+"Match Attax Champions League 26/27 alle 1-491/Club 100/Black Nitro/Infinity",
+"1.00",
+"EUR"
+],
+[
+"2026-27 Topps UCC Match Attax AC Milan 433 Alexis Saelemaekers",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Alisson Becker",
 "m": "EBAY_ES",
 "n": 200,
 "titles": [
 [
-"2024-25 Panini Select La Liga Mezzanine Marc-Andre ter Stegen Gold Wave Prizm/10",
-"84.72",
+"topps match attax 2025/26 Alisson becker chrome schield",
+"8.00",
 "EUR"
 ],
 [
-"2017-18 Panini Select Marc-Andre ter Stegen White Prizm /99 #207 Barcelona Card",
-"34.05",
+"Alisson Becker #11 Base Topps Match Attax 2025/26 Liverpool FC",
+"1.00",
 "EUR"
 ],
 [
-"Marc-Andre ter Stegen 2022-23 Panini Select FIFA Mezzanine Gold Prizm 07/10",
-"45.18",
+"Topps Match Attax Champions League 26/27 Alisson Becker ",
+"1.00",
 "EUR"
 ],
 [
-"Marc-Andre Ter Stegen Select La Liga SSP 3/25 2022 Zebra Prizm PSA 10 Gem #134",
-"112.95",
+"UCC Match Attax Champions League 2026/27 Einzelkarten 1-153 aussuchen choose",
+"1.00",
 "EUR"
 ],
 [
-"Panini Select 2025-26 Road To World Cup Marc-Andre Ter Stegen Tie Dye Auto /25",
-"36.08",
+"MATCH ATTAX CHAMPIONS LEAGUE 2027 ALISSON BECKER Nº82 HYPER RARE PARALLEL",
+"35.00",
 "EUR"
 ],
 [
-"2022-23 Panini Select FIFA Mezzanine Marc-Andre ter Stegen Negro Prizm 1/1 PSA 9",
-"233.37",
+"Carta Topps Match Attax 2025/26 Alisson Becker Liverpool Cromo Ganador del Premio",
+"10.00",
 "EUR"
 ],
 [
-"2023 PANINI SELECT FIFA EQUALIZERS MARC-ANDRE TER STEGEN FC BARCELONA #8",
-"2.20",
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 82 Alisson Becker Liverpool FC",
+"1.00",
 "EUR"
 ],
 [
-"2020 Panini Select UEFA Euro Field Level Marc-Andre ter Stegen Copper /49",
-"7.99",
+"Alisson Becker Fragments FR8 Liverpool Topps Match Attax Madness",
+"1.64",
 "EUR"
 ],
 [
-"2024-25 Panini Select La Liga Marc Andre Ter Stegen Blue Prizm Mezzanine Barca",
-"4.50",
+"Match Attax Champions League 2026/27 UCC 82 - Alisson Becker",
+"1.00",
 "EUR"
 ],
 [
-"2022-23 Panini Select FIFA #141 Marc-Andre Ter Stegen Zebra Prizm/25 Alemania",
-"16.93",
+"-Topps Match Attax 25/26 Champions League - CA17 Alisson Becker Chrome Award ",
+"4.11",
 "EUR"
 ],
 [
-"2023-24 Panini Select La Liga Stars Marc-Andre ter Stegen Pink /25 FC Barcelona",
-"7.99",
+"Topps Match Attax - 24/25 - Alisson Becker - FC Liverpool - Shut Out",
+"1.00",
 "EUR"
 ],
 [
-"2025 Panini Select Camino a la Copa Mundial de la FIFA Marc-Andre ter Stegen Estrellas Firmas",
-"22.55",
+"Topps Match Attax Extra 2024/25 - Alisson Becker - Apagado #181 Liverpool ",
+"3.40",
 "EUR"
 ],
 [
-"Panini Select Field Level Marc-Andre ter Stegen Copper Prizm 2017/49 PSA 10 GEMA",
-"152.49",
+"Topps Match Attax - 22/23 - Alisson Becker - FC Liverpool - Stopper",
+"1.00",
 "EUR"
 ],
 [
-"2025-26 Panini Select FIFA World Cup - Marc-Andre Ter Stegen /99 - Auto #ST-MAS",
-"49.99",
+"Topps 6x Match Attax & Adrenalyn XL EURO 2020 cartas Bale Alaba Becker",
+"8.74",
 "EUR"
 ],
 [
-"Marc-Andre ter Stegen 2017-18 Panini Select Fútbol Rojo Checkerboard Prizm",
-"9.99",
+"Tarjeta Match Attax 2022/23 Champions League #29 Alisson Becker Stopper",
+"1.00",
 "EUR"
 ],
 [
-"2024 Select La Liga Mezzanine Zebra Prizm Marc-Andre ter Stegen Marc-André 13ib",
-"14.40",
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
 "EUR"
 ],
 [
-"Panini Select Marc-Andre Ter Stegen #207 2017 camuflaje Prizm 07/20 PSA 9",
-"90.37",
+"2026-27 Match Attax UCC - Base - Alisson Becker - Liverpool FC #82",
+"1.00",
 "EUR"
 ],
 [
-"2025-26 Select Marc-Andre Ter Stegen Green Prizm Auto /5 Select Stars Germany",
-"168.03",
+"Topps Match Attax Champions League 2025-26 Nr. 11 Alisson Becker Liverpool FC",
+"1.00",
 "EUR"
 ],
 [
-"2017-18 Select Prizms Multi Color Marc-Andre ter Stegen - Deutschland",
+"Topps Match Attax Champions League 25/26 Alisson Becker",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2025/26 CA17 - Alisson Becker - Chrome Award Winner",
+"5.49",
+"EUR"
+],
+[
+"Tarjeta ultra rara Alisson Becker partido paralelo Attax 2026/27 20 aniversario",
+"12.33",
+"EUR"
+],
+[
+"Topps Match Attax Fragments Alisson Becker Liverpool UEFA Champions League #FR8",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 25/26 Chrome Award Winner Alisson Becker CA17",
+"9.00",
+"EUR"
+],
+[
+"Topps Match Attax 2022-23 Champions League Stopper Alisson Becker Liverpool # 29",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League Extra 2024/25 Nr. 181 Alisson Becker Shut Out",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Alphonso Davies",
+"m": "EBAY_ES",
+"n": 200,
+"titles": [
+[
+"Topps Match Attax CL 2025-26 Nr. 329 Alphonso Davies Man of the Match Wildcard",
+"1.00",
+"EUR"
+],
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 154-315 aussuchen choose",
+"1.49",
+"EUR"
+],
+[
+"Topps Match Attax 25/26 Alphonso Davies Bayern Munich HOMBRE DEL PARTIDO #329",
+"1.58",
+"EUR"
+],
+[
+"Match Attax 2022/23 Champions League #482 Alphonso Davies Topps Heritage Karte",
+"2.89",
+"EUR"
+],
+[
+"2026-27 Topps UCC Match Attax FC Bayern München 210 Alphonso Davies",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 101 2020/21 2021 26 Alphonso Davies FC Bayern München",
+"1.59",
+"EUR"
+],
+[
+"Topps Match Attax CL 20 Aniversario 2026-27 Nº 210 Alphonso Davies Bayern ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax UEFA Champions League 2021/2022 #160 Alphonso Davies FC Bayern",
+"1.00",
+"EUR"
+],
+[
+"Topps Alphonso Davies Match Attax 2022 2023 Edición Limitada Festiva Bayern Munich",
+"3.90",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Alphonso Davies ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2025/26 - Man of the Match - Alphonso Davies",
+"2.62",
+"EUR"
+],
+[
+"Match Attax 2019 2020 19 20 272 - Alphonso Davies",
+"2.19",
+"EUR"
+],
+[
+"Match Attax EXTRA Bundesliga 22/23 Nr. LE32 - Alphonso Davies - Limited Edition",
+"1.00",
+"EUR"
+],
+[
+"Match Attax EXTRA 2020 2021 20 21 - 740 Alphonso Davies International Stars",
+"4.19",
+"EUR"
+],
+[
+"Alphonso Davies Match Attax 2025/26 #393 Edición Limitada Bayern Munich",
+"3.99",
+"EUR"
+],
+[
+"Match Attax Extra 20/21 - 672 Alphonso Davies Allrounder",
+"1.50",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax - 22/23 - Alphonso Davies - Bayern München - Out Of This World",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax UCL Man of the Match Wildcard Alphonso Davies #329",
 "3.00",
 "EUR"
 ],
 [
-"2024-25 Panini Select La Liga Mezzanine Marc-Andre Ter Stegen #159 Green 5/5",
-"84.72",
+"Topps Match Attax Champions League 2024/25 Nr 214 Alphonso Davies Bayern München",
+"1.00",
 "EUR"
 ],
 [
-"2023 PANINI SELECT FIFA EQUALIZERS BLUE PULSAR MARC-ANDRE TER STEGEN FC",
-"2.20",
+"Alphonso Davies Edición Limitada LE16 Topps Match Attax Bundesliga 2023-24",
+"2.00",
 "EUR"
 ],
 [
-"2022-23 Panini Select FIFA - Mezzanine Marc-Andre ter Stegen #141 Green Prizm/5",
-"22.58",
-"EUR"
-],
-[
-"MARC-ANDRE TER STEGEN Blue Pulsar Autograph 2026 PANINI SELECT Fifa World Cup",
-"22.59",
-"EUR"
-],
-[
-"Marc-Andre Ter Stegen Alemania 2017/18 Panini Select Soccer. Prizm #65",
+"Autógrafo Alphonso Davies Topps Match Attax Bundesliga firmado FC Bayern",
 "4.99",
 "EUR"
 ],
 [
-"2022-23 Panini Select FIFA MARC-ANDRE TER STEGEN #141 Gold Prizm Mezzanine /10",
-"16.93",
+"Topps Match Attax Champions League Extra 23/24 Global Gamer 207 Alphonso Davies",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions-League 19/20 ON DEMAND Alphonso Davies B.München",
+"9.49",
+"EUR"
+],
+[
+"Topps Match Attax Chrome Bundesliga 21/22 FC Bayern Alphonso Davies",
+"1.00",
 "EUR"
 ]
 ]
 },
 {
-"q": "select Marco Materazzi",
+"q": "match attax Alysson",
 "m": "EBAY_ES",
-"n": 32,
+"n": 53,
 "titles": [
 [
-"Marco Materazzi Panini Select Autograph 2024/25",
-"22.00",
+"UCC Match Attax Champions League 2026/27 Einzelkarten 1-153 aussuchen choose",
+"1.00",
 "EUR"
 ],
 [
-"Tarjeta Panini Select FIFA Marco Materazzi Italia Pulsar Azul Prizm 2024-25 AUTO",
-"54.21",
+"TOPPS Match Attax Champions League 26/27 75  Debutant Alysson",
+"2.00",
 "EUR"
 ],
 [
-"Tarjeta coleccionable Marco Materazzi 2024-25 Panini Select FIFA Prizm Auto Inter 13+",
-"142.95",
+"Topps Match Attax 26/27 - Turquesa/Verde Seleccionar Paralelo - UEFA Champions League",
+"2.90",
 "EUR"
 ],
 [
-"Panini Select 2024-25 Serie A Marco Materazzi Prizm Auto #SS-MM",
-"25.98",
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
 "EUR"
 ],
 [
-"2024-25 Marco Materazzi  Panini Select Red Auto  Autograph firma perfetta Inter",
-"50.00",
+"Topps Match Attax Debutant Alysson Aston Villa #75 Super-Rare",
+"7.99",
 "EUR"
 ],
 [
-"2025-26 Panini Select Serie A Prizm Autograph Marco Materazzi Inter 4/4",
-"169.44",
+"Match Attax Champions League 2026/2027 Limited/Infinity/Club 100/Black Nitro etc",
+"1.00",
 "EUR"
 ],
 [
-"2024-25 Panini Select Serie A Marco Materazzi Auto Inter Peacock Ssp Signature",
-"75.00",
+"2026-27 Topps UCC Match Attax Aston Villa 75 Debutant Alysson",
+"1.00",
 "EUR"
 ],
 [
-"2024-25 Panini Select Serie A Signatures Marco Materazzi #SS-MM Automático",
-"55.00",
+"Topps Match Attax 2026 2027 Champions League  Infinity Club 100 limited Edition",
+"1.00",
 "EUR"
 ],
 [
-"Tarjeta autógrafa de fútbol americano plateada Marco Materazzi 2024-25 Panini Select FIFA",
-"36.08",
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - SONDERKARTEN AUSSUCHEN",
+"2.49",
 "EUR"
 ],
 [
-"MARCO MATERAZZI 2024/25 PANINI SELECT SERIE A PRIZM AUTO AUTO /25",
-"89.00",
+"MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 RARE BLUE PARALLEL PART 1",
+"2.30",
 "EUR"
 ],
 [
-"Marco Materazzi Auto 2024-25 Panini Select Serie A FC Internazionale Milano",
-"99.90",
+"Topps Match Attax Champions League 26/27 Alysson ",
+"1.00",
 "EUR"
 ],
 [
-"Marco Materazzi FIFA Signatures Auto Panini Select FIFA 2024 25 Italia Autógrafo",
-"28.86",
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #10 - #260",
+"1.19",
 "EUR"
 ],
 [
-"2024-25 Panini Select Fifa - Marco Materazzi Blue Pulsar Prizm AUTO PSA10 POP1",
-"141.20",
+"TOPPS Match Attax 2026/27 - Blue Parallel - 75 Alysson",
+"2.00",
 "EUR"
 ],
 [
-"2024-25 Panini Select Serie A Firmas Marco Materazzi Italia Rojo Prizm AUTO",
-"54.21",
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #010 - #243",
+"1.81",
 "EUR"
 ],
 [
-"2024-25 Panini Select FIFA Italia Auto Marco Materazzi #SS-MM Gold Prizm/10",
-"158.13",
+"Topps UEFA Champions League Match Attax Debutant Alysson Aston Villa #75",
+"1.10",
 "EUR"
 ],
 [
-"2024-25 Panini Select FIFA Marco Materazzi Autographed Italy Red Prizm card AUTO",
-"54.21",
+"Alysson Debutant Aqua Rare Parallel Topps Match Attax 2026/27 Aston Villa #75",
+"6.68",
 "EUR"
 ],
 [
-"Marco Materazzi, Red Auto Prizm, MGC 9, Inter Milan, 2024-25 Panini Select",
-"69.27",
+"Match Attax Champions League 26/27 alle 1-491/Club 100/Black Nitro/Infinity",
+"1.00",
 "EUR"
 ],
 [
-"2024-25 MARCO MATERAZZI 13/25 AUTO PANINI SELECT FIFA TIE-DYE AUTÓGRAFOS",
-"90.36",
+"Topps Match Attax CL 20th Anniversary 2026 No. 75 Alysson Debutant Aston Villa",
+"1.00",
 "EUR"
 ],
 [
-"24/25 Panini Serie A Select Gold Autograph Inter Milan Marco Materazzi 8/10",
-"179.36",
+"TOPPS MATCH ATTAX 2026/27 - 20 Aniversario Conjunto Base #010 - #243",
+"2.10",
 "EUR"
 ],
 [
-"Marco Materazzi Tie-dye 25/25 Serie A Firmas",
-"73.42",
+"Topps Match Attax 2026/27 20th Anniversary - Super Rare and Parallels",
+"4.34",
 "EUR"
 ],
 [
-"2024/25 Panini Select FIFA Fútbol Marco Materazzi Pulsar Azul Automático #S-MM Italia ",
-"39.53",
+"Match Attax Champions League 2026/27 UCC 75 - Alysson - Attax Debutant",
+"1.00",
 "EUR"
 ],
 [
-"Autógrafo Panini Select Serie A 2024-25 MARCO MATERAZZI Rojo Prizm SP",
-"96.00",
+"Topps Match Attax 2026/27 10-243 Base Inserts Yamal Haaland cartas selección",
+"1.90",
 "EUR"
 ],
 [
-"marco materazzi fifa signatures auto panini select fifa 2024 25 italy autograph",
-"25.98",
+"Topps Match Attax 20th Anniversary 2026/27 Limited Edition Cards",
+"4.34",
 "EUR"
 ],
 [
-"MARCO MATERAZZI 2024-25 Panini Select FIFA Silver Prizm autógrafo automático Sp SSP",
-"112.95",
+"Topps Match Attax Champions League 26/27 Alysson #75 Aston VIlla",
+"1.39",
 "EUR"
 ],
 [
-"2024-25 Panini Select FIFA Signatures Marco Materazzi #S-MM Auto 7y2",
-"65.55",
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #010 - #243",
+"2.83",
 "EUR"
 ]
 ]
 },
 {
-"q": "select Marco Van Basten",
+"q": "match attax Amad Diallo",
 "m": "EBAY_ES",
-"n": 40,
+"n": 158,
 "titles": [
 [
-"Panini Select MARCO VAN BASTEN",
-"333.92",
+"UCC Match Attax Champions League 2026/27 Einzelkarten 1-153 aussuchen choose",
+"1.00",
 "EUR"
 ],
 [
-"Marco Van Basten Auto 2020 Select UEFA Euro Copper Prizm/49 Países Bajos PSA 9",
-"146.84",
+"UCC Match Attax Champions League 2026/27 Einzelkarten 316-491 aussuchen choose",
+"1.49",
 "EUR"
 ],
 [
-"2023-24 Panini Select Gold Prizm Serie A AC MILAN Marco Van Basten Auto /10",
-"172.93",
+"Match Attax 2021/22 Champions League #45 Amad Diallo Next Gen Manchester United",
+"1.45",
 "EUR"
 ],
 [
-"2025-26 Panini Select Serie A Pairings Signatures Van Basten / Weah PSA 9",
-"186.70",
+"Match Attax Champions League 2026/27 UCC 471 - Amad Diallo - Genuine Genius",
+"1.39",
 "EUR"
 ],
 [
-"2025-26 Select Serie A Marco Van Basten/George Weah Select Pairings Tie-Dye #/10",
-"357.08",
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
 "EUR"
 ],
 [
-"Marco Van Basten 2024-25 Select FIFA #PS-MVB Pitchside Signatures Purple /49",
-"129.89",
+"TOPPS Match Attax Champions League 26/27 471  Genuine Genius Amad Diallo",
+"2.00",
 "EUR"
 ],
 [
-"Panini Select 2020 UEFA Euro - Hist - Sig PSA/Auto 10 - Marco Van Basten",
-"233.38",
+"Match attax 2026/27 Topps - Scegli Card da 251 a 491",
+"2.00",
 "EUR"
 ],
 [
-"2025-26 Panini Select Serie A #S-MVB Marco Van Basten Signatures",
-"67.77",
+"AMAD DIALLO 2026-27 Match Attax UEFA Club Aqua Rare #471 Soccer  ID:185740",
+"2.27",
 "EUR"
 ],
 [
-"Panini Select 2025-26 Serie A Signatures Prizm Marco van Basten Auto/49 S-MVB",
-"186.71",
+"Topps Match Attax Champions League 26/27  Parallel Super Mega Ultra Rare",
+"2.99",
 "EUR"
 ],
 [
-"2025-26 Panini Select Serie A Marco Van Basten Auto AC Milan Legend Signatures",
-"73.48",
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 471 Amad Diallo Genuine Genius",
+"1.49",
 "EUR"
 ],
 [
-"Marco Van Basten George Weah Pairings Dual Auto 2025-26 Select Serie A PSA 10",
-"466.77",
+"Topps Match Attax Champions League Extra 2024/25 Nr. 10 Amad Diallo Squad Update",
+"1.00",
 "EUR"
 ],
 [
-"Autógrafo Panini Prizm FIFA Select Marco Van Basten 2025/26/25",
-"165.54",
-"EUR"
-],
-[
-"MARCO VAN BASTEN /49 AUTO - 2020 UEFA EURO SELECT HISTORICAL SIGNIFICANCE - MINT",
-"238.52",
-"EUR"
-],
-[
-"2023-24 Topps Inception UCC Star Quality Auto Blie Marco Van Basten 07/49",
-"220.65",
-"EUR"
-],
-[
-"Panini Select Marco Van Basten Soccer Card 825281",
-"271.87",
-"EUR"
-],
-[
-"2025-26 Panini Prizm FIFA Marco Van Basten Signatures Choice Prizm Auto #S-MV",
-"79.07",
-"EUR"
-],
-[
-"Panini Select Serie A Marco Van Basten and George Weah 1/1 autograph",
-"1450.00",
-"EUR"
-],
-[
-"Panini 2015 Select Historic Signatures Marco van Basten automático BGS 9 HS-MVB/125",
-"296.98",
-"EUR"
-],
-[
-"Panini Select Serie A 2025-26 Marco van Basten AC Milan Artistic Impr Prizm #13",
-"57.61",
-"EUR"
-],
-[
-"Panini Select Serie A 2025-26 Artistic Impressions Marco van Basten Case Hit",
-"73.42",
-"EUR"
-],
-[
-"2024-25 PANINI SELECT FIFA PITCHSIDE MARCO VAN BASTEN AUTO TIE-DYE 21/25",
-"230.00",
-"EUR"
-],
-[
-"2024-25 PANINI SELECT FIFA PITCHSIDE MARCO VAN BASTEN AUTO PÚRPURA 43/49",
-"180.00",
-"EUR"
-],
-[
-"2024-25 Select FIFA Marco Van Basten Pitchside Signatures Purple 20/49 #PS-MVB",
-"151.97",
-"EUR"
-],
-[
-"MARCO VAN BASTEN 2020 UEFA EURO SELECT SIGNIFICADO HISTÓRICO AUTO PLATA PRIZM",
-"169.43",
-"EUR"
-],
-[
-"RARO MARCO VAN BASTEN IMPRESIONES ARTÍSTICAS SSP 2025-26 PANINI SERIE A AC MILAN",
-"40.66",
-"EUR"
-]
-]
-},
-{
-"q": "select Marcos Acuna",
-"m": "EBAY_ES",
-"n": 70,
-"titles": [
-[
-"2024-25 Panini Select la liga Marcos Acuna Auto Red Sevilla / argentina",
-"22.59",
-"EUR"
-],
-[
-"2024-25 Fifa Panini Select Marcos Acuna Signatures Blue Auto Card SSP - Soccer",
-"23.38",
-"EUR"
-],
-[
-"2022-23 Panini Select Marcos Acuna purple Mezzanine /75 Argentina",
-"7.22",
-"EUR"
-],
-[
-"2024-25 Panini Select La Liga Select Signatures Marcos Acuna #SE-MA Gold /10 SSP",
-"33.88",
-"EUR"
-],
-[
-"2024-25 MARCOS ACUNA 03/25 AUTO PANINI SELECT LA LIGA TIE-DYE AUTÓGRAFOS",
-"31.62",
-"EUR"
-],
-[
-"2022/2023 Panini Select La Liga Mezzanine Pick Your Card #101 - #200",
+"Amad Diallo Topps Match Attax Next Gen #45 Manchester United",
 "1.29",
 "EUR"
 ],
 [
-"2023-24 Select La Liga Autographed Memorabilia - Marcos Acuna #AM-MA",
-"22.59",
+"AMAD DIALLO 2026-27 Match Attax UEFA Club Competitions #56 Soccer  ID:185765",
+"1.26",
 "EUR"
 ],
 [
-"2024-25 Panini Select FIFA Select Signatures Marcos Acuna #SS-MA PSA 8 Auto 8d2",
-"41.85",
+"Amad Diallo Yellow Refractor 31/75 2021-22 Topps Match Attax Chrome UCL #167",
+"100.00",
 "EUR"
 ],
 [
-"MARCOS ACUNA 2022-23 PANINI SELECT MEZZANINE ZEBRA PRIZM #D 16/25 PSA 10 POP 5",
-"158.13",
+"Amad Diallo - 2021-22 Topps Match Attax - Numbered /299",
+"2.99",
 "EUR"
 ],
 [
-"2024-25 MARCOS ACUNA 04/49 AUTO PANINI SELECT LA LIGA PURPLE AUTOGRAPHS",
-"25.97",
+"X64 Rookie Stickers Card Amad Diallo Atalanta Manchester United",
+"113.23",
 "EUR"
 ],
 [
-"2024-25 MARCOS ACUNA 04/25 AUTO PANINI SELECT LA LIGA TIE-DYE AUTÓGRAFOS",
-"31.62",
+"Match Attax Champions League 2026/27 UCC 56 - Amad Diallo",
+"1.00",
 "EUR"
 ],
 [
-"2024-25 Panini Select Fifa Soccer Marcos Acuna Peacock SSP CASE  HIT Autograph ",
-"44.13",
+"Topps Match Attax CL 20th Anniversary 2026-27 # 56 Amad Diallo Manchester United",
+"1.00",
 "EUR"
 ],
 [
-"2024-25 Panini Select La Liga - Select Signatures Marcos Acuna Purple Prizm /49 ",
-"13.55",
+"TOPPS MATCH ATTAX CL 2021/22 - Amad Diallo próxima generación Manchester United #45",
+"3.60",
 "EUR"
 ],
 [
-"SGC 10 GEMA COMO NUEVA 10 - Marcos Acuña 2022 Panini Select FIFA Gold Wave Prizm/10",
-"96.00",
+"2021-22 Topps Match Attax Amad diallo Manchester United próxima generación #45",
+"1.99",
 "EUR"
 ],
 [
-"MARCOS ACUÑA 2022-23 PANINI SELECT LA LIGA MEZZANINE MORADO PRIZM/75 #184",
-"10.16",
+"Topps CHROME Match Attax  Card / CL / 2021 - 22 : AMAD DIALLO / PINK  158/199",
+"9.22",
 "EUR"
 ],
 [
-"Panini 2024-25 Select FIFA Marcos Acuña Autograph Purple Prizm /49 Argentina",
-"24.85",
+"Match Attax Champions League 26/27 alle 1-491/Club 100/Black Nitro/Infinity",
+"2.00",
 "EUR"
 ],
 [
-"Panini 2024-25 Select La Liga Marcos Acuna Sevilla FC Auto SE-MA green 2/5",
-"107.31",
+"2021/22 Topps Match Attax Amad Diallo Squad Update #10 Manchester United",
+"1.29",
 "EUR"
 ],
 [
-"2024-25 Select La Liga Marcos Acuña Select Signatures Pulsar Azul",
+"Match Attax Champions League 2026/2027 Limited/Infinity/Club 100/Black Nitro etc",
+"2.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #10 - #260",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Amadou Onana",
+"m": "EBAY_ES",
+"n": 194,
+"titles": [
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 1-153 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026-27 Amadou Onana Aston Villa #70 Yellow 20th Super-Rare",
+"4.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Extra 24/25 - Amadou Onana #309 - Purple Foil",
+"1.49",
+"EUR"
+],
+[
+"Match Attax Extra 20/21 - 552 Amadou Onana 2. Bundesliga",
+"4.19",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 70 - Amadou Onana",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Amadou Onana ",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Amadou Onana Platinium Pull",
+"10.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 70 Amadou Onana Aston Villa ",
+"1.00",
+"EUR"
+],
+[
+"Tarjeta base Topps Euro 2024 Match Attax 24 Bélgica BEL 8 Amadou Onana Bélgica",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Euro 2024 Amadou Onana",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax UEFA EURO 2024 Alemania Cristal, Esmeralda, Zafiro ALB-ENG",
+"1.49",
+"EUR"
+],
+[
+"Partido Attax Champions League NS 2 - Amadou Onana - NUEVO Firma - 2024/2025",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2024/25 EXTRA Alle 9 Patinum Pull Limited Edition",
+"14.59",
+"EUR"
+],
+[
+"Topps Match Attax TCG Squad Update Amadou Onana Aston Villa #19",
+"2.00",
+"EUR"
+],
+[
+"Amadou Onana - Topps Match Attax Champions League - Platinum Pull Card - PL 1",
+"7.50",
+"EUR"
+],
+[
+"MATCH ATTAX 2027 AMADOU ONANA ASTON VILLA SIGNED.",
+"4.34",
+"EUR"
+],
+[
+"Match Attax EXTRA Champions League 19 - Amadou Onana - Squad Update 2025/26",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL Extra 24/25 Nr 309 Amadou Onana Midfield Shield Aston Villa",
+"1.00",
+"EUR"
+],
+[
+"Match Attax UCC 24/25 2024/2025 Extra Amadou Onana Midfield Shield Purple 309",
+"1.00",
+"EUR"
+],
+[
+"CARD TOPPS MATCH ATTAX  EURO 2024 BLUE PARALLEL AMADOU ONANA BELGIUM # BEL 8",
+"2.99",
+"EUR"
+],
+[
+"Amadou Onana,Topps Match Attax,⚽UEFA EURO2024, Belgien,#BEL 8👍⚽",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League EXTRA 24/25 Amadou Onana # MIDFIELD SHIELD",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 20th Anniversary Amadou Onana Gold Parallel #70 Aston Villa",
+"7.25",
+"EUR"
+],
+[
+"MATCH ATTAX 2027 AMADOU ONANA ASTON VILLA FIRMADA,.",
+"4.34",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Amar Dedić",
+"m": "EBAY_ES",
+"n": 24,
+"titles": [
+[
+"Topps Match Attax Champions League 26/27 Amar Dedić ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #261 - #491",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026-27 20th Anniversary Rare Blue Amar Dedić #316 Benfica",
+"2.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2023/2024 Selección Special-Cards choice",
+"2.49",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27  Parallel Super Mega Ultra Rare",
+"2.99",
+"EUR"
+],
+[
+"Topps Match Attax Power Play Insert Amar Dedić FC Red Bull Salzburg #366",
+"3.90",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Gold Parallel aussuchen",
+"9.99",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Champions League Diomande Doue Yildiz 244-459 selección",
+"1.00",
+"EUR"
+],
+[
+"Amar Dedić - Topps Match Attax - FC Salzburg - Topps Heritage - #474",
+"1.59",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Seleccionar #244 - #459",
+"1.00",
+"EUR"
+],
+[
+"2026-27 Topps Match Attax UEFA Club Competitions - PYC -Pick your Card -Base",
+"1.00",
+"EUR"
+],
+[
+"⚽ Amar Dedić Heritage #474 – Topps Match Attax Champions League 23/24",
+"1.49",
+"EUR"
+],
+[
+"Cards # 244 - 459 Match Attax 2026/2027 Topps 26/27 Champions League",
+"1.44",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 20º ANIVERSARIO 26/27 - Tarjetas 226 a 458 - 60% de descuento",
+"1.44",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20 Aniversario Conjunto Base #244- #491",
+"1.81",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 20th Anniversary Base Cards #244-491 Pick Your Card",
+"2.10",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Nr. 260-459 aussuchen",
+"1.00",
+"EUR"
+],
+[
+"Topps MATCH ATTAX Champions League 2026/27 - Base Karten aussuchen - #250 - #459",
+"1.00",
+"EUR"
+],
+[
+"Topps Champions League Match Attax 2026/27  aussuchen #244 - #491 /Einzelkarten",
+"1.00",
+"EUR"
+],
+[
+"2026-27 Topps Match Attax Football Cards #244-454 BUY 2 GET 8 FREE",
+"1.44",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 20º ANIVERSARIO 2026/27 - Tarjetas 262 - 491 COMPRA 3, OBTÉN 10 GRATIS",
+"1.74",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #244- #491",
+"2.10",
+"EUR"
+],
+[
+"Topps Match Attax 20th Anniversary 2026/27 Green Rare Parallel Cards - Select",
+"2.54",
+"EUR"
+],
+[
+"Match Attax 2025-26 UEFA Club Competitions Cards - Choose Your Card - Extra LE",
+"1.44",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Amine Adli",
+"m": "EBAY_ES",
+"n": 200,
+"titles": [
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2027 AMINE ADLI Nº109 ULTRA RARE PARALLEL",
+"15.00",
+"EUR"
+],
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 1-153 aussuchen choose",
+"1.49",
+"EUR"
+],
+[
+"Match Attax 2022/23 Champions League #399 Amine Adli Next Gen Karte",
+"1.39",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 Amine Adli No. 109 Bournemouth ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Amine Adli ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax - 22/23 - Amine Adli - Bayer Leverkusen - Next Gen",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2022/23 #399 Amine Adli Next Gen",
+"1.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
+"EUR"
+],
+[
+"TOPPS Match Attax 2026/27 - Blue Parallel - 109 Amine Adli",
+"2.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 109 - Amine Adli",
+"1.39",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27  Parallel Super Mega Ultra Rare",
+"2.99",
+"EUR"
+],
+[
+"Match Attax Bundesliga 2022/2023 Karte 227 - Amine Adli",
+"1.00",
+"EUR"
+],
+[
+"Amine Adli Next Gen Topps Match Attax Champions League 2022/23 Leverkusen #399",
+"1.40",
+"EUR"
+],
+[
+"Topps Match Attax Bundesliga 22/23 2022/2023 Amine Adli Limited Edition LE12",
+"3.99",
+"EUR"
+],
+[
+"Topps Match Attax Bundesliga 2025/26  Icons Gold Amine Adli #450 Bayer 04",
+"9.99",
+"EUR"
+],
+[
+"Topps Match Attax Bundesliga 2023 2024 325-455 Clubkarte Rohdiamant Matchwinner",
+"25.99",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - Rare - Grün - Aussuchen",
+"2.99",
+"EUR"
+],
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 RARE BLUE PARALLEL PART 1",
+"2.30",
+"EUR"
+],
+[
+"Topps Match Attax 20 anniversaire  \"Amine Adli \"",
+"1.50",
+"EUR"
+],
+[
+"Topps Match Attax Bundesliga 25/26 Amine Adli",
+"1.00",
+"EUR"
+],
+[
+"AMINE ADLI LE 12- BAYER 04 LEVERKUSEN-TOPPS MATCH ATTAX BUNDESLIGA 2022 23 CARD",
+"2.50",
+"EUR"
+],
+[
+"Topps Match Attax Bundesliga 24/25 Amine Adli",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Bundesliga 2022/2023 (22/23) LE12 AMINE ADLI (Limited Edition)",
+"8.99",
+"EUR"
+],
+[
+"Match Attax 2021 2022 460 - Amine Adli - Nueva transferencia",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Bundesliga 2023 2024 23/24 - 246 - Amine Adli",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Andrea Cambiaso",
+"m": "EBAY_ES",
+"n": 199,
+"titles": [
+[
+"Andrea Cambiaso - Juventus - 2025/26 Match Attax Heritage #387",
+"1.15",
+"EUR"
+],
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 316-491 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 RARE BLUE PARALLEL PART 2",
+"2.30",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 251 a 491",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 25/26 Andrea Cambiaso # HERITAGE",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Andrea Cambiaso ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2025/26 - Heritage - Andrea Cambiaso",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 444 Andrea Cambiaso Juventus ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 25/26 Andrea Cambiaso ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2025-26 Nr. 387 Andrea Cambiaso Heritage Juve",
+"1.00",
+"EUR"
+],
+[
+"Match attax 24/25 Andrea Cambiaso",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #261 - #491",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 444 - Andrea Cambiaso",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 26/27 Green Parallel Andrea Cambiaso 444",
+"1.81",
+"EUR"
+],
+[
+"Partido Attax Champions League 25/26 EXTRA 196 Wingman Andrea Cambiaso",
+"2.44",
+"EUR"
+],
+[
+"2025/26 Topps Match Attax Champions League Andrea Cambiaso Heritage #387 ",
+"4.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - Rare - Grün - Aussuchen",
+"2.99",
+"EUR"
+],
+[
+"Match Attax Champions League 2025/26 Karte 387 - Andrea Cambiaso - Heritage",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2025/26 - Defender - Andrea Cambiaso",
+"2.62",
+"EUR"
+],
+[
+"Topps Match Attax CL Extra 2024/25 Nr 97 Andrea Cambiaso Defensive Rock Juventus",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 24/25 Andrea Cambiaso",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2025/26 Karte 265 - Andrea Cambiaso",
+"1.00",
+"EUR"
+],
+[
+"2025-26 - Match Attax UCC - Base - Andrea Cambiaso - Juventus #265",
+"1.00",
+"EUR"
+],
+[
+"Match Attax EXTRA Champions League 196 - Andrea Cambiaso - Wingman 2025/26",
+"1.00",
+"EUR"
+],
+[
+"topps, UCL UEL UECL 2024/25 Match Attax: card 322 Andrea Cambiaso (Juventus)",
+"2.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Andrés Iniesta",
+"m": "EBAY_ES",
+"n": 200,
+"titles": [
+[
+"Andrés Iniesta 100 Club – Match Attax 2026/27 20th Anniversary – FC Barcelona",
+"4.95",
+"EUR"
+],
+[
+"Topps Match Attax 20th Anniversary UCL 100 Club Andrés Iniesta #487 Holo",
+"10.00",
+"EUR"
+],
+[
+"Topps Match Attax 2025/26 - Cup Champion - Andrés Iniesta",
+"2.62",
+"EUR"
+],
+[
+"Lámina Topps Match Attax 20 Aniversario Andrés Iniesta 100 Club 481 Súper Rara",
+"173.79",
+"EUR"
+],
+[
+"TOPPS Match Attax UEFA EURO 2024 Legend Signature Style aus ALLEN aussuchen LSS",
+"4.99",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - All-Time 100 Club - Seleccionar",
+"5.99",
+"EUR"
+],
+[
+"Topps Match Attax UCL All-Time 100 Club Andrés Iniesta FC Barcelona #481",
+"9.00",
+"EUR"
+],
+[
+"Match Attax CL 2017/2018 - FC Barcelona - Entradas a elegir",
+"1.50",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Andrés Iniesta Club100 #481 FCBarcelona",
+"12.99",
+"EUR"
+],
+[
+"Match Attax Champions League 2017-2018 Nordic Club 100 limited Edition pro 11",
+"1.00",
+"EUR"
+],
+[
+"Andrés Iniesta - Topps Match Attax UEFA Champions League 2015/16 - FC Barcelona",
+"1.29",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2023/2024 Selección Special-Cards choice",
+"14.99",
+"EUR"
+],
+[
+"Topps Match Attax 20th Anniversary Andrés Iniesta FC Barcelona 100 Club #481",
+"3.00",
+"EUR"
+],
+[
+"Panini FIFA 365 & Topps Match Attax  Merlin Holo Cards Lot Limited Ed 100 Club",
+"75.71",
+"EUR"
+],
+[
+"Andrés Iniesta - Topps Match Attax Euro 2024 - Spanien - Legend Signature Style",
+"2.79",
+"EUR"
+],
+[
+"Topps Match Attax CL 20 Aniversario 2026 481 Andrés Iniesta All-Time 100 Club",
+"14.99",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX EURO 2024 ENERGY BLACK EDGE LEGENDS ULTIMATE CENTURION LIMITED",
+"2.00",
+"EUR"
+],
+[
+"Topps Match Attax FC Barcelona Andrés Iniesta Legend Foil 100+ APPS CA-AI",
+"29.00",
+"EUR"
+],
+[
+"Topps MATCH ATTAX Champions League 2026/2027 26/27 - Sonderkarten zum Aussuchen",
+"11.99",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Edición Limitada Infinity 100 Club Cartas Selección",
+"6.90",
+"EUR"
+],
+[
+"Match Attax EURO 2024 LSS 17 Legend Signature Style Andrés Iniesta",
+"3.75",
+"EUR"
+],
+[
+"Topps Match Attax Euro EM 2024: ULTIMATE XI Lámina Holográfica/Zafiro Púrpura...",
+"1.99",
+"EUR"
+],
+[
+"Topps Match Attax EXTRA 25/26 -SONDERKARTEN aussuchen Champions League 2025/2026",
+"29.99",
+"EUR"
+],
+[
+"Topps MATCH ATTAX Champions League 26/27 2026/2027 - 481 Andrés Iniesta 100 Club",
+"11.49",
+"EUR"
+],
+[
+"Match Attax CL 2016/2017 - FC Barcelona - Karten zum Aussuchen",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Andy Diouf",
+"m": "EBAY_ES",
+"n": 52,
+"titles": [
+[
+"Topps Match Attax Champions League 26/27 Andy Diouf # POWER PLAY ",
+"1.00",
+"EUR"
+],
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 316-491 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"2026-27 Topps UCC Match Attax FC Internazionale 402 Signature Style Andy Diouf",
+"1.49",
+"EUR"
+],
+[
+"Topps Match Attax Andy Diouf – Power Play – Inter de Milán – Nº 402 – Rare",
+"5.99",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 - Andy Diouf Power Play Estilo Firma Raro Inter ",
+"3.80",
+"EUR"
+],
+[
+"Topps Andy Diouf Inter Match Attax 20th Anniversary Power Play #402",
+"1.00",
+"EUR"
+],
+[
+"TOPPS Match Attax Champions League 26/27 402  Power Play Andy Diouf",
+"2.00",
+"EUR"
+],
+[
+"Andy Diouf - Rare - Power Play - 402 - Topps Match Attax UCC 26/27",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 402 Andy Diouf Power Play",
+"1.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 251 a 491",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 402 - Andy Diouf - Signature Style",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #261 - #491",
+"1.19",
+"EUR"
+],
+[
+"Match Attax Champions League 26/27 alle 1-491/Club 100/Black Nitro/Infinity",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Seleccionar #244 - #459",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Power Play aussuchen",
+"1.00",
+"EUR"
+],
+[
+"Cards # 244 - 459 Match Attax 2026/2027 Topps 26/27 Champions League",
+"1.44",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/2027 Limited/Infinity/Club 100/Black Nitro etc",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026-27 26/27 - Base Karten 244-459 aussuchen",
+"1.49",
+"EUR"
+],
+[
+"Topps CL Champions League Match Attax 2026/27 cartes Rare d'INSERTS - Au choix",
+"1.50",
+"EUR"
+],
+[
+"Topps UEFA Match Attax Andy Diouf POWER PLAY Signature Style 402 Inter Milan",
+"1.01",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Andy Diouf #402 Inter Mailand",
+"1.99",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Champions League Diomande Doue Yildiz 244-459 selección",
+"1.19",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - 251-491 - Freie Auswahl",
+"1.19",
+"EUR"
+],
+[
+"ANDY DIOUF 2026-27 Match Attax UEFA Club Aqua Rare #402 Soccer  ID:185701",
+"2.27",
+"EUR"
+],
+[
+"Topps MATCH ATTAX Champions League 2026/27 - Base Karten aussuchen - #244 - 491",
+"1.49",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Ange-Yoan Bonny",
+"m": "EBAY_ES",
+"n": 55,
+"titles": [
+[
+"Ange Yoan Bonny Inter Milan 2025_26 Topps Match Attax Extra UCC Squad Update #56",
+"1.36",
+"EUR"
+],
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 316-491 aussuchen choose",
+"1.49",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 398 - Ange-Yoan Bonny",
+"1.39",
+"EUR"
+],
+[
+"ANGE-YOAN BONNY 2026-27 Match Attax UEFA Club Aqua Rare #398 Soccer  ID:185639",
+"2.27",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Ange-Yoan Bonny ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Ange-Yoan Bonny #398 Inter Mailand",
+"1.29",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 398 Ange-Yoan Bonny Inter ",
+"1.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 251 a 491",
+"1.00",
+"EUR"
+],
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 RARE BLUE PARALLEL PART 2",
+"2.30",
+"EUR"
+],
+[
+"Topps Match Attax Champions League Extra 25/26 Ange-Yoan Bonny ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Ange-Yoan Bonny FC Internazionale Milano #56 Attax Debut",
+"2.80",
+"EUR"
+],
+[
+"2026-27 Topps UCC Match Attax FC Internazionale 398 Ange-Yoan Bonny",
+"1.00",
+"EUR"
+],
+[
+"Match Attax EXTRA Champions League 56 - Ange-Yoan Bonny - Squad Update 2025/26",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 26/27 Green Parallel Ange-Yoan Bonny 398",
+"1.81",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Seleccionar #244 - #459",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #244- #477",
+"1.81",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27  Parallel Super Mega Ultra Rare",
+"2.99",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #261 - #491",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - Rare - Grün - Aussuchen",
+"2.99",
+"EUR"
+],
+[
+"Topps Match Attax Extra Base Karten Champions Europa Conference",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Champions League Diomande Doue Yildiz 244-459 selección",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20 Aniversario Conjunto Base #244- #491",
+"1.81",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Rare-Hyper Rare Parallels (PICK YOUR OWN)",
+"1.44",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026-27 26/27 - Base Karten 244-459 aussuchen",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Nr. 260-459 aussuchen",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Angelo Stiller",
+"m": "EBAY_ES",
+"n": 200,
+"titles": [
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 154-315 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Angelo Stiller ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 20th Anniversary Angelo Stiller VfB Stuttgart #268 Rare",
+"2.50",
+"EUR"
+],
+[
+"Angelo Stiller #276 Power Play Signature Style Match Attax 2026-27 VfB Stuttgart",
+"1.49",
+"EUR"
+],
+[
+"Angelo Stiller - TOPPS Match Attax Champions League 2026/27 No. 276 Power Play ",
+"1.40",
+"EUR"
+],
+[
+"Match Attax Champions League 2025/26 Karte 151 - Angelo Stiller",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Angelo Stiller Pitch Perfection Foil #211 DEF 84/65 EN",
+"3.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 276 - Angelo Stiller - Signature Style",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Angelo Stiller # POWER PLAY ",
+"1.00",
+"EUR"
+],
+[
+"TOPPS Match Attax Champions League 26/27 276  Power Play Angelo Stiller",
+"2.00",
+"EUR"
+],
+[
+"Angelo Stiller VfB Stuttgart Topps Match Attax Pitch Perfection 211",
+"1.00",
+"EUR"
+],
+[
+"Match Attax EXTRA Champions League 211 - Angelo Stiller - Pitch 2025/26",
+"1.00",
+"EUR"
+],
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 RARE BLUE PARALLEL PART 2",
+"2.30",
+"EUR"
+],
+[
+"Topps Bundesliga VfB Stuttgart Match Attax Holo Parallel Lot 18 Saison 2026",
+"3.50",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 251 a 491",
+"1.00",
+"EUR"
+],
+[
+"Angelo Stiller - Rare - Power Play - 276 - Topps Match Attax UCC 26/27",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #261 - #491",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20 Aniversario 2026-27 Nº 276 Angelo Stiller Power Play",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 25/26 Angelo Stiller",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Angelo Stiller  SUPER RARE Sttutgart",
+"12.00",
+"EUR"
+],
+[
+"Match Attax Bundesliga 2023/24 EXTRA 505 - Angelo Stiller",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 268 - Angelo Stiller",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20 Aniversario 2026-27 Nº 268 Angelo Stiller Stuttgart ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Bundesliga 2025/26 Angelo Stiller 1st Edition Stuttgart FE-16",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Bundesliga 2023/2024 192 - Angelo Stiller",
+"1.99",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Anthony Gordon",
+"m": "EBAY_ES",
+"n": 200,
+"titles": [
+[
+"Lote Anthony Gordon FC Barcelona Newcastle Kings of Europe ElectriX Match Attax",
+"24.95",
+"EUR"
+],
+[
+"RARE ANTHONY GORDON 2025/26 Topps Match Attax Stealth Strike Newcastle #448 Card",
+"14.06",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 129 - Anthony Gordon",
+"1.39",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Anthony Gordon ",
+"1.00",
+"EUR"
+],
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 1-153 aussuchen choose",
+"1.49",
+"EUR"
+],
+[
+"2026-27 Topps UCC Match Attax FC Barcelona 129 Anthony Gordon",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Festive Edition Anthony Gordon Barcelona",
+"3.96",
+"EUR"
+],
+[
+"ANTHONY GORDON ILLUMINATOR LIMITED EDITION - TOPPS MATCH ATTAX EXTRA 2023/24",
+"1.99",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 129 Anthony Gordon Barcelona ",
+"1.00",
+"EUR"
+],
+[
+"MATCH ATTAX EXTRA 2026 ANTHONY GORDON ELECTRIX ENGLAND",
+"9.13",
+"EUR"
+],
+[
+"Match Attax Champions League EXTRA LE7 Anthony Gordon ElectriX Limited 2025/26",
+"3.09",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX Extra CL 2025/26 - Anthony Gordon Kings Of Europe Newcastle U.",
+"3.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
+"EUR"
+],
+[
+"Anthony Gordon Autógrafo Genuino AC-AG - 2023-24 Topps Match Attax UCC",
+"139.99",
+"EUR"
+],
+[
+"Match Attax EXTRA Champions League 230 - Anthony Gordon Kings of Europe 2025/26",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL Extra 2025-26 Anthony Gordon 230 Kings of Europe Newcastle ",
+"1.00",
+"EUR"
+],
+[
+"Anthony Gordon Stealth Strike #445 Topps Match Attax Champions League 2025/26 Ne",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2025-26 Nº 81 Anthony Gordon Newcastle United",
+"1.00",
+"EUR"
+],
+[
+"TOPPS Match Attax 2026/27 - Blue Parallel - 129 Anthony Gordon",
+"2.50",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - Rare - Grün - Aussuchen",
+"2.99",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 25/26 Anthony Gordon #81 Newcastle United",
+"1.79",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2025-26 #446 *Anthony Gordon* Stealth Strike",
+"3.00",
+"EUR"
+],
+[
+"446 Anthony Gordon NEWCASTLE Topps Match Attax UEFA Champions League 2025 2026",
+"3.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 25/26 Anthony Gordon",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2025-26 Nr. 446 Anthony Gordon Stealth Strike",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Antoine Semenyo",
+"m": "EBAY_ES",
+"n": 147,
+"titles": [
+[
+"Topps Match Attax 20th Anniversary 2026-27 Antoine Semenyo No. 2 Infinity S-Rare",
+"3.99",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 45 - Antoine Semenyo  20th Anniversary",
+"1.99",
+"EUR"
+],
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 1-153 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026/2027 Antoine Semenyo Infinity #2",
+"7.00",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 1 a 250",
+"1.00",
+"EUR"
+],
+[
+"Match Attax UEFA Champions League 2026/2027 (26/27) #2 Antoine Semenyo INFINITY",
+"6.99",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 2 - Antoine Semenyo - Infinity",
+"5.19",
+"EUR"
+],
+[
+"ANTOINE SEMENYO 2026-27 Match Attax UEFA Club Competitions #37 Soccer  ID:185759",
+"1.26",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27  Infinity/100 Club/Whoosh/LE ...",
+"6.57",
+"EUR"
+],
+[
+"Topps Match Attax Championsleague 2026/27 - INFINITY - ANTOINE SEMENYO",
+"9.99",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - Rare - Grün - Aussuchen",
+"2.99",
+"EUR"
+],
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 RARE BLUE PARALLEL PART 1",
+"2.30",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 Antoine Semenyo 37 Manchester City",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #010 - #243",
+"1.81",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary RARE Cards - INFINITY, 100 CLUB",
+"14.43",
+"EUR"
+],
+[
+"Topps MATCH ATTAX Champions League 2026/2027 26/27 - Sonderkarten zum Aussuchen",
+"9.99",
+"EUR"
+],
+[
+"Topps UCC Match Attax 26/27 Edición Limitada Antoine Semenyo (Manchester City)",
+"2.36",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Cards - INFINITY, 100 CLUB Etc",
+"11.53",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - SONDERKARTEN AUSSUCHEN",
+"6.49",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Antoine Semenyo Ultra Raro",
+"12.50",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Infinity #2 Antoine Semenyo Manchester city",
+"5.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20 Aniversario - INFINITY, 100 CLUB, EDICIÓN LIMITADA",
+"10.15",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #10 - #260",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - Ediciones limitadas - Seleccionar",
+"2.99",
+"EUR"
+],
+[
+"MATCH ATTAX 2026 ANTOINE SEMENYO GHANA FIRMADO",
+"5.79",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Antonio Nusa",
+"m": "EBAY_ES",
+"n": 170,
+"titles": [
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 154-315 aussuchen choose",
+"1.09",
+"EUR"
+],
+[
+"Antonio Nusa Power Play #258 Topps Match Attax 2026/27 RB Leipzig 20th Anniversa",
+"2.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Antonio Nusa ",
+"1.00",
+"EUR"
+],
+[
+"Match Attax UCC 2026-27 - Base - Antonio Nusa - RB Leipzig #252",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Antonio Nusa # POWER PLAY",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 - Antonio Nusa Power Play Signature Style Leipzig ",
+"3.60",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 252 Antonio Nusa RB Leipzig ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 258 Antonio Nusa Power Play RB",
+"1.00",
+"EUR"
+],
+[
+"TOPPS Match Attax Champions League 26/27 258  Power Play Antonio Nusa",
+"2.00",
+"EUR"
+],
+[
+"Topps Match Attax UCL 2023/24 41 Card Lot incl Antonio Nusa Power Play 258",
+"43.51",
+"EUR"
+],
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 RARE BLUE PARALLEL PART 2",
+"2.30",
+"EUR"
+],
+[
+"Match attax 2026/27 Topps - Scegli Card da 251 a 491",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 252 - Antonio Nusa",
+"1.00",
+"EUR"
+],
+[
+"Antonio Nusa RB Leipzig Topps Match Attax Snow Ballers SB8",
+"1.29",
+"EUR"
+],
+[
+"Antonio Nusa - Rare - Power Play - 258 - Topps Match Attax UCC 26/27",
+"1.00",
+"EUR"
+],
+[
+"Antonio Nusa - TOPPS Match Attax Champions League 2026/27 No.  258 Power Play RB",
+"1.40",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 258 Antonio Nusa Signature Style",
+"1.39",
+"EUR"
+],
+[
+"Topps Match Attax Power Play Signature Style #258 Antonio Nusa",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 26/27 Rare Cards - Choose your own",
+"1.00",
+"EUR"
+],
+[
+"ANTONIO NUSA 2026-27 Match Attax UEFA Club Aqua Rare #258 Soccer  ID:185693",
+"2.27",
+"EUR"
+],
+[
+"Match Attax Bundesliga 25/26 Nr. 116 - Antonio Nusa",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Bundesliga 25/26 Antonio Nusa",
+"1.00",
+"EUR"
+],
+[
+"2026-27 Topps UCC Match Attax RB Leipzig 258 Antonio Nusa Signature Style",
+"1.49",
+"EUR"
+],
+[
+"2026/27 Topps Match Attax UCC - Antonio Nusa #258 Power Play Rare",
+"1.99",
+"EUR"
+],
+[
+"Topps Match Attax Bundesliga 2025-26 Antonio Nusa Karte Nr. 116 RB Leipzig",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Antony",
+"m": "EBAY_ES",
+"n": 200,
+"titles": [
+[
+"Topps MATCH ATTAX 26/27 - Limited Edition - Karte aussuchen - Champions League",
+"3.40",
+"EUR"
+],
+[
+"2026/27 Topps Match Attax Antony #202 ⭐⭐⭐⭐ GOLD ULTRA RARE Real Betis",
+"22.83",
+"EUR"
+],
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2027 ANTONY Nº202 ULTRA RARE PARALLEL",
+"25.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 207 - Antony 20th Anniversary",
+"1.99",
+"EUR"
+],
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 154-315 aussuchen choose",
+"2.19",
+"EUR"
+],
+[
+"Topps Match Attax UCL 2026/27 - Antony - Real Betis No. 207 Limited Edition",
+"1.99",
+"EUR"
+],
+[
+"Match Attax Champions League 26/27 alle 1-491/Club 100/Black Nitro/Infinity",
+"3.00",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 202 - Antony",
+"1.39",
+"EUR"
+],
+[
+"Antony - Limited Edition - Topps Match Attax 20th Year Anniversary",
+"2.00",
+"EUR"
+],
+[
+"Topps MATCH ATTAX 26/27 Champions League 2026/2027  Limited Edition LE aussuchen",
+"2.49",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/2027 Limited/Infinity/Club 100/Black Nitro etc",
+"2.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League Extra 25/26 - Kings of Europe Antony 238",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Antony ",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #010 - #243",
+"1.81",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20 Aniversario Conjunto Base #010 - #243",
+"4.28",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27  Infinity/100 Club/Whoosh/LE ...",
+"2.37",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #10 - #260",
+"1.00",
+"EUR"
+],
+[
+"MATCH ATTAX CHAMPIONS LEAGUE 2026/2027 RARE BLUE PARALLEL PART 1",
+"3.50",
+"EUR"
+],
+[
+"Topps Match Attax 22-23 - Antony - Limited Edition, Ultimate (LE5)",
+"2.99",
+"EUR"
+],
+[
+"Topps Match Attax Champions League  25/26 - Kings of Europe Antony 238 Betis",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026 2027 Champions League  Infinity Club 100 limited Edition",
+"2.45",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2023/2024 - Antony - 61 - Manchester United ",
+"1.00",
+"EUR"
+],
+[
+"Topps MATCH ATTAX Champions League 2026/2027 26/27 - Sonderkarten zum Aussuchen",
+"2.49",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2023/2024 - Antony - 61 - Manchester United ",
+"1.00",
+"EUR"
+],
+[
+"Match Attax EXTRA Champions League 238 - Antony - Kings of Europe 2025/26",
+"1.00",
+"EUR"
+]
+]
+},
+{
+"q": "match attax António Silva",
+"m": "EBAY_ES",
+"n": 200,
+"titles": [
+[
+"Topps Match Attax Champions League 26/27 António Silva ",
+"1.00",
+"EUR"
+],
+[
+"Match Attax 2025 2026 UCC LE 16  Limited Edition  António Silva SL Benfica",
+"1.45",
+"EUR"
+],
+[
+"TOPPS Match Attax Champions League 26/27 317  Leader António Silva",
+"2.00",
+"EUR"
+],
+[
+"2026-27 Match Attax UCC - Base - António Silva - Benfica #317",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Euro 2024  Graduated Gem - António Silva - Portugal #POR 4",
+"1.49",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - Rare - Grün - Aussuchen",
+"2.99",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #261 - #491",
+"1.19",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/2027 Limited/Infinity/Club 100/Black Nitro etc",
+"1.00",
+"EUR"
+],
+[
+"Match Attax Champions League 26/27 alle 1-491/Club 100/Black Nitro/Infinity",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Extra 2024/25 - António Silva Defensive Rock #106 Benfica ",
+"2.90",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 António Silva #317 Benfica Lissabon",
+"1.79",
+"EUR"
+],
+[
+"António Silva - Topps Match Attax EURO 2024 - Portugal - Graduated Gem - #POR 4",
+"1.89",
+"EUR"
+],
+[
+"António Silva - Topps Match Attax Extra - SL Benfica - Kings of Europe - #250",
+"1.79",
+"EUR"
+],
+[
+"Topps Match Attax 20th Anniversary António Silva Leader #317 Mega-Rare",
+"10.00",
+"EUR"
+],
+[
+"2026-27 Topps Match Attax UEFA Lote de 11 cartas Inacio Debutante Silva Militao",
+"2.00",
+"EUR"
+],
+[
+"António Silva 2024-25 Topps Match Attax UCC #106 Defensive Rock SL Benfica",
+"1.19",
+"EUR"
+],
+[
+"Topps Match Attax Uefa Euro 2024 - António Silva Graudated Gem  Portogallo ",
+"3.40",
+"EUR"
+],
+[
+"Topps Match Attax UEFA EURO 2024 Germany - António Silva Portugal Purple ",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax EURO 2024 - Ultimate XI - Legend Signature - Graduated Gem",
+"3.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Champions League Diomande Doue Yildiz 244-459 selección",
+"1.00",
+"EUR"
+],
+[
+"Topps UEFA Euro 2024 Match Attax - Special / Foil Cards - zum aussuchen",
+"1.49",
+"EUR"
+],
+[
+"Topps Match Attax UEFA EURO 2024 António Silva POR 4 Graduated Gem Purple...",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL Extra 24/25 - Champions League Extra 2024/2025 - #1 - #362",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2025 2026 Extra Champions League Black Edge Greats Infinity",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax 2025/26 Champions League Black-Chrome-Limited edition-Platinum",
+"1.50",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Anísio Cabral",
+"m": "EBAY_ES",
+"n": 30,
+"titles": [
+[
+"Topps Match Attax 2026/27 Rare Super Mega Ultra Hyper Rare Parallels selección",
+"9.90",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/2027 - CL 26/27 - AUSSUCHEN #261 - #491",
+"1.00",
+"EUR"
+],
+[
+"UCC Match Attax Champions League 2026/27 Einzelkarten 316-491 aussuchen choose",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 - Seleccionar #244 - #459",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Azul Rosa Oro Paralelo a elegir",
+"1.49",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 26/27 Nr. 260-459 aussuchen",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 327 Anisio Cabral Rare Green",
+"2.99",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Champions League Diomande Doue Yildiz 244-459 selección",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026-27 No. 327 Anisio Cabral Benfica ",
+"1.00",
+"EUR"
+],
+[
+"TOPPS Match Attax 2026/27 - Blue Parallel - 327 Anisio Cabral",
+"2.00",
+"EUR"
+],
+[
+"Cards # 244 - 459 Match Attax 2026/2027 Topps 26/27 Champions League",
+"1.44",
+"EUR"
+],
+[
+"Match Attax Champions League 2026/27 UCC 327 - Anisio Cabral",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax CL 20th Anniversary 2026 No. 327 Anisio Cabral Rare Green",
+"3.00",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 20th Anniversary Base Cards #244-491 Pick Your Card",
+"2.10",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20 Aniversario Conjunto Base #244- #491",
+"2.10",
+"EUR"
+],
+[
+"Topps MATCH ATTAX Champions League 2026/27 - Base Karten aussuchen - #250 - #459",
+"1.00",
+"EUR"
+],
+[
+"Topps Champions League Match Attax 2026/27  aussuchen #244 - #491 /Einzelkarten",
+"1.00",
+"EUR"
+],
+[
+"2026-27 Topps Match Attax Football Cards #244-454 BUY 2 GET 8 FREE",
+"1.44",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2026/27 - 251-491 - Freie Auswahl",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 20º ANIVERSARIO 2026/27 - Tarjetas 262 - 491 COMPRA 3, OBTÉN 10 GRATIS",
+"1.74",
+"EUR"
+],
+[
+"Topps Match Attax 2026/27 Rare-Hyper Rare Parallels (PICK YOUR OWN)",
+"1.44",
+"EUR"
+],
+[
+"Topps Match Attax 20th Anniversary Anisio Cabral Benfica #327 Green Parallel",
+"5.80",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX 2026/27 - 20th Anniversary Base Set #244- #491",
+"1.81",
+"EUR"
+],
+[
+"Topps MATCH ATTAX 26/27 Champions League Sonderkarten + Rare zum Aussuchen",
+"2.00",
+"EUR"
+],
+[
+"Anisio Cabral Raro #327 ~ Topps Match Attax - COMO NUEVO",
+"10.69",
+"EUR"
+]
+]
+},
+{
+"q": "match attax Arda Güler",
+"m": "EBAY_ES",
+"n": 200,
+"titles": [
+[
+"Match Attax Champions League 2026/27 UCC 153 - Arda Güler 20th Anniversary",
+"1.99",
+"EUR"
+],
+[
+"Topps Match Attax CL 2024/25 - Arda Güler 23/24 Ganador Plata Real Madrid ",
+"3.80",
+"EUR"
+],
+[
+"Arda Güler Match Attax 24/25 Real Madrid Topps Heritage #449",
+"1.99",
+"EUR"
+],
+[
+"Match Attax CL 24/25 Champions League 2024/2025 - Arda Güler",
+"2.25",
+"EUR"
+],
+[
+"Arda Güler - Turquía - Topps Match Attax All-Stars - UEFA Euro 2024 - Debutante",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax Extra 2023/24 Arda Güler Breakthrough Baller #222 Real Madrid ",
+"3.80",
+"EUR"
+],
+[
+"Topps Match Attax Extra 2024/25 - Arda Güler Topps Heritage #449 Real Madrid ",
+"3.70",
+"EUR"
+],
+[
+"CARTAS SUELTAS ALL STARS LIDL - Topps Match Attax UEFA Euro 2024 Germany",
+"1.00",
+"EUR"
+],
+[
+"TOPPS MATCH ATTAX EURO 2024 ARDA GÜLER GRADUATED GEM PURPLE",
 "5.65",
 "EUR"
 ],
 [
-"2025-26 Panini Select La Liga Signatures Tie-Dye Prizm /7 Marcos Acuna Auto 1e41",
-"39.25",
+"TOPPS MATCH ATTAX UEFA EURO 2024 BLACK EDGE - ENERGY - GOLDEN TREASURE - LIMITED",
+"1.00",
 "EUR"
 ],
 [
-"Marcos Acuna 2022-23 Panini Select FIFA Purple Prizm 1/75 PSA 9 Mint Argentina",
-"73.42",
+"Topps Match Attax UEFA EURO 2024 Germany Arda Güler Graduated Gem TUR13",
+"1.00",
 "EUR"
 ],
 [
-"2024-25 Select La Liga Marcos Acuña Select Signatures Red Prizm ",
-"6.78",
+"UCC Match Attax Champions League 2026/27 Einzelkarten 1-153 aussuchen choose",
+"2.19",
 "EUR"
 ],
 [
-"Parche usado jugador Marcos Acuña 2023/24 Panini Select Prizm Sevilla Reliquia",
-"15.86",
+"Topps Match Attax 20th Anniversary Limited Edition Arda Güler Real Madrid",
+"10.64",
 "EUR"
 ],
 [
-"Marcos Acuna (Auto) 2024-25 Panini Select Fifa - Select Signatures #SS-MA",
-"28.24",
+"Partido Attax UEFA EURO EM 2024 Alemania GT 8 - Arda Güller - Golden Treasure",
+"16.49",
 "EUR"
 ],
 [
-"Marcos Acuna /25 ZEBRA Mezzanine",
-"17.63",
+"Topps Match Attax UEFA EURO 2024 Alemania - Alle 8 Golden Treasure GT 1-8",
+"18.19",
 "EUR"
 ],
 [
-"2022-23 MARCOS ACUNA 12/20 PANINI SELECT LALIGA SANTANDER MEZZANINE WHITE",
-"11.18",
+"Topps Match Attax Champions League Extra 23/24 BLUE WAVE  LEB3  ARDA GÜLER  RAR",
+"37.00",
+"EUR"
+],
+[
+"Topps Match Attax Uefa Euro 2024 - Arda Güler Graduated Gem #TUR 13 Turchia ",
+"3.00",
+"EUR"
+],
+[
+"Topps Match Attax Uefa Euro 2024 - Arda Güler Graduated Gem Viola Parallelo ",
+"3.80",
+"EUR"
+],
+[
+"Topps Match Attax CL 2023/24 - Arda Güler Nuova Firma Nueva Firma Real Madrid ",
+"3.90",
+"EUR"
+],
+[
+"Arda Güller TOPPS Match Attax UEFA Champions League Real Madrid #153 Limited",
+"1.45",
+"EUR"
+],
+[
+"TOPPS Match Attax 2026/27 - Limited Edition - 153 Arda Güler",
+"2.50",
+"EUR"
+],
+[
+"2025-26 Topps Match Attax - Base Cards #1-243 SINGLE CARDS Complete Your Set",
+"1.00",
+"EUR"
+],
+[
+"Topps Match Attax UCL 2025 Turkish Superstars Arda Güler & Kenan Yildiz",
+"21.75",
+"EUR"
+],
+[
+"MATCH ATTAX EXTRA 2026 BLACK EDGE, CHROME X, INFINITY, PLATINUM PULL, LIMITED ED",
+"3.00",
+"EUR"
+],
+[
+"Topps Match Attax Champions League 2024/25 Nr. 131 Arda Güler Winner Real Madrid",
+"1.00",
 "EUR"
 ]
 ]
